@@ -11,14 +11,26 @@
     <div class="container topbar-inner">
       <div>
         <h1>Annales Terminale Spé Maths</h1>
-        <p class="subtitle">778 exercices extraits des sujets APMEP (2021–2026), classés par chapitre et difficulté</p>
+        <p class="subtitle">778 exercices (2021–2026) classés par chapitre, centre et difficulté</p>
       </div>
-      <div class="stats-pill" id="stats-pill">Chargement...</div>
+      <div class="topbar-actions">
+        <div class="stats-pill" id="stats-pill">Chargement...</div>
+        <button id="random-btn" class="btn-accent" type="button" title="Tirer un exercice au hasard">🎲 Au hasard</button>
+        <button id="theme-btn" class="btn-icon" type="button" title="Mode sombre / clair">🌙</button>
+      </div>
     </div>
   </header>
 
   <main class="container">
-    <section class="filters-card">
+    <div class="mobile-toolbar">
+      <button id="toggle-filters-btn" class="btn-secondary" type="button">⚙️ Filtres</button>
+      <div class="view-toggle" role="group" aria-label="Mode d'affichage">
+        <button id="view-grid-btn" class="btn-view active" type="button" title="Vue mosaïque">▦ Mosaïque</button>
+        <button id="view-list-btn" class="btn-view" type="button" title="Vue liste">☰ Liste</button>
+      </div>
+    </div>
+
+    <section id="filters-card" class="filters-card">
       <div class="filter-group search-group">
         <label for="search-input">Recherche</label>
         <input type="search" id="search-input" placeholder="Mot-clé (ex: récurrence, tangente, arbre, Python...)" />
@@ -49,6 +61,24 @@
       </div>
 
       <div class="filter-group">
+        <label for="center-select">Centre</label>
+        <select id="center-select">
+          <option value="">Tous les centres</option>
+        </select>
+      </div>
+
+      <div class="filter-group">
+        <label for="status-select">Ma progression</label>
+        <select id="status-select">
+          <option value="">Tous</option>
+          <option value="fav">⭐ Favoris</option>
+          <option value="todo">🔁 À revoir</option>
+          <option value="done">✅ Faits</option>
+          <option value="unseen">⬜ Non faits</option>
+        </select>
+      </div>
+
+      <div class="filter-group">
         <label for="sort-select">Trier par</label>
         <select id="sort-select">
           <option value="year-desc">Année (récent → ancien)</option>
@@ -63,24 +93,40 @@
     </section>
 
     <section id="results-grid" class="results-grid"></section>
+
+    <div id="load-more-wrap" class="load-more-wrap hidden">
+      <button id="load-more-btn" class="btn-primary" type="button">Afficher plus d'exercices</button>
+    </div>
   </main>
 
   <div id="modal" class="modal hidden" role="dialog" aria-modal="true">
     <div class="modal-backdrop" id="modal-backdrop"></div>
     <div class="modal-content">
       <div class="modal-header">
-        <div>
+        <div class="modal-title-wrap">
           <h2 id="modal-title"></h2>
           <div id="modal-meta" class="modal-meta"></div>
         </div>
-        <button id="modal-close" class="btn-close" aria-label="Fermer">×</button>
+        <div class="modal-header-actions">
+          <button id="modal-prev-btn" class="btn-secondary btn-sm" type="button" title="Exercice précédent (←)">←</button>
+          <button id="modal-next-btn" class="btn-secondary btn-sm" type="button" title="Exercice suivant (→)">→</button>
+          <button id="modal-close" class="btn-close" aria-label="Fermer">×</button>
+        </div>
       </div>
       <div class="modal-body modal-body-pdf" id="modal-body">
         <iframe id="modal-pdf-frame" title="Énoncé de l'exercice"></iframe>
       </div>
       <div class="modal-footer">
-        <a id="modal-exo-pdf-link" class="btn-secondary" href="#" target="_blank" rel="noopener">Ouvrir l'exo seul (onglet)</a>
-        <a id="modal-pdf-link" class="btn-primary" href="#" target="_blank" rel="noopener">Ouvrir le sujet complet (PDF)</a>
+        <div class="modal-status-actions">
+          <button id="modal-fav-btn" class="btn-status" type="button">⭐ Favori</button>
+          <button id="modal-todo-btn" class="btn-status" type="button">🔁 À revoir</button>
+          <button id="modal-done-btn" class="btn-status" type="button">✅ Fait</button>
+        </div>
+        <div class="modal-pdf-actions">
+          <button id="modal-corrige-btn" class="btn-secondary hidden" type="button">Voir le corrigé</button>
+          <a id="modal-exo-pdf-link" class="btn-secondary" href="#" target="_blank" rel="noopener">Ouvrir seul</a>
+          <a id="modal-pdf-link" class="btn-primary" href="#" target="_blank" rel="noopener">Sujet complet</a>
+        </div>
       </div>
     </div>
   </div>
