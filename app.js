@@ -5,7 +5,6 @@ const chapterSelect = document.getElementById('chapter-select');
 const difficultySelect = document.getElementById('difficulty-select');
 const yearSelect = document.getElementById('year-select');
 const centerSelect = document.getElementById('center-select');
-const statusSelect = document.getElementById('status-select');
 const sortSelect = document.getElementById('sort-select');
 const resetBtn = document.getElementById('reset-btn');
 const resultsGrid = document.getElementById('results-grid');
@@ -31,9 +30,6 @@ const modalPdfLink = document.getElementById('modal-pdf-link');
 const modalCorrigeBtn = document.getElementById('modal-corrige-btn');
 const modalPrevBtn = document.getElementById('modal-prev-btn');
 const modalNextBtn = document.getElementById('modal-next-btn');
-const modalFavBtn = document.getElementById('modal-fav-btn');
-const modalTodoBtn = document.getElementById('modal-todo-btn');
-const modalDoneBtn = document.getElementById('modal-done-btn');
 
 const DIFF_ORDER = { Facile: 1, Moyen: 2, Difficile: 3 };
 const PAGE_SIZE = 60;
@@ -43,35 +39,18 @@ let visibleCount = PAGE_SIZE;
 let currentModalIndex = -1;
 let showingCorrige = false;
 
-// LocalStorage state
-let progress = JSON.parse(localStorage.getItem('banquedesujet_progress') || '{}');
 let viewMode = localStorage.getItem('banquedesujet_view') || 'grid';
 let darkMode = localStorage.getItem('banquedesujet_dark') === '1';
 
-function saveProgress() {
-  localStorage.setItem('banquedesujet_progress', JSON.stringify(progress));
-}
-
-function getStatus(id) {
-  return progress[id] || { fav: false, todo: false, done: false };
-}
-
-function toggleStatus(id, key) {
-  const st = getStatus(id);
-  st[key] = !st[key];
-  if (key === 'done' && st.done) st.todo = false;
-  if (key === 'todo' && st.todo) st.done = false;
-  progress[id] = st;
-  saveProgress();
-  renderCards();
-  if (currentModalIndex >= 0 && currentFiltered[currentModalIndex]?.id === id) {
-    updateModalStatusButtons(id);
-  }
-}
+const ICON_SUN = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>';
+const ICON_MOON = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>';
+const ICON_STAR = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>';
+const ICON_RETRY = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"/></svg>';
+const ICON_CHECK = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>';
 
 function applyTheme() {
   document.body.classList.toggle('dark', darkMode);
-  themeBtn.textContent = darkMode ? '☀️' : '🌙';
+  themeBtn.innerHTML = darkMode ? ICON_SUN : ICON_MOON;
 }
 
 function applyViewMode() {
@@ -112,7 +91,6 @@ function computeFiltered() {
   const diff = difficultySelect.value;
   const yr = yearSelect.value;
   const ctr = centerSelect.value;
-  const stFilter = statusSelect.value;
   const sortBy = sortSelect.value;
 
   currentFiltered = exercises.filter(ex => {
@@ -120,13 +98,6 @@ function computeFiltered() {
     if (diff && ex.difficulty !== diff) return false;
     if (yr && String(ex.year) !== yr) return false;
     if (ctr && (ex.center || 'Autre') !== ctr) return false;
-    if (stFilter) {
-      const st = getStatus(ex.id);
-      if (stFilter === 'fav' && !st.fav) return false;
-      if (stFilter === 'todo' && !st.todo) return false;
-      if (stFilter === 'done' && !st.done) return false;
-      if (stFilter === 'unseen' && (st.done || st.todo)) return false;
-    }
     if (q) {
       const hay = `${ex.header} ${ex.file} ${ex.primaryChapter} ${ex.center || ''} ${ex.text}`.toLowerCase();
       if (!hay.includes(q)) return false;
@@ -157,34 +128,25 @@ function renderCards() {
   slice.forEach((ex, idx) => {
     const card = document.createElement('article');
     card.className = 'card';
-    const st = getStatus(ex.id);
-    const pts = ex.points !== null ? ` • ${ex.points} pts` : '';
 
     card.innerHTML = `
       <div class="card-main">
         <div class="card-top">
-          <span class="badge badge-year">${ex.year}${pts}</span>
+          <span class="badge badge-year">${ex.year}</span>
           <span class="badge badge-center">${ex.center || 'Autre'}</span>
           <span class="badge badge-${ex.difficulty}">${ex.difficulty}</span>
         </div>
         <h3 class="card-title">${ex.header}</h3>
         <div><span class="badge badge-chapter">${ex.primaryChapter}</span></div>
-        <div class="card-file">${ex.file}</div>
         <p class="card-excerpt"></p>
       </div>
       <div class="card-actions">
         <button class="btn-primary btn-open" type="button">Voir l'exo (PDF)</button>
-        <button class="btn-status btn-fav ${st.fav ? 'active' : ''}" type="button" title="Favori">⭐</button>
-        <button class="btn-status btn-todo ${st.todo ? 'active' : ''}" type="button" title="À revoir">🔁</button>
-        <button class="btn-status btn-done ${st.done ? 'active' : ''}" type="button" title="Fait">✅</button>
       </div>
     `;
 
-    card.querySelector('.card-excerpt').textContent = ex.excerpt;
+    card.querySelector('.card-excerpt').textContent = ex.summary || ex.excerpt;
     card.querySelector('.btn-open').addEventListener('click', () => openModalAt(idx));
-    card.querySelector('.btn-fav').addEventListener('click', () => toggleStatus(ex.id, 'fav'));
-    card.querySelector('.btn-todo').addEventListener('click', () => toggleStatus(ex.id, 'todo'));
-    card.querySelector('.btn-done').addEventListener('click', () => toggleStatus(ex.id, 'done'));
     fragment.appendChild(card);
   });
 
@@ -231,7 +193,6 @@ function openModalAt(idx) {
 
   modalPrevBtn.disabled = idx === 0;
   modalNextBtn.disabled = idx === currentFiltered.length - 1;
-  updateModalStatusButtons(ex.id);
   modal.classList.remove('hidden');
 }
 
@@ -247,7 +208,6 @@ chapterSelect.addEventListener('change', computeFiltered);
 difficultySelect.addEventListener('change', computeFiltered);
 yearSelect.addEventListener('change', computeFiltered);
 centerSelect.addEventListener('change', computeFiltered);
-statusSelect.addEventListener('change', computeFiltered);
 sortSelect.addEventListener('change', computeFiltered);
 
 resetBtn.addEventListener('click', () => {
@@ -256,7 +216,6 @@ resetBtn.addEventListener('click', () => {
   difficultySelect.value = '';
   yearSelect.value = '';
   centerSelect.value = '';
-  statusSelect.value = '';
   sortSelect.value = 'year-desc';
   computeFiltered();
 });
@@ -303,16 +262,6 @@ modalCorrigeBtn.addEventListener('click', () => {
   showingCorrige = !showingCorrige;
   modalPdfFrame.src = showingCorrige ? ex.corrigePdf : (ex.exoPdf || ex.file);
   modalCorrigeBtn.textContent = showingCorrige ? "Voir l'énoncé" : 'Voir le corrigé';
-});
-
-modalFavBtn.addEventListener('click', () => {
-  if (currentModalIndex >= 0) toggleStatus(currentFiltered[currentModalIndex].id, 'fav');
-});
-modalTodoBtn.addEventListener('click', () => {
-  if (currentModalIndex >= 0) toggleStatus(currentFiltered[currentModalIndex].id, 'todo');
-});
-modalDoneBtn.addEventListener('click', () => {
-  if (currentModalIndex >= 0) toggleStatus(currentFiltered[currentModalIndex].id, 'done');
 });
 
 modalBackdrop.addEventListener('click', closeModal);

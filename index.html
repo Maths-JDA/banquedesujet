@@ -4,6 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Annales Terminale Spé Maths (2021–2026)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Lora:wght@600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -15,18 +18,30 @@
       </div>
       <div class="topbar-actions">
         <div class="stats-pill" id="stats-pill">Chargement...</div>
-        <button id="random-btn" class="btn-accent" type="button" title="Tirer un exercice au hasard">🎲 Au hasard</button>
-        <button id="theme-btn" class="btn-icon" type="button" title="Mode sombre / clair">🌙</button>
+        <button id="random-btn" class="btn-accent" type="button" title="Tirer un exercice au hasard">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 3 21 3 21 8"/><line x1="4" y1="20" x2="21" y2="3"/><polyline points="21 16 21 21 16 21"/><line x1="15" y1="15" x2="21" y2="21"/><line x1="4" y1="4" x2="9" y2="9"/></svg>
+          <span>Au hasard</span>
+        </button>
+        <button id="theme-btn" class="btn-icon" type="button" title="Mode sombre / clair" aria-label="Changer de thème"></button>
       </div>
     </div>
   </header>
 
   <main class="container">
     <div class="mobile-toolbar">
-      <button id="toggle-filters-btn" class="btn-secondary" type="button">⚙️ Filtres</button>
+      <button id="toggle-filters-btn" class="btn-secondary" type="button">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/></svg>
+        <span>Filtres</span>
+      </button>
       <div class="view-toggle" role="group" aria-label="Mode d'affichage">
-        <button id="view-grid-btn" class="btn-view active" type="button" title="Vue mosaïque">▦ Mosaïque</button>
-        <button id="view-list-btn" class="btn-view" type="button" title="Vue liste">☰ Liste</button>
+        <button id="view-grid-btn" class="btn-view active" type="button" title="Vue mosaïque">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+          <span>Mosaïque</span>
+        </button>
+        <button id="view-list-btn" class="btn-view" type="button" title="Vue liste">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
+          <span>Liste</span>
+        </button>
       </div>
     </div>
 
@@ -64,17 +79,6 @@
         <label for="center-select">Centre</label>
         <select id="center-select">
           <option value="">Tous les centres</option>
-        </select>
-      </div>
-
-      <div class="filter-group">
-        <label for="status-select">Ma progression</label>
-        <select id="status-select">
-          <option value="">Tous</option>
-          <option value="fav">⭐ Favoris</option>
-          <option value="todo">🔁 À revoir</option>
-          <option value="done">✅ Faits</option>
-          <option value="unseen">⬜ Non faits</option>
         </select>
       </div>
 
@@ -117,11 +121,6 @@
         <iframe id="modal-pdf-frame" title="Énoncé de l'exercice"></iframe>
       </div>
       <div class="modal-footer">
-        <div class="modal-status-actions">
-          <button id="modal-fav-btn" class="btn-status" type="button">⭐ Favori</button>
-          <button id="modal-todo-btn" class="btn-status" type="button">🔁 À revoir</button>
-          <button id="modal-done-btn" class="btn-status" type="button">✅ Fait</button>
-        </div>
         <div class="modal-pdf-actions">
           <button id="modal-corrige-btn" class="btn-secondary hidden" type="button">Voir le corrigé</button>
           <a id="modal-exo-pdf-link" class="btn-secondary" href="#" target="_blank" rel="noopener">Ouvrir seul</a>
