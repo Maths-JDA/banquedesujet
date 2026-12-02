@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Annales Terminale Spé Maths (2021–2026)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div>
+        <h1>Annales Terminale Spé Maths</h1>
+        <p class="subtitle">778 exercices extraits des sujets APMEP (2021–2026), classés par chapitre et difficulté</p>
+      </div>
+      <div class="stats-pill" id="stats-pill">Chargement...</div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="filters-card">
+      <div class="filter-group search-group">
+        <label for="search-input">Recherche</label>
+        <input type="search" id="search-input" placeholder="Mot-clé (ex: récurrence, tangente, arbre, Python...)" />
+      </div>
+
+      <div class="filter-group">
+        <label for="chapter-select">Chapitre / Notion</label>
+        <select id="chapter-select">
+          <option value="">Tous les chapitres</option>
+        </select>
+      </div>
+
+      <div class="filter-group">
+        <label for="difficulty-select">Difficulté</label>
+        <select id="difficulty-select">
+          <option value="">Toutes</option>
+          <option value="Facile">Facile</option>
+          <option value="Moyen">Moyen</option>
+          <option value="Difficile">Difficile</option>
+        </select>
+      </div>
+
+      <div class="filter-group">
+        <label for="year-select">Année</label>
+        <select id="year-select">
+          <option value="">Toutes (2021–2026)</option>
+        </select>
+      </div>
+
+      <div class="filter-group">
+        <label for="sort-select">Trier par</label>
+        <select id="sort-select">
+          <option value="year-desc">Année (récent → ancien)</option>
+          <option value="year-asc">Année (ancien → récent)</option>
+          <option value="diff-asc">Difficulté (Facile → Difficile)</option>
+          <option value="diff-desc">Difficulté (Difficile → Facile)</option>
+          <option value="points-desc">Points (décroissant)</option>
+        </select>
+      </div>
+
+      <button id="reset-btn" class="btn-secondary" type="button">Réinitialiser</button>
+    </section>
+
+    <section id="results-grid" class="results-grid"></section>
+  </main>
+
+  <div id="modal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-content">
+      <div class="modal-header">
+        <div>
+          <h2 id="modal-title"></h2>
+          <div id="modal-meta" class="modal-meta"></div>
+        </div>
+        <button id="modal-close" class="btn-close" aria-label="Fermer">×</button>
+      </div>
+      <div class="modal-body modal-body-pdf" id="modal-body">
+        <iframe id="modal-pdf-frame" title="Énoncé de l'exercice"></iframe>
+      </div>
+      <div class="modal-footer">
+        <a id="modal-exo-pdf-link" class="btn-secondary" href="#" target="_blank" rel="noopener">Ouvrir l'exo seul (onglet)</a>
+        <a id="modal-pdf-link" class="btn-primary" href="#" target="_blank" rel="noopener">Ouvrir le sujet complet (PDF)</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="exercises-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
