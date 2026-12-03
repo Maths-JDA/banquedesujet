@@ -1,0 +1,100 @@
+2021_Annee_2021_spe_DV_ex1_1	Probabilités — Test anti-dopage et arbre pondéré
+2021_Annee_2021_spe_DV_ex2_1	Suites — Biologiste et population d’une espèce animale
+2021_Annee_2021_spe_DV_ex3_1	Géométrie — Milieux I et J dans le cube ABCDEFGH
+2021_Annee_2021_spe_DV_ex1_2	Suites — Espèce animale comptant 10 000 individus
+2021_Annee_2021_spe_DV_ex2_2	Probabilités — Test de dépistage et probabilités conditionnelles
+2021_Annee_2021_spe_DV_ex3_2	Géométrie — Cube ABCDEFGH d’arête unité
+2021_Annee_2021_spe_DV_ex1_3	Suites — Abonnés d’une influenceuse sur réseaux sociaux
+2021_Annee_2021_spe_DV_ex2_3	Géométrie — Cube d’arête 8 cm et centre Ω
+2021_Annee_2021_spe_DV_ex3_3	Probabilités — Voyelles et consonnes tirées d’un sac
+2021_Annee_2021_spe_DV_ex1_4	Fonctions — Fonction f décroissante sur ]−∞ ; 2]
+2021_Annee_2021_spe_DV_ex2_4	Géométrie — Point I milieu du segment [AE]
+2021_Annee_2021_spe_DV_ex3_4	Suites — Application smartphone d’une société de jeux
+2021_Annee_2021_spe_DV_ex1_5	Probabilités — Choix de trois spécialités par un élève
+2021_Annee_2021_spe_DV_ex2_5	Probabilités — Arrondi au millième des probabilités
+2021_Annee_2021_spe_DV_ex3_5	Suites — Entreprise développant le télétravail
+2021_Annee_2021_spe_DV_ex1_6	QCM — Nombre de codes avec 36 signes par position
+2021_Annee_2021_spe_DV_ex2_6	Suites — Étude de suite sans calcul de limite
+2021_Annee_2021_spe_DV_ex3_6	Probabilités — Échantillon de n personnes prises au hasard
+2021_Annee_2021_spe_DV_ex1_7	QCM — Monotonie de la fonction f sur ]0 ; +∞[
+2021_Annee_2021_spe_DV_ex2_7	Probabilités — Pièces mécaniques d’une chaîne de fabrication
+2021_Annee_2021_spe_DV_ex3_7	Suites — Gâteaux surgelés prévus pour un dessert
+2021_Annee_2021_spe_DV_ex1_8	Géométrie — Droite D passant par A et B
+2021_Annee_2021_spe_DV_ex2_8	Algorithmique — Script Python et espérance mathématique
+2021_Annee_2021_spe_DV_ex3_8	Suites — Choix de la question A ou B sur la copie
+2021_Annee_2021_spe_DV_ex1_9	Fonctions — Courbe C_f dans un repère orthogonal
+2021_Annee_2021_spe_DV_ex2_9	Suites — Suite v_n = u_n(1 − u_n) et convergence
+2021_Annee_2021_spe_DV_ex3_9	Suites — Déclin d’une espèce dans les Pyrénées
+2021_Annee_2021_spe_DV_ex1_10	Probabilités — Courriels reçus quotidiennement
+2021_Annee_2021_spe_DV_ex2_10	QCM — Coordonnées du vecteur AB dans l’espace
+2021_Annee_2021_spe_DV_ex3_10	Fonctions — Point de C le plus proche d’un point donné
+2021_Asie_spe_J1_7_06_2021_DV-2_ex1	Suites — Influenceuse et évolution de ses abonnés
+2021_Asie_spe_J1_7_06_2021_DV-2_ex2	Géométrie — Centre Ω d’un cube de 8 cm d’arête
+2021_Asie_spe_J1_7_06_2021_DV-2_ex3	Probabilités — Huit lettres A à H dans un sac
+2021_Asie_spe_J2_8_06_2021_DV-2_ex1	Fonctions — Variations d’une fonction sur ]−∞ ; 2]
+2021_Asie_spe_J2_8_06_2021_DV-2_ex2	Géométrie — Milieu du segment [AE] et projeté orthogonal
+2021_Asie_spe_J2_8_06_2021_DV-2_ex3	Suites — Jeu en ligne sur smartphone et suite récurrente
+2021_Bac_spe_Amerique_Nord_mai_2021_DV_FH3-2_ex1	Probabilités — Laboratoire et test anti-dopage
+2021_Bac_spe_Amerique_Nord_mai_2021_DV_FH3-2_ex2	Suites — Effectifs d’une espèce animale suivis dans le temps
+2021_Bac_spe_Amerique_Nord_mai_2021_DV_FH3-2_ex3	Géométrie — Segments [EF] et [BC] dans un cube
+2021_centres_etrangers_1_spe_11_06_2021_dv_fh_ex1	Probabilités — Spécialités choisies en classe de première
+2021_centres_etrangers_1_spe_11_06_2021_dv_fh_ex2	Probabilités — Probabilités arrondies à 10⁻³
+2021_centres_etrangers_1_spe_11_06_2021_dv_fh_ex3	Suites — Télétravail adopté par une entreprise
+2021_centres_etrangers_spe_07_2021_dv_ex1	QCM — Signes utilisables pour un code
+2021_centres_etrangers_spe_07_2021_dv_ex2	Suites — Suite définie par récurrence et dérivation
+2021_centres_etrangers_spe_07_2021_dv_ex3	Probabilités — Sondage sur un échantillon d’au moins 20 personnes
+2021_epreuve_0_specialite_21-3_ex1	Suites — Suite w_n encadrée entre u_n et v_n
+2021_epreuve_0_specialite_21-3_ex2	Géométrie — Cube de côté 1 et symétrique de E
+2021_epreuve_0_specialite_21-3_ex3	Probabilités — 300 personnes ayant réussi le permis
+2021_Metropole_spe_sujet2_8_juin_2021_DV_ex1	Géométrie — Droite D et points A(1 ; 1 ; −2), B
+2021_Metropole_spe_sujet2_8_juin_2021_DV_ex2	Algorithmique — Calcul d’espérance avec Python
+2021_Metropole_spe_sujet2_8_juin_2021_DV_ex3	Suites — Deux questions A et B à choisir sur la copie
+2021_polynesie_2_2021_spe_dv_fh_ex1	Suites — Effectif initial de 10 000 individus
+2021_polynesie_2_2021_spe_dv_fh_ex2	Probabilités — Maladie détectée par un test médical
+2021_polynesie_2_2021_spe_dv_fh_ex3	Géométrie — Arête de longueur 1 dans le cube ABCDEFGH
+2021_Spe_13_Metropole_sept_2021_J1DV-2_ex1	Fonctions — Lecture graphique de la courbe C_f
+2021_Spe_13_Metropole_sept_2021_J1DV-2_ex2	Suites — Suite (v_n) définie à partir de (u_n)
+2021_Spe_13_Metropole_sept_2021_J1DV-2_ex3	Suites — Chercheur et espèce menacée des Pyrénées
+2021_spe_13_metropole_septembre_2021_j2_dv_ex1	Probabilités — Courrier électronique reçu par une entreprise
+2021_spe_13_metropole_septembre_2021_j2_dv_ex2	QCM — Vecteur AB et ses coordonnées
+2021_spe_13_metropole_septembre_2021_j2_dv_ex3	Fonctions — Distance minimale entre courbe C et un point
+2021_specialite_metropole_juin2021_jcs_1__ex1	QCM — Variations de f sur l’intervalle ]0 ; +∞[
+2021_specialite_metropole_juin2021_jcs_1__ex2	Probabilités — Défauts sur des pièces mécaniques
+2021_specialite_metropole_juin2021_jcs_1__ex3	Suites — Décongélation de gâteaux individuels
+2021_TS_EDS_1_15_mars_2021_DV_2-2_ex1	Probabilités — Échantillon de sept candidats au hasard
+2021_TS_EDS_1_15_mars_2021_DV_2-2_ex2	Fonctions — Tableau de variations de la fonction f
+2021_TS_EDS_1_15_mars_2021_DV_2-2_ex3	Géométrie — Milieux K, L, M des arêtes [SD], [SC], [SB]
+2021_ts_eds_2_15_mars_2021_dv_2_ex1	Probabilités — Lecture de neuf adresses par une machine
+2021_ts_eds_2_15_mars_2021_dv_2_ex2	Algorithmique — Script Python renvoyant la valeur 5
+2021_ts_eds_2_15_mars_2021_dv_2_ex3	Suites — Candidat choisissant la question A ou B
+2022_amerique_nord_spe_18_mai_2022_dv_ex1	Probabilités — Paul attendant son train en gare
+2022_amerique_nord_spe_18_mai_2022_dv_ex2	Suites — Température au centre d’un gâteau
+2022_amerique_nord_spe_18_mai_2022_dv_ex3	Géométrie — Point T de coordonnées (10 ; 9 ; −6)
+2022_amerique_nord_spe_18_mai_2022_dv_ex4	Exponentielle — Étude de g(x) = e^x/(e^x + 1)
+2022_Amerique_Nord_spe_19_mai_2022_DV-2_ex1	Probabilités — Location de vélos en région touristique
+2022_Amerique_Nord_spe_19_mai_2022_DV-2_ex2	Fonctions — Courbe C_f utilisée comme profil de toboggan
+2022_Amerique_Nord_spe_19_mai_2022_DV-2_ex3	Géométrie — Salle en pavé droit pour une exposition d’art
+2022_Amerique_Nord_spe_19_mai_2022_DV-2_ex4	Logarithme — Dérivée de f en e et croissance
+2022_annee_2022_spe_DV_ex1_1	Algorithmique — Primitive de ln(x) et script Python
+2022_annee_2022_spe_DV_ex2_1	Probabilités — Fiabilité d’un test de dépistage
+2022_annee_2022_spe_DV_ex3_1	Suites — Termes d’une suite en fractions irréductibles
+2022_annee_2022_spe_DV_ex4_1	Géométrie — Volume d’une pyramide et aire de base
+2022_annee_2022_spe_DV_ex1_2	Logarithme — Absence de limite de g en 0
+2022_annee_2022_spe_DV_ex2_2	Probabilités — Loi binomiale et arrondi au millième
+2022_annee_2022_spe_DV_ex3_2	Fonctions — Fonction f(x) = 0,008x(200 − x) sur [0 ; 100]
+2022_annee_2022_spe_DV_ex4_2	Géométrie — Centre K du carré ADHE et milieu I
+2022_annee_2022_spe_DV_ex1_3	Suites — Efficacité d’un traitement médicamenteux
+2022_annee_2022_spe_DV_ex2_3	Géométrie — Coordonnées du projeté orthogonal H
+2022_annee_2022_spe_DV_ex3_3	Probabilités — Stage proposé aux salariés d’une entreprise
+2022_annee_2022_spe_DV_ex4_3	Intégrales — Primitive F de f avec F(0) = 1
+2022_annee_2022_spe_DV_ex1_4	Logarithme — Convexité de g sur ]0 ; +∞[
+2022_annee_2022_spe_DV_ex2_4	Géométrie — Repère orthonormé et points de l’espace
+2022_annee_2022_spe_DV_ex3_4	Suites — Écart entre la courbe C_f et la droite T
+2022_annee_2022_spe_DV_ex4_4	Probabilités — Verres de lunettes et contrôle qualité
+2022_annee_2022_spe_DV_ex1_5	Probabilités — Population de coyotes en Amérique du Nord
+2022_annee_2022_spe_DV_ex2_5	Suites — Courbe de la dérivée f′ et convergence
+2022_annee_2022_spe_DV_ex3_5	Géométrie — Cube ABCDEFGH et milieu K de [BC]
+2022_annee_2022_spe_DV_ex4_5	Fonctions — Angle de décollage de la balle et tangente
+2022_annee_2022_spe_DV_ex1_6	Fonctions — Convexité de f sur [−1 ; 1]
+2022_annee_2022_spe_DV_ex2_6	Suites — Extremum de f sur ]0 ; +∞[ et limites
+2022_annee_2022_spe_DV_ex3_6	Géométrie — Points A, B, C, D et projeté orthogonal

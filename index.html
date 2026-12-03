@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Annales Terminale Spé Maths (2021–2026)</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -14,7 +14,7 @@
     <div class="container topbar-inner">
       <div>
         <h1>Annales Terminale Spé Maths</h1>
-        <p class="subtitle">778 exercices (2021–2026) classés par chapitre, centre et difficulté</p>
+        <p class="subtitle">781 exercices (2021–2026) classés par chapitre, centre et difficulté</p>
       </div>
       <div class="topbar-actions">
         <div class="stats-pill" id="stats-pill">Chargement...</div>
@@ -72,6 +72,15 @@
         <label for="year-select">Année</label>
         <select id="year-select">
           <option value="">Toutes (2021–2026)</option>
+        </select>
+      </div>
+
+      <div class="filter-group">
+        <label for="corrige-select">Corrigé</label>
+        <select id="corrige-select">
+          <option value="">Tous</option>
+          <option value="yes">Avec corrigé</option>
+          <option value="no">Sans corrigé</option>
         </select>
       </div>
 

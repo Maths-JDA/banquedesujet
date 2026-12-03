@@ -1,0 +1,100 @@
+2023_annee_2023_spe_DV_ex4_20	Suites — Évolution d’une population de 3 000 individus
+2023_annee_2023_spe_DV_ex1_21	Probabilités — Tir au but : probabilité d’atteindre la cible
+2023_annee_2023_spe_DV_ex2_21	Géométrie — Plan tangent à une sphère en un point donné
+2023_annee_2023_spe_DV_ex3_21	Suites — Suite vn déduite de un par un script Python
+2023_annee_2023_spe_DV_ex4_21	Fonctions — Courbe représentative, tangente et convexité
+2023_Asie_spe_J1_23_mars_2023_DV_ex1	Suites — Verger de 400 arbres et évolution des plantations
+2023_Asie_spe_J1_23_mars_2023_DV_ex2	Géométrie — Droites et plans dans le cube ABCDEFGH
+2023_Asie_spe_J1_23_mars_2023_DV_ex3	Logarithme — Limites aux bornes de l’intervalle de définition
+2023_Asie_spe_J1_23_mars_2023_DV_ex4	Probabilités — Urne de 15 billes et tirages conditionnels
+2023_Bac_spe_Ame_rique_N_J1_27_mars_ex1	Probabilités — Amélioration d’une politique et loi binomiale
+2023_Bac_spe_Ame_rique_N_J1_27_mars_ex2	Fonctions — Fonction dérivable sur R, convexité et limites
+2023_Bac_spe_Ame_rique_N_J1_27_mars_ex3	Géométrie — Points A, B, C et orthogonalité dans l’espace
+2023_Bac_spe_Ame_rique_N_J1_27_mars_ex4	Suites — Suite récurrente de premier terme 5
+2023_Bac_spe_Amerique_Nord_J2_DV_28_mars_2023_ex1	Fonctions — Limites, tangente et point d’inflexion de f
+2023_Bac_spe_Amerique_Nord_J2_DV_28_mars_2023_ex2	Suites — Groupe de 3 000 sportifs et pratiques sportives
+2023_Bac_spe_Amerique_Nord_J2_DV_28_mars_2023_ex3	Géométrie — Repère orthonormé d’unité 1 cm dans l’espace
+2023_Bac_spe_Amerique_Nord_J2_DV_28_mars_2023_ex4	QCM — Limite d’une fonction en plus l’infini
+2023_Bac_spe_Asie_J2_24_mars_2023_DV_ex1	Géométrie — Repère d’espace et coordonnées des points
+2023_Bac_spe_Asie_J2_24_mars_2023_DV_ex2	Fonctions — Intervalle de convexité et tangente à la courbe
+2023_Bac_spe_Asie_J2_24_mars_2023_DV_ex3	Suites — Suite (un) et convergence par récurrence
+2023_Bac_spe_Asie_J2_24_mars_2023_DV_ex4	Probabilités — Événement « obtenir un multiple de 4 »
+2023_Bac_spe_DV_madagascar_J2_14_mars_2023_ex1	Intégrales — Primitive F sur R d’une fonction donnée
+2023_Bac_spe_DV_madagascar_J2_14_mars_2023_ex2	Suites — Convergence d’une suite définie par récurrence
+2023_Bac_spe_DV_madagascar_J2_14_mars_2023_ex3	Géométrie — Maison cubique accolée à un garage cubique
+2023_Bac_spe_DV_madagascar_J2_14_mars_2023_ex4	Probabilités — Société de production face à une opportunité
+2023_Bac_spe_Madagascar_DV_13_mars_2023_2_ex1	QCM — Comportement d’une suite : divergence ou convergence
+2023_Bac_spe_Madagascar_DV_13_mars_2023_2_ex2	Probabilités — Trottinettes électriques en ville française
+2023_Bac_spe_Madagascar_DV_13_mars_2023_2_ex3	Géométrie — Prisme droit à base trapézoïdale ABFE
+2023_Bac_spe_Madagascar_DV_13_mars_2023_2_ex4	Suites — Biologiste modélisant l’évolution d’une population
+2023_Bac_Spe_Metropole_Reunion_FK_12_septembre_2023_ex1	Probabilités — Test de dépistage de la paratuberculose
+2023_Bac_Spe_Metropole_Reunion_FK_12_septembre_2023_ex2	Fonctions — Courbe de la dérivée et tangente horizontale
+2023_Bac_Spe_Metropole_Reunion_FK_12_septembre_2023_ex3	Algorithmique — Fonction Python générant les termes d’une suite
+2023_Bac_Spe_Metropole_Reunion_FK_12_septembre_2023_ex4	QCM — Nature du triangle ABC : équilatéral ou rectangle
+2023_Caledonie_J1_28_08_23_DV_2_ex1	Probabilités — Location de bateaux de tourisme et réservations
+2023_Caledonie_J1_28_08_23_DV_2_ex2	Algorithmique — Fonction Python définissant une suite
+2023_Caledonie_J1_28_08_23_DV_2_ex3	QCM — Expression d’une primitive F sur R
+2023_Caledonie_J1_28_08_23_DV_2_ex4	Logarithme — Limites et variations d’une fonction logarithmique
+2023_Caledonie_spe_J2_29_08_23_DV_ex1	Géométrie — Cube ABCDEFGH d’arête 1 et vecteurs
+2023_Caledonie_spe_J2_29_08_23_DV_ex2	Fonctions — Convexité d’une courbe et tangente associée
+2023_Caledonie_spe_J2_29_08_23_DV_ex3	Suites — Suite (un) de premier terme 0 et convergence
+2023_Caledonie_spe_J2_29_08_23_DV_ex4	Probabilités — Club de 200 adhérents filles ou garçons
+2023_Corr_Spe_J2_Am_du_Sud_27_9_2023_DV_3_ex1	Probabilités — Joueur et cible : probabilité au premier tir
+2023_Corr_Spe_J2_Am_du_Sud_27_9_2023_DV_3_ex2	Géométrie — Vecteurs non colinéaires et points A, B, C
+2023_Corr_Spe_J2_Am_du_Sud_27_9_2023_DV_3_ex3	Suites — Relation vn = un − 2n + 1 et limites
+2023_Corr_Spe_J2_Am_du_Sud_27_9_2023_DV_3_ex4	Logarithme — Courbe C f, tangente et point d’inflexion
+2023_Corr_Spe_Metropole_Reunion_12_sept_23_FH_ex1	Probabilités — Paratuberculose et fiabilité du dépistage
+2023_Corr_Spe_Metropole_Reunion_12_sept_23_FH_ex2	Fonctions — Tangente horizontale (T) à la courbe dérivée
+2023_Corr_Spe_Metropole_Reunion_12_sept_23_FH_ex3	Algorithmique — Script Python de convergence, version corrigée
+2023_Corr_Spe_Metropole_Reunion_12_sept_23_FH_ex4	QCM — Classification du triangle ABC, sujet corrigé
+2023_Etranger_Europe_J2_22_mars_2023-2_ex1	Fonctions — Limites et convexité d’une fonction f définie sur R
+2023_Etranger_Europe_J2_22_mars_2023-2_ex2	Suites — Convergence de la suite (un) démontrée
+2023_Etranger_Europe_J2_22_mars_2023-2_ex3	Géométrie — Points A, B, C et produit scalaire
+2023_Etranger_Europe_J2_22_mars_2023-2_ex4	Probabilités — Chaîne de fabrication de pièces mécaniques
+2023_Etranger_EuropeJ1_21_mars_2023_DV_ex1	Logarithme — Interprétation graphique d’une limite
+2023_Etranger_EuropeJ1_21_mars_2023_DV_ex2	Probabilités — Préservation de l’environnement et sondage
+2023_Etranger_EuropeJ1_21_mars_2023_DV_ex3	Suites — Limites d’une suite et convexité d’une primitive
+2023_Etranger_EuropeJ1_21_mars_2023_DV_ex4	Géométrie — Repère orthonormé et droite de l’espace
+2023_La_Reunion_spe_J1_28_mars_2023_DV_ex1	Probabilités — Échantillon aléatoire de 30 personnes
+2023_La_Reunion_spe_J1_28_mars_2023_DV_ex2	Intégrales — Primitive quelconque de la fonction f
+2023_La_Reunion_spe_J1_28_mars_2023_DV_ex3	QCM — Valeur du terme u2 d’une suite récurrente
+2023_La_Reunion_spe_J1_28_mars_2023_DV_ex4	Géométrie — Cube ABCDEFGH avec arête AB de longueur 1
+2023_La_Reunion_spe_J2_DV_29_mars_2023_ex1	Probabilités — Commerçant vendant deux types de matelas
+2023_La_Reunion_spe_J2_DV_29_mars_2023_ex2	Algorithmique — Fonction Python « seuil » et arrêt d’une suite
+2023_La_Reunion_spe_J2_DV_29_mars_2023_ex3	Géométrie — Droite passant par A(1 ; 1 ; 0) de vecteur u
+2023_La_Reunion_spe_J2_DV_29_mars_2023_ex4	QCM — Limite de la fonction g en moins l’infini
+2023_Metropole_J2_21_mars_2023_DV_ex1	Probabilités — Communauté de joueurs d’un jeu vidéo
+2023_Metropole_J2_21_mars_2023_DV_ex2	Suites — Plus petit entier déterminé par une inéquation
+2023_Metropole_J2_21_mars_2023_DV_ex3	Géométrie — Point A(1 ; 1 ; 1) et projection orthogonale
+2023_Metropole_J2_21_mars_2023_DV_ex4	Logarithme — Fonction définie par un logarithme et limites
+2023_Metropole_spe_J1_20_mars_2023_DV_ex1	Probabilités — Technicien contrôlant des machines
+2023_Metropole_spe_J1_20_mars_2023_DV_ex2	Logarithme — Variations de f et résolution d’équation
+2023_Metropole_spe_J1_20_mars_2023_DV_ex3	Suites — FAQ d’entreprise et progression des réponses
+2023_Metropole_spe_J1_20_mars_2023_DV_ex4	Géométrie — Cube ABCDEFGH d’arête 1 et angle entre droites
+2023_Spe_J1_11_9_2023_Metropole_DV_ex1	Intégrales — Primitive F de f utilisée pour une suite
+2023_Spe_J1_11_9_2023_Metropole_DV_ex2	Géométrie — Points A, B, C et orthogonalité des droites
+2023_Spe_J1_11_9_2023_Metropole_DV_ex3	Probabilités — Test de dépistage et fiabilité dans une population
+2023_Spe_J1_11_9_2023_Metropole_DV_ex4	Logarithme — Convexité et point d’inflexion d’une courbe log
+2023_Spe_J1_Ameri_Sud_26_9_2023_DV_2_ex1	Algorithmique — Import Python « from lycee import * »
+2023_Spe_J1_Ameri_Sud_26_9_2023_DV_2_ex2	Probabilités — Pourcentage négligeable et loi binomiale
+2023_Spe_J1_Ameri_Sud_26_9_2023_DV_2_ex3	Géométrie — Repère orthonormé et équation paramétrique
+2023_Spe_J1_Ameri_Sud_26_9_2023_DV_2_ex4	Suites — Population de 3 000 individus en 2022, suite associée
+2023_Spe_J2_Am_du_Sud_27_9_2023_DV_2_ex1	Probabilités — Cible atteinte par un joueur, corrigé
+2023_Spe_J2_Am_du_Sud_27_9_2023_DV_2_ex2	Géométrie — Sphère S et plan tangent en K, corrigé
+2023_Spe_J2_Am_du_Sud_27_9_2023_DV_2_ex3	Algorithmique — Fonctions Python suite_u et suite_v
+2023_Spe_J2_Am_du_Sud_27_9_2023_DV_2_ex4	Fonctions — Courbe C f et tangente, dérivation et limites
+2023_Spe_Polynesie_sept_2023_ex1	Probabilités — Concession automobile et véhicules vendus
+2023_Spe_Polynesie_sept_2023_ex2	Fonctions — Convexité, point d’inflexion et tangente
+2023_Spe_Polynesie_sept_2023_ex3	Suites — Fonction f et suite récurrente associée
+2023_Spe_Polynesie_sept_2023_ex4	Géométrie — Vecteur directeur d’une droite dans l’espace
+2023_Terminale_spe_Polynesie_DV_3_mars_2023_ex1	Probabilités — Sondage et résultats en pourcentages
+2023_Terminale_spe_Polynesie_DV_3_mars_2023_ex2	Géométrie — Représentation paramétrique d’une droite
+2023_Terminale_spe_Polynesie_DV_3_mars_2023_ex3	QCM — Convexité du logarithme et exponentielle
+2023_Terminale_spe_Polynesie_DV_3_mars_2023_ex4	Logarithme — Variations de g et calcul de limites
+2023_Terminale_spe_Polynesie_J2_14_mars_2023_DV_ex1	Suites — Suite (un) définie sur les entiers naturels
+2023_Terminale_spe_Polynesie_J2_14_mars_2023_DV_ex2	Géométrie — Fonction f associant un point à tout réel t
+2023_Terminale_spe_Polynesie_J2_14_mars_2023_DV_ex3	Exponentielle — Fonction g exponentielle et point d’inflexion
+2023_Terminale_spe_Polynesie_J2_14_mars_2023_DV_ex4	QCM — Convergence d’une suite et logarithme
+2024_Corrrige_Spe_J1_Metropole_11_09_2024_FH_ex1	Géométrie — Cube ABCDEFGH, points I, K, L et droite ∆
+2024_Corrrige_Spe_J1_Metropole_11_09_2024_FH_ex2	Théorème des valeurs intermédiaires — Base d’un bonbon modélisée
+2024_Corrrige_Spe_J1_Metropole_11_09_2024_FH_ex3	Suites — Suite (tn) et relation de récurrence

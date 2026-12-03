@@ -1,0 +1,81 @@
+2025_Polynesie_spe_J1_17_06_2025_DV_2_ex4	Suites — Suite récurrente et fonction auxiliaire
+2025_Polynesie_spe_J2_18_06_2025_DV_ex1	Probabilités — Loi binomiale et probabilités conditionnelles
+2025_Polynesie_spe_J2_18_06_2025_DV_ex2	Fonctions — Tangente, convexité et point d’inflexion de f
+2025_Polynesie_spe_J2_18_06_2025_DV_ex3	Géométrie — Points de l’espace et droites paramétriques
+2025_Polynesie_spe_J2_18_06_2025_DV_ex4	Intégrales — Primitives impliquant le logarithme népérien
+2026_Amerique_du_Nord_21_05_2026_DV-2_ex1	Probabilités — Stock de tomates de deux fournisseurs
+2026_Amerique_du_Nord_21_05_2026_DV-2_ex2	Suites — Convergence retrouvée par une autre méthode
+2026_Amerique_du_Nord_21_05_2026_DV-2_ex3	Géométrie — Droite passant par le point D de l’espace
+2026_Amerique_du_Nord_21_05_2026_DV-2_ex4	Fonctions — Variations de f sur un intervalle ouvert
+2026_Amerique_du_Nord_J1_spe_20_05_2026_FK_ex1	Probabilités — Abonnements d’une plateforme musicale
+2026_Amerique_du_Nord_J1_spe_20_05_2026_FK_ex2	Suites — Propagation de la perche-soleil envahissante
+2026_Amerique_du_Nord_J1_spe_20_05_2026_FK_ex3	Géométrie — Configuration spatiale en centimètres
+2026_Amerique_du_Nord_J1_spe_20_05_2026_FK_ex4	Logarithme — Convexité de f mêlant ln et terme linéaire
+2026_BAC_general_spe_J2_20-11-2026_Nouvelle-Caledonie_DV_ex1	Probabilités — Choix d’un étudiant dans un laboratoire
+2026_BAC_general_spe_J2_20-11-2026_Nouvelle-Caledonie_DV_ex2	Géométrie — Sécation des droites (AB) et (DE)
+2026_BAC_general_spe_J2_20-11-2026_Nouvelle-Caledonie_DV_ex3	Intégrales — Calcul d’une primitive et d’une intégrale
+2026_BAC_general_spe_J2_20-11-2026_Nouvelle-Caledonie_DV_ex4	Exponentielle — Étude de la fonction ln(1 + eˣ)
+2026_BAC_general_specialite_J2_Sujet_17-06-2026_Polynesie_DV-v3_ex1	Probabilités — Échantillons de 15 000 lycéennes
+2026_BAC_general_specialite_J2_Sujet_17-06-2026_Polynesie_DV-v3_ex2	Algorithmique — Script Python pour une suite récurrente
+2026_BAC_general_specialite_J2_Sujet_17-06-2026_Polynesie_DV-v3_ex3	Géométrie — Vecteurs et droites dans un repère orthonormal
+2026_BAC_general_specialite_J2_Sujet_17-06-2026_Polynesie_DV-v3_ex4	Intégrales — Limites et intégrale d’une fonction
+2026_BAC_General_Specialite_Sujet_J1_metropole_FK-v2_ex1	Probabilités — Navire entre deux ports méditerranéens
+2026_BAC_General_Specialite_Sujet_J1_metropole_FK-v2_ex2	Géométrie — Orthogonalité de deux vecteurs de l’espace
+2026_BAC_General_Specialite_Sujet_J1_metropole_FK-v2_ex3	Suites — Température d’une pièce chauffée
+2026_BAC_General_Specialite_Sujet_J1_metropole_FK-v2_ex4	Logarithme — Tangente à la courbe et valeur approchée
+2026_BAC_generale_spe_J1_19-11-2026_Nouvelle-Caledonie_SD_ex1	Géométrie — Points A et B dans un repère orthonormal
+2026_BAC_generale_spe_J1_19-11-2026_Nouvelle-Caledonie_SD_ex2	Probabilités — Tirage de trois personnes par les organisateurs
+2026_BAC_generale_spe_J1_19-11-2026_Nouvelle-Caledonie_SD_ex3	Suites — Suite définie par récurrence et limites
+2026_BAC_generale_spe_J1_19-11-2026_Nouvelle-Caledonie_SD_ex4	Intégrales — Intégrale de ln(x)/x de 1 à 2
+2026_Bac_generale_specialite_J1_Sujet_2026-06-16_Antilles-Guyane_DV-v2_ex1	Probabilités — Contrôles médicaux selon l’état du réacteur
+2026_Bac_generale_specialite_J1_Sujet_2026-06-16_Antilles-Guyane_DV-v2_ex2	Suites — Concentration d’un médicament chez un patient
+2026_Bac_generale_specialite_J1_Sujet_2026-06-16_Antilles-Guyane_DV-v2_ex3	Géométrie — Vecteurs normaux et équation de droite
+2026_Bac_generale_specialite_J1_Sujet_2026-06-16_Antilles-Guyane_DV-v2_ex4	Fonctions — Concavité de f sur [1/2 ; +∞[
+2026_BAC_generale_specialite_J1_Sujet_2026-11-12_Amerique-du-Sud_DV-v5_ex1	Probabilités — Risque d’infection selon le service hospitalier
+2026_BAC_generale_specialite_J1_Sujet_2026-11-12_Amerique-du-Sud_DV-v5_ex2	Géométrie — Les points A, B et C de l’espace
+2026_BAC_generale_specialite_J1_Sujet_2026-11-12_Amerique-du-Sud_DV-v5_ex3	Algorithmique — Test de convexité sur [−2 ; −1]
+2026_BAC_generale_specialite_J1_Sujet_2026-11-12_Amerique-du-Sud_DV-v5_ex4	Suites — Suite récurrente et fonction x(2 − ln x)
+2026_BAC_generale_specialite_J2_2026-06-17_Metropole_FK-v4_ex1	Géométrie — Points A, B, C en coordonnées spatiales
+2026_BAC_generale_specialite_J2_2026-06-17_Metropole_FK-v4_ex2	Suites — Renouvellement de l’eau d’un bassin à truites
+2026_BAC_generale_specialite_J2_2026-06-17_Metropole_FK-v4_ex3	Probabilités — Loi des grands nombres et Tchebychev
+2026_BAC_generale_specialite_J2_2026-06-17_Metropole_FK-v4_ex4	Fonctions — Dimension de 0,3 cm imposée par le client
+2026_BAC_generale_specialite_J2_Sujet_2025-09-09_Metropole_DV-v2_ex1	Probabilités — Modélisation d’une succession d’essais
+2026_BAC_generale_specialite_J2_Sujet_2025-09-09_Metropole_DV-v2_ex2	Exponentielle — Fonction (3x − 1)eˣ et tangente
+2026_BAC_generale_specialite_J2_Sujet_2025-09-09_Metropole_DV-v2_ex3	Suites — Suite liée au logarithme népérien
+2026_BAC_generale_specialite_J2_Sujet_2025-09-09_Metropole_DV-v2_ex4	Géométrie — Repère orthonormal d’unité 1 cm
+2026_BAC_generale_specialite_J2_Sujet_2026-06-11_Centres-etrangers_FK-v4_ex1	Géométrie — Points A, B, C et H dans l’espace
+2026_BAC_generale_specialite_J2_Sujet_2026-06-11_Centres-etrangers_FK-v4_ex2	Probabilités — Réseau social chez les 15 ans et plus
+2026_BAC_generale_specialite_J2_Sujet_2026-06-11_Centres-etrangers_FK-v4_ex3	Suites — Suite récurrente a₀ = 2 définie par ln
+2026_BAC_generale_specialite_J2_Sujet_2026-06-11_Centres-etrangers_FK-v4_ex4	Intégrales — Courbes de trois fonctions et calcul d’aire
+2026_BAC_generale_specialite_J2_Sujet_2026-06-17_Antilles-Guyane_FK-v1_ex1	Probabilités — Réseau de communication à relais en chaîne
+2026_BAC_generale_specialite_J2_Sujet_2026-06-17_Antilles-Guyane_FK-v1_ex2	Géométrie — Module tétraédrique dans une salle d’escalade
+2026_BAC_generale_specialite_J2_Sujet_2026-06-17_Antilles-Guyane_FK-v1_ex3	Intégrales — Recherche de primitives sur un intervalle
+2026_BAC_generale_specialite_J2_Sujet_2026-06-17_Antilles-Guyane_FK-v1_ex4	Fonctions — Courbe C₂, tangente et point d’inflexion
+2026_BAC_generale_specialite_J2_Sujet_2026-11-13_Amerique-du-Sud_DV-1_ex1	Probabilités — Sac de dix boules numérotées de 0 à 9
+2026_BAC_generale_specialite_J2_Sujet_2026-11-13_Amerique-du-Sud_DV-1_ex2	Suites — Étude des cas a = 0 et a = 1
+2026_BAC_generale_specialite_J2_Sujet_2026-11-13_Amerique-du-Sud_DV-1_ex3	Logarithme — Stabilisation de la population d’une espèce
+2026_BAC_generale_specialite_J2_Sujet_2026-11-13_Amerique-du-Sud_DV-1_ex4	Géométrie — Points R, S et T dans l’espace
+2026_BAC_Spe_J2_Asie_juin_2026_FK_ex1	Suites — Modèle de croissance et interprétation d’une limite
+2026_BAC_Spe_J2_Asie_juin_2026_FK_ex2	Probabilités — Lancers-francs d’un joueur de basket
+2026_BAC_Spe_J2_Asie_juin_2026_FK_ex3	Géométrie — Projection orthogonale dans un repère
+2026_BAC_Spe_J2_Asie_juin_2026_FK_ex4	Fonctions — Convexité et point d’inflexion d’une courbe
+2026_Bac_spe_Polynesie_J1_16_06_2026_DV_ex1	Probabilités — Planches en mousse d’une école de surf
+2026_Bac_spe_Polynesie_J1_16_06_2026_DV_ex2	Algorithmique — Script Python et point d’inflexion
+2026_Bac_spe_Polynesie_J1_16_06_2026_DV_ex3	Suites — Lecture graphique d’une suite (uₙ)
+2026_Bac_spe_Polynesie_J1_16_06_2026_DV_ex4	Géométrie — Quatre points A, B, C et D de l’espace
+2026_BAC_Specialite_Sujet_2026_J1_Asie_FK_ex1	Suites — Tireur à l’arc visant le centre d’une cible
+2026_BAC_Specialite_Sujet_2026_J1_Asie_FK_ex2	Probabilités — Loi binomiale de paramètres 3 et p
+2026_BAC_Specialite_Sujet_2026_J1_Asie_FK_ex3	Géométrie — Repère orthonormal et droite de l’espace
+2026_BAC_Specialite_Sujet_2026_J1_Asie_FK_ex4	Fonctions — Nombres r et s avec 0 < r < s < π
+2026_BAC_Specialite_Sujet_2026_J1_Centres_Etrangers_FK-v3-2_ex1	Probabilités — Normes de fabrication des lames d’escrime
+2026_BAC_Specialite_Sujet_2026_J1_Centres_Etrangers_FK-v3-2_ex2	Suites — Convergence d’une suite récurrente
+2026_BAC_Specialite_Sujet_2026_J1_Centres_Etrangers_FK-v3-2_ex3	Géométrie — Droites et plans dans le cube ABCDEFGH
+2026_BAC_Specialite_Sujet_2026_J1_Centres_Etrangers_FK-v3-2_ex4	Logarithme — Tangente à la courbe de ln(x)/x²
+2026_cor_bac2026_AN_Pitoun_j1_ex1	Probabilités — Partition de Ω en événements E, C et F
+2026_cor_bac2026_AN_Pitoun_j1_ex2	Algorithmique — Modèle continu et stabilisation à 2 000
+2026_cor_bac2026_AN_Pitoun_j1_ex3	Géométrie — Hauteur issue de S et milieu J de [BC]
+2026_cor_bac2026_AN_Pitoun_j1_ex4	Logarithme — Comparaison de f avec 2x − 5 + 5ln(2)
+2026_Metropole_J_spe_8osep_2026_ex1	Probabilités — Loi binomiale et résultats au dixième
+2026_Metropole_J_spe_8osep_2026_ex2	Algorithmique — Fonction seuil() d’un script Python
+2026_Metropole_J_spe_8osep_2026_ex3	Géométrie — Distance entre points et droites de l’espace
+2026_Metropole_J_spe_8osep_2026_ex4	Fonctions — Variations de g sur [0 ; +∞[

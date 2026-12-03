@@ -5,6 +5,7 @@ const chapterSelect = document.getElementById('chapter-select');
 const difficultySelect = document.getElementById('difficulty-select');
 const yearSelect = document.getElementById('year-select');
 const centerSelect = document.getElementById('center-select');
+const corrigeSelect = document.getElementById('corrige-select');
 const sortSelect = document.getElementById('sort-select');
 const resetBtn = document.getElementById('reset-btn');
 const resultsGrid = document.getElementById('results-grid');
@@ -91,6 +92,7 @@ function computeFiltered() {
   const diff = difficultySelect.value;
   const yr = yearSelect.value;
   const ctr = centerSelect.value;
+  const corr = corrigeSelect.value;
   const sortBy = sortSelect.value;
 
   currentFiltered = exercises.filter(ex => {
@@ -98,8 +100,10 @@ function computeFiltered() {
     if (diff && ex.difficulty !== diff) return false;
     if (yr && String(ex.year) !== yr) return false;
     if (ctr && (ex.center || 'Autre') !== ctr) return false;
+    if (corr === 'yes' && !ex.corrigePdf) return false;
+    if (corr === 'no' && ex.corrigePdf) return false;
     if (q) {
-      const hay = `${ex.header} ${ex.file} ${ex.primaryChapter} ${ex.center || ''} ${ex.text}`.toLowerCase();
+      const hay = `${ex.title || ''} ${ex.header} ${ex.file} ${ex.primaryChapter} ${ex.center || ''} ${ex.text}`.toLowerCase();
       if (!hay.includes(q)) return false;
     }
     return true;
@@ -135,16 +139,19 @@ function renderCards() {
           <span class="badge badge-year">${ex.year}</span>
           <span class="badge badge-center">${ex.center || 'Autre'}</span>
           <span class="badge badge-${ex.difficulty}">${ex.difficulty}</span>
+          ${ex.corrigePdf ? '<span class="badge badge-corrige">Corrigé</span>' : ''}
         </div>
-        <h3 class="card-title">${ex.header}</h3>
+        <h3 class="card-title"></h3>
         <div><span class="badge badge-chapter">${ex.primaryChapter}</span></div>
         <p class="card-excerpt"></p>
       </div>
       <div class="card-actions">
         <button class="btn-primary btn-open" type="button">Voir l'exo (PDF)</button>
+        ${ex.corrigePdf ? `<a class="btn-secondary btn-corrige" href="${ex.corrigePdf}" target="_blank" rel="noopener">Corrigé</a>` : ''}
       </div>
     `;
 
+    card.querySelector('.card-title').textContent = ex.title || ex.header;
     card.querySelector('.card-excerpt').textContent = ex.summary || ex.excerpt;
     card.querySelector('.btn-open').addEventListener('click', () => openModalAt(idx));
     fragment.appendChild(card);
@@ -173,8 +180,10 @@ function openModalAt(idx) {
   showingCorrige = false;
   const ex = currentFiltered[idx];
 
-  modalTitle.textContent = `${ex.header} (${ex.year} • ${ex.center || 'Autre'})`;
+  modalTitle.textContent = `${ex.title || ex.header}`;
   modalMeta.innerHTML = `
+    <span class="badge badge-year">${ex.year}</span>
+    <span class="badge badge-center">${ex.center || 'Autre'}</span>
     <span class="badge badge-${ex.difficulty}">${ex.difficulty}</span>
     ${ex.chapters.map(c => `<span class="badge badge-chapter">${c}</span>`).join('')}
   `;
@@ -182,6 +191,7 @@ function openModalAt(idx) {
   const exoUrl = ex.exoPdf || ex.file;
   modalPdfFrame.src = exoUrl;
   modalExoPdfLink.href = exoUrl;
+  modalExoPdfLink.textContent = 'Ouvrir seul';
   modalPdfLink.href = ex.file;
 
   if (ex.corrigePdf) {
@@ -194,11 +204,13 @@ function openModalAt(idx) {
   modalPrevBtn.disabled = idx === 0;
   modalNextBtn.disabled = idx === currentFiltered.length - 1;
   modal.classList.remove('hidden');
+  document.body.classList.add('modal-open');
 }
 
 function closeModal() {
   modal.classList.add('hidden');
   modalPdfFrame.src = '';
+  document.body.classList.remove('modal-open');
   currentModalIndex = -1;
 }
 
@@ -208,6 +220,7 @@ chapterSelect.addEventListener('change', computeFiltered);
 difficultySelect.addEventListener('change', computeFiltered);
 yearSelect.addEventListener('change', computeFiltered);
 centerSelect.addEventListener('change', computeFiltered);
+corrigeSelect.addEventListener('change', computeFiltered);
 sortSelect.addEventListener('change', computeFiltered);
 
 resetBtn.addEventListener('click', () => {
@@ -216,6 +229,7 @@ resetBtn.addEventListener('click', () => {
   difficultySelect.value = '';
   yearSelect.value = '';
   centerSelect.value = '';
+  corrigeSelect.value = '';
   sortSelect.value = 'year-desc';
   computeFiltered();
 });
@@ -260,7 +274,10 @@ modalCorrigeBtn.addEventListener('click', () => {
   const ex = currentFiltered[currentModalIndex];
   if (!ex || !ex.corrigePdf) return;
   showingCorrige = !showingCorrige;
-  modalPdfFrame.src = showingCorrige ? ex.corrigePdf : (ex.exoPdf || ex.file);
+  const currentUrl = showingCorrige ? ex.corrigePdf : (ex.exoPdf || ex.file);
+  modalPdfFrame.src = currentUrl;
+  modalExoPdfLink.href = currentUrl;
+  modalExoPdfLink.textContent = showingCorrige ? 'Corrigé seul' : 'Ouvrir seul';
   modalCorrigeBtn.textContent = showingCorrige ? "Voir l'énoncé" : 'Voir le corrigé';
 });
 
@@ -277,3 +294,8 @@ applyTheme();
 applyViewMode();
 initFilters();
 computeFiltered();
+
+// Sur mobile, les filtres sont repliés par défaut pour laisser les exercices visibles.
+if (window.matchMedia('(max-width: 720px)').matches) {
+  filtersCard.classList.add('mobile-collapsed');
+}

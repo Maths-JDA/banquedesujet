@@ -1,28 +1,27 @@
 {
-  "totalExercises": 778,
+  "totalExercises": 781,
   "byYear": {
-    "2021": 71,
+    "2021": 69,
     "2022": 152,
     "2023": 176,
-    "2024": 153,
+    "2024": 156,
     "2025": 152,
-    "2026": 74
+    "2026": 76
   },
   "byChapter": {
-    "Probabilités conditionnelles et indépendance": 97,
-    "Suites numériques et récurrence": 194,
-    "Géométrie dans l'espace": 195,
-    "Dérivation et convexité": 123,
-    "Limites et continuité (TVI)": 28,
-    "Algorithmique et Python": 38,
-    "Autre / Transversal": 4,
-    "Logarithme népérien": 38,
-    "Loi binomiale et loi des grands nombres": 45,
-    "Primitives et intégrales": 16
+    "Géométrie dans l'espace": 196,
+    "Loi binomiale et loi des grands nombres": 181,
+    "Suites numériques et récurrence": 180,
+    "Dérivation et convexité": 151,
+    "Primitives et intégrales": 34,
+    "Algorithmique et Python": 25,
+    "Logarithme népérien": 12,
+    "Autre / Transversal": 2
   },
   "byDifficulty": {
-    "Moyen": 362,
-    "Facile": 211,
-    "Difficile": 205
-  }
+    "Difficile": 577,
+    "Moyen": 198,
+    "Facile": 6
+  },
+  "withCorrige": 423
 }
