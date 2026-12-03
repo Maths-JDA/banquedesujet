@@ -241,10 +241,12 @@ body.modal-open { overflow: hidden; overscroll-behavior: contain; }
 /* Grid & Cards */
 .results-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
-  gap: var(--space-lg);
-  padding-bottom: var(--space-lg);
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: var(--space-md);
+  padding-bottom: var(--space-md);
 }
+.results-grid .card { transition: box-shadow 0.15s ease; }
+.results-grid .card:hover { box-shadow: 0 4px 12px rgba(34, 28, 24, 0.04); }
 
 .results-grid.list-view {
   grid-template-columns: 1fr;
@@ -256,10 +258,10 @@ body.modal-open { overflow: hidden; overscroll-behavior: contain; }
   border: 1px solid var(--color-border-subtle);
   border-top: 4px solid var(--color-border-strong);
   border-radius: 6px;
-  padding: var(--space-lg);
+  padding: var(--space-md);
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: var(--space-sm);
   transition: box-shadow 0.15s ease;
 }
 
