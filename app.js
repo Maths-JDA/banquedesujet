@@ -154,7 +154,18 @@ function renderCards() {
 
     card.querySelector('.card-title').textContent = ex.title || ex.header;
     card.querySelector('.card-excerpt').textContent = ex.summary || ex.excerpt;
-    card.querySelector('.btn-open').addEventListener('click', () => openModalAt(idx));
+    // Gestion du clic sur toute la carte (mobile) + bouton "Voir l'exo" conservé pour desktop
+    card.addEventListener('click', (e) => {
+      // Sur mobile, le clic sur la carte ouverte le modal (à l'exception des clics sur les liens internes)
+      if (window.matchMedia('(max-width: 720px)').matches) {
+        e.stopPropagation();
+        openModalAt(idx);
+      }
+    });
+    card.querySelector('.btn-open')?.addEventListener('click', (e) => {
+      e.stopPropagation();
+      openModalAt(idx);
+    });
     card.querySelector('.btn-download')?.addEventListener('click', (e) => {
       e.stopPropagation();
       const pdf = e.target.dataset.pdf;

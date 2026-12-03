@@ -558,36 +558,34 @@ body.modal-open { overflow: hidden; overscroll-behavior: contain; }
   #reset-btn { min-height: 44px; }
 
   .results-grid { grid-template-columns: 1fr; gap: 12px; }
-  .card { padding: 14px 16px; gap: 8px; border-top-width: 3px; }
+  .card { padding: 12px 10px; gap: 6px; border-top-width: 3px; }
   .results-grid.list-view .card {
     flex-direction: column;
     align-items: stretch;
-    padding: 14px 16px;
+    padding: 10px 8px;
     border-top-width: 3px;
     border-left-width: 1px;
+    cursor: pointer;
   }
   .results-grid.list-view .card-main { min-width: 0; }
-  .card-top { gap: 5px; }
-  .badge { font-size: 0.68rem; padding: 4px 7px; }
+  .card-top { gap: 2px; justify-content: flex-start; }
+  .badge { font-size: 0.6rem; padding: 3px 5px; }
   .card-title {
-    font-size: 1.02rem;
-    line-height: 1.35;
-    display: -webkit-box;
-    -webkit-line-clamp: 3;
-    -webkit-box-orient: vertical;
-    overflow: hidden;
-    overflow-wrap: anywhere;
-  }
-  .card-excerpt {
-    font-size: 0.8rem;
+    font-size: 0.95rem;
+    line-height: 1.3;
     display: -webkit-box;
     -webkit-line-clamp: 2;
     -webkit-box-orient: vertical;
     overflow: hidden;
+    overflow-wrap: anywhere;
   }
-  .card-actions { padding-top: 4px; gap: 6px; }
-  .btn-open { flex: 2; width: auto; min-width: 0; min-height: 44px; }
-  .btn-corrige { flex: 1; min-width: 0; min-height: 44px; padding: 8px 6px; }
+  .card-excerpt { display: none; }
+  /* Mobile : seulement les badges essentiels (niveau + corrigé) */
+  .badge-year, .badge-center, .badge-chapter { display: none; }
+  .btn-open { display: none; }
+  .card-actions { gap: 4px; padding-top: 4px; }
+  .btn-corrige { width: 100%; justify-content: center; flex-shrink: 0; font-size: 0.7rem; padding: 4px 6px; }
+  .btn-download { display: none; }
 
   .load-more-wrap { padding: 8px 0 32px; }
   #load-more-btn { width: 100%; min-height: 46px; }
