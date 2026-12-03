@@ -146,14 +146,15 @@ body {
   background: var(--color-bg-inverse);
   color: var(--color-text-inverse);
   border: 1px solid var(--color-bg-inverse);
-  padding: 7px 14px;
+  padding: 6px 12px;
+  font-size: 0.84rem;
 }
 
 .btn-primary:hover { opacity: 0.9; }
 .btn-sm { padding: 5px 9px; font-size: 0.8125rem; }
 
 body.modal-open { overflow: hidden; overscroll-behavior: contain; }
-.btn-corrige { min-height: 34px; padding: 6px 10px; }
+.btn-corrige { min-height: 34px; padding: 6px 10px; font-size: 0.84rem; }
 
 /* Toolbar */
 .mobile-toolbar {
@@ -271,18 +272,18 @@ body.modal-open { overflow: hidden; overscroll-behavior: contain; }
   align-items: center;
   justify-content: space-between;
   flex-wrap: wrap;
-  gap: var(--space-md);
-  padding: 14px 20px;
+  gap: var(--space-sm);
+  padding: 12px 16px;
   border-top-width: 1px;
   border-left: 4px solid var(--color-border-strong);
 }
 
 .results-grid.list-view .card-main {
   flex: 1;
-  min-width: 240px;
+  min-width: 200px;
   display: flex;
   flex-direction: column;
-  gap: 4px;
+  gap: 3px;
 }
 
 .results-grid.list-view .card-excerpt { display: none; }
@@ -290,19 +291,19 @@ body.modal-open { overflow: hidden; overscroll-behavior: contain; }
 .card-top {
   display: flex;
   align-items: center;
-  gap: 6px;
+  gap: 4px;
   flex-wrap: wrap;
 }
 
 .badge {
   display: inline-flex;
   align-items: center;
-  padding: 3px 8px;
+  padding: 2px 6px;
   border-radius: 4px;
-  font-size: 0.72rem;
+  font-size: 0.65rem;
   font-weight: 500;
   text-transform: uppercase;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.06em;
   background: var(--color-bg-subtle);
   color: var(--color-text-muted);
 }
@@ -361,6 +362,21 @@ body.modal-open { overflow: hidden; overscroll-behavior: contain; }
   flex-wrap: wrap;
   padding-top: 6px;
 }
+
+/* Téléchargement PDF */
+.btn-download {
+  padding: 6px 10px;
+  font-size: 0.84rem;
+  border-radius: 4px;
+  border: 1px solid var(--color-border-subtle);
+  background: var(--color-bg-subtle);
+  color: var(--color-text-main);
+  cursor: pointer;
+  transition: background 0.15s ease;
+  min-width: 80px;
+  text-align: center;
+}
+.btn-download:hover { background: var(--color-bg-subtle); border-color: var(--color-border-strong); }
 
 .btn-status {
   padding: 5px 9px;

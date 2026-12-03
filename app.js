@@ -148,12 +148,23 @@ function renderCards() {
       <div class="card-actions">
         <button class="btn-primary btn-open" type="button">Voir l'exo (PDF)</button>
         ${ex.corrigePdf ? `<a class="btn-secondary btn-corrige" href="${ex.corrigePdf}" target="_blank" rel="noopener">Corrigé</a>` : ''}
+        ${ex.exoPdf ? `<button class="btn-download" title="Télécharger le PDF" aria-label="Télécharger le PDF" data-pdf="${ex.exoPdf}">Télécharger</button>` : ''}
       </div>
     `;
 
     card.querySelector('.card-title').textContent = ex.title || ex.header;
     card.querySelector('.card-excerpt').textContent = ex.summary || ex.excerpt;
     card.querySelector('.btn-open').addEventListener('click', () => openModalAt(idx));
+    card.querySelector('.btn-download')?.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const pdf = e.target.dataset.pdf;
+      if (pdf) {
+        const a = document.createElement('a');
+        a.href = pdf;
+        a.download = pdf.split('/').pop().replace('.pdf', '') || 'exercice';
+        a.click();
+      }
+    });
     fragment.appendChild(card);
   });
 
@@ -193,6 +204,12 @@ function openModalAt(idx) {
   modalExoPdfLink.href = exoUrl;
   modalExoPdfLink.textContent = 'Ouvrir seul';
   modalPdfLink.href = ex.file;
+
+  // Bouton de téléchargement dans le modal
+  const modalDownloadBtn = document.getElementById('modal-download-btn');
+  if (modalDownloadBtn) {
+    modalDownloadBtn.dataset.pdf = ex.exoPdf || ex.file;
+  }
 
   if (ex.corrigePdf) {
     modalCorrigeBtn.classList.remove('hidden');
@@ -280,6 +297,20 @@ modalCorrigeBtn.addEventListener('click', () => {
   modalExoPdfLink.textContent = showingCorrige ? 'Corrigé seul' : 'Ouvrir seul';
   modalCorrigeBtn.textContent = showingCorrige ? "Voir l'énoncé" : 'Voir le corrigé';
 });
+
+const modalDownloadBtn = document.getElementById('modal-download-btn');
+if (modalDownloadBtn) {
+  modalDownloadBtn.addEventListener('click', (e) => {
+    e.stopPropagation();
+    const pdf = modalDownloadBtn.dataset.pdf;
+    if (pdf) {
+      const a = document.createElement('a');
+      a.href = pdf;
+      a.download = pdf.split('/').pop().replace('.pdf', '') || 'exercice';
+      a.click();
+    }
+  });
+}
 
 modalBackdrop.addEventListener('click', closeModal);
 modalClose.addEventListener('click', closeModal);
