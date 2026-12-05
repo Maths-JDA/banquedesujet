@@ -7,7 +7,7 @@ Le découpage est réalisé aux coordonnées exactes du texte (PyMuPDF) : chaque
 ## Fonctionnalités
 - Filtrage par **chapitre / notion**, **difficulté** (`Facile`, `Moyen`, `Difficile`), **année** (`2021`–`2026`) et **recherche par mot-clé**.
 - Chaque carte porte un **intitulé rédigé et unique** (thème + contexte), sans titre générique du type « Exercice 1 – 5 points » ni phrase brute extraite du PDF.
-- Interface optimisée pour mobile : filtres repliables, cibles tactiles larges, cartes en une colonne, visionneuse plein écran.
+- Interface optimisée pour mobile : filtres repliables, cibles tactiles larges, visionneuse plein écran. Deux modes clairement distincts : **mosaïque** (tuiles sur 2 colonnes, bordure haute) et **liste** (lignes compactes pleine largeur, bordure gauche). Le mode actif est mis en évidence dans la barre d'outils ; seuls les badges niveau et corrigé sont affichés, la carte entière est cliquable pour ouvrir le PDF.
 - **Corrigés intégrés** pour 423 exercices : bouton « Voir le corrigé » dans la visionneuse, lien direct « Corrigé » sur les cartes, badge « Corrigé » et filtre dédié.
 - Visionneuse intégrée affichant **uniquement le PDF de l'exercice sélectionné**.
 - Accès direct au sujet complet.
