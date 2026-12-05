@@ -2,7 +2,7 @@
 
 Site statique regroupant **781 exercices** extraits des sujets APMEP de Terminale Générale (2021–2026), segmentés par exercice individuel (PDF dédié), classés par chapitre/notion et par niveau de difficulté.
 
-Le découpage est réalisé aux coordonnées exactes du texte (PyMuPDF) : chaque PDF d'exercice ou de corrigé est rogné à la hauteur réelle de l'énoncé, sans chevauchement ni troncature, y compris lorsque plusieurs exercices partagent une même page.
+Le découpage est réalisé aux coordonnées exactes du texte (PyMuPDF) : chaque PDF d'exercice ou de corrigé est rogné à la hauteur réelle de l'énoncé, sans chevauchement ni troncature, y compris lorsque plusieurs exercices partagent une même page. La frontière entre deux exercices est placée à **0,5 pt au-dessus de l'en-tête suivant** : assez près pour inclure la dernière ligne (même quand sa boîte est haute, ex. un numéro de question sur une formule), sans jamais absorber l'en-tête de l'exercice suivant. Deux contrôles automatisés vérifient qu'aucune ligne n'est coupée (`tools/check_cut_lines.py`) et qu'aucun PDF ne contient un numéro d'exercice incohérent (`tools/check_segments.py`).
 
 ## Fonctionnalités
 - Filtrage par **chapitre / notion**, **difficulté** (`Facile`, `Moyen`, `Difficile`), **année** (`2021`–`2026`) et **recherche par mot-clé**.
@@ -13,12 +13,14 @@ Le découpage est réalisé aux coordonnées exactes du texte (PyMuPDF) : chaque
 - Accès direct au sujet complet.
 
 ## Régénération des données
-1. `python tools/segment_pdfs.py` — découpage des sujets par exercice.
-2. `node tools/generate_summaries.js` — résumés par notions.
-3. `python tools/apply_curated_titles.py` — intitulés rédigés (`tools/titles_batch_*.txt`). `node tools/generate_titles.js` reste disponible comme génération automatique de secours.
-4. `node tools/download_corriges.js` — téléchargement des corrigés APMEP (si nécessaire).
-5. `python tools/attach_corriges.py` — découpage et rattachement des corrigés.
-6. `python tools/check_segments.py` — contrôle des PDF générés.
+1. `python tools/preserve_metadata.py save` — sauvegarde des titres et résumés (avant régénération).
+2. `python tools/segment_pdfs.py` — découpage des sujets par exercice (frontières à `-0,5 pt`, sans coupure de ligne).
+3. `python tools/preserve_metadata.py restore` — restauration des titres et résumés.
+4. `python tools/attach_corriges.py` — découpage et rattachement des corrigés.
+5. `python tools/check_segments.py` — contrôle des numéros d'exercice (doit afficher 0 anomalie).
+6. `python tools/check_cut_lines.py` — contrôle des lignes coupées (doit afficher 0 anomalie).
+
+`tools/diagnose_segments.py` et `tools/inspect_headers.py` sont des outils de diagnostic ponctuels. `tools/generate_summaries.js`, `tools/apply_curated_titles.py` et `tools/generate_titles.js` restent disponibles comme générations automatiques de secours.
 
 ## Publication sur GitHub Pages
 1. Créez un dépôt sur GitHub et poussez ce dossier sur la branche `main`.

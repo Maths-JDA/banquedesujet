@@ -53,14 +53,20 @@ def detect_headers(doc):
     return found
 
 
-def segment_bounds(headers, total_pages, page_height):
-    """Délimite chaque segment : (début page/y, fin page/y)."""
+def segment_bounds(headers, total_pages, page_height, doc=None):
+    """Délimite chaque segment : (début page/y, fin page/y).
+
+    La frontière est placée à 0,5 pt au-dessus de l'en-tête suivant :
+    assez près pour inclure la dernière ligne de l'exercice précédent
+    (même lorsque sa boîte est haute, ex. un numéro de question sur une
+    formule), sans jamais inclure l'en-tête de l'exercice suivant.
+    """
     bounds = []
     for i, h in enumerate(headers):
-        start = (h["page"], max(0.0, h["y"] - 3))
+        start = (h["page"], max(0.0, h["y"] - 1))
         if i + 1 < len(headers):
             nxt = headers[i + 1]
-            end = (nxt["page"], max(0.0, nxt["y"] - 3))
+            end = (nxt["page"], max(0.0, nxt["y"] - 0.5))
         else:
             end = (total_pages - 1, page_height)
         bounds.append((start, end))
@@ -161,7 +167,7 @@ def main():
             print(f"Attention : aucun exercice détecté dans {path}")
             doc.close()
             continue
-        bounds = segment_bounds(headers, doc.page_count, doc[0].rect.height)
+        bounds = segment_bounds(headers, doc.page_count, doc[0].rect.height, doc)
         occurrences = Counter()
         center = center_for(stem)
 

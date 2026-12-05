@@ -1,0 +1,3126 @@
+{
+  "2021_Annee_2021_spe_DV_ex1_1": {
+    "title": "Probabilités — Test anti-dopage et arbre pondéré",
+    "summary": "Primitives et calcul intégral, probabilités conditionnelles, espérance mathématique."
+  },
+  "2021_Annee_2021_spe_DV_ex2_1": {
+    "title": "Suites — Biologiste et population d’une espèce animale",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2021_Annee_2021_spe_DV_ex3_1": {
+    "title": "Géométrie — Milieux I et J dans le cube ABCDEFGH",
+    "summary": "Équation de tangente, convexité et point d’inflexion, fonction logarithme."
+  },
+  "2021_Annee_2021_spe_DV_ex1_2": {
+    "title": "Suites — Espèce animale comptant 10 000 individus",
+    "summary": "Démonstration par récurrence, calcul de limites."
+  },
+  "2021_Annee_2021_spe_DV_ex2_2": {
+    "title": "Probabilités — Test de dépistage et probabilités conditionnelles",
+    "summary": "Primitives et calcul intégral."
+  },
+  "2021_Annee_2021_spe_DV_ex3_2": {
+    "title": "Géométrie — Cube ABCDEFGH d’arête unité",
+    "summary": "Calcul de limites, équation de tangente, convexité et point d’inflexion."
+  },
+  "2021_Annee_2021_spe_DV_ex1_3": {
+    "title": "Suites — Abonnés d’une influenceuse sur réseaux sociaux",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2021_Annee_2021_spe_DV_ex2_3": {
+    "title": "Géométrie — Cube d’arête 8 cm et centre Ω",
+    "summary": "Primitives et calcul intégral, orthogonalité et produit scalaire, représentation paramétrique de droite."
+  },
+  "2021_Annee_2021_spe_DV_ex3_3": {
+    "title": "Probabilités — Voyelles et consonnes tirées d’un sac",
+    "summary": "Calcul de limites, équation de tangente, convexité et point d’inflexion."
+  },
+  "2021_Annee_2021_spe_DV_ex1_4": {
+    "title": "Fonctions — Fonction f décroissante sur ]−∞ ; 2]",
+    "summary": "Convexité et point d’inflexion, dérivation et variations, primitives et calcul intégral."
+  },
+  "2021_Annee_2021_spe_DV_ex2_4": {
+    "title": "Géométrie — Point I milieu du segment [AE]",
+    "summary": "Primitives et calcul intégral, orthogonalité et produit scalaire, projeté orthogonal."
+  },
+  "2021_Annee_2021_spe_DV_ex3_4": {
+    "title": "Suites — Application smartphone d’une société de jeux",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2021_Annee_2021_spe_DV_ex1_5": {
+    "title": "Probabilités — Choix de trois spécialités par un élève",
+    "summary": "Dérivation et variations, primitives et calcul intégral."
+  },
+  "2021_Annee_2021_spe_DV_ex2_5": {
+    "title": "Probabilités — Arrondi au millième des probabilités",
+    "summary": "Primitives et calcul intégral."
+  },
+  "2021_Annee_2021_spe_DV_ex3_5": {
+    "title": "Suites — Entreprise développant le télétravail",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2021_Annee_2021_spe_DV_ex1_6": {
+    "title": "QCM — Nombre de codes avec 36 signes par position",
+    "summary": "Calcul de limites, équation de tangente."
+  },
+  "2021_Annee_2021_spe_DV_ex2_6": {
+    "title": "Suites — Étude de suite sans calcul de limite",
+    "summary": "Démonstration par récurrence, calcul de limites, dérivation et variations."
+  },
+  "2021_Annee_2021_spe_DV_ex3_6": {
+    "title": "Probabilités — Échantillon de n personnes prises au hasard",
+    "summary": "Équation de tangente, dérivation et variations, fonction logarithme."
+  },
+  "2021_Annee_2021_spe_DV_ex1_7": {
+    "title": "QCM — Monotonie de la fonction f sur ]0 ; +∞[",
+    "summary": "Calcul de limites, convexité et point d’inflexion, dérivation et variations."
+  },
+  "2021_Annee_2021_spe_DV_ex2_7": {
+    "title": "Probabilités — Pièces mécaniques d’une chaîne de fabrication",
+    "summary": "Probabilités conditionnelles, loi binomiale, espérance mathématique."
+  },
+  "2021_Annee_2021_spe_DV_ex3_7": {
+    "title": "Suites — Gâteaux surgelés prévus pour un dessert",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2021_Annee_2021_spe_DV_ex1_8": {
+    "title": "Géométrie — Droite D passant par A et B",
+    "summary": "Représentation paramétrique de droite."
+  },
+  "2021_Annee_2021_spe_DV_ex2_8": {
+    "title": "Algorithmique — Script Python et espérance mathématique",
+    "summary": "Espérance mathématique, script Python."
+  },
+  "2021_Annee_2021_spe_DV_ex3_8": {
+    "title": "Suites — Choix de la question A ou B sur la copie",
+    "summary": "Démonstration par récurrence, calcul de limites, dérivation et variations."
+  },
+  "2021_Annee_2021_spe_DV_ex1_9": {
+    "title": "Fonctions — Courbe C_f dans un repère orthogonal",
+    "summary": "Équation de tangente, convexité et point d’inflexion, dérivation et variations."
+  },
+  "2021_Annee_2021_spe_DV_ex2_9": {
+    "title": "Suites — Suite v_n = u_n(1 − u_n) et convergence",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2021_Annee_2021_spe_DV_ex3_9": {
+    "title": "Suites — Déclin d’une espèce dans les Pyrénées",
+    "summary": "Calcul de limites, équation de tangente, dérivation et variations."
+  },
+  "2021_Annee_2021_spe_DV_ex1_10": {
+    "title": "Probabilités — Courriels reçus quotidiennement",
+    "summary": "Probabilités conditionnelles."
+  },
+  "2021_Annee_2021_spe_DV_ex2_10": {
+    "title": "QCM — Coordonnées du vecteur AB dans l’espace",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite."
+  },
+  "2021_Annee_2021_spe_DV_ex3_10": {
+    "title": "Fonctions — Point de C le plus proche d’un point donné",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2021_Asie_spe_J1_7_06_2021_DV-2_ex1": {
+    "title": "Suites — Influenceuse et évolution de ses abonnés",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2021_Asie_spe_J1_7_06_2021_DV-2_ex2": {
+    "title": "Géométrie — Centre Ω d’un cube de 8 cm d’arête",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite, projeté orthogonal."
+  },
+  "2021_Asie_spe_J1_7_06_2021_DV-2_ex3": {
+    "title": "Probabilités — Huit lettres A à H dans un sac",
+    "summary": "Calcul de limites, équation de tangente, convexité et point d’inflexion."
+  },
+  "2021_Asie_spe_J2_8_06_2021_DV-2_ex1": {
+    "title": "Fonctions — Variations d’une fonction sur ]−∞ ; 2]",
+    "summary": "Convexité et point d’inflexion, dérivation et variations, script Python."
+  },
+  "2021_Asie_spe_J2_8_06_2021_DV-2_ex2": {
+    "title": "Géométrie — Milieu du segment [AE] et projeté orthogonal",
+    "summary": "Orthogonalité et produit scalaire, projeté orthogonal."
+  },
+  "2021_Asie_spe_J2_8_06_2021_DV-2_ex3": {
+    "title": "Suites — Jeu en ligne sur smartphone et suite récurrente",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2021_Bac_spe_Amerique_Nord_mai_2021_DV_FH3-2_ex1": {
+    "title": "Probabilités — Laboratoire et test anti-dopage",
+    "summary": "Probabilités conditionnelles, espérance mathématique."
+  },
+  "2021_Bac_spe_Amerique_Nord_mai_2021_DV_FH3-2_ex2": {
+    "title": "Suites — Effectifs d’une espèce animale suivis dans le temps",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2021_Bac_spe_Amerique_Nord_mai_2021_DV_FH3-2_ex3": {
+    "title": "Géométrie — Segments [EF] et [BC] dans un cube",
+    "summary": "Équation de tangente, convexité et point d’inflexion, fonction logarithme."
+  },
+  "2021_centres_etrangers_1_spe_11_06_2021_dv_fh_ex1": {
+    "title": "Probabilités — Spécialités choisies en classe de première",
+    "summary": "Dérivation et variations."
+  },
+  "2021_centres_etrangers_1_spe_11_06_2021_dv_fh_ex2": {
+    "title": "Probabilités — Probabilités arrondies à 10⁻³",
+    "summary": "Loi binomiale et loi des grands nombres."
+  },
+  "2021_centres_etrangers_1_spe_11_06_2021_dv_fh_ex3": {
+    "title": "Suites — Télétravail adopté par une entreprise",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2021_centres_etrangers_spe_07_2021_dv_ex1": {
+    "title": "QCM — Signes utilisables pour un code",
+    "summary": "Calcul de limites, équation de tangente."
+  },
+  "2021_centres_etrangers_spe_07_2021_dv_ex2": {
+    "title": "Suites — Suite définie par récurrence et dérivation",
+    "summary": "Démonstration par récurrence, calcul de limites, dérivation et variations."
+  },
+  "2021_centres_etrangers_spe_07_2021_dv_ex3": {
+    "title": "Probabilités — Sondage sur un échantillon d’au moins 20 personnes",
+    "summary": "Équation de tangente, dérivation et variations, fonction logarithme."
+  },
+  "2021_epreuve_0_specialite_21-3_ex1": {
+    "title": "Suites — Suite w_n encadrée entre u_n et v_n",
+    "summary": "Convexité et point d’inflexion, dérivation et variations."
+  },
+  "2021_epreuve_0_specialite_21-3_ex2": {
+    "title": "Géométrie — Cube de côté 1 et symétrique de E",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite."
+  },
+  "2021_epreuve_0_specialite_21-3_ex3": {
+    "title": "Probabilités — 300 personnes ayant réussi le permis",
+    "summary": "Calcul de limites, équation de tangente, convexité et point d’inflexion."
+  },
+  "2021_Metropole_spe_sujet2_8_juin_2021_DV_ex1": {
+    "title": "Géométrie — Droite D et points A(1 ; 1 ; −2), B",
+    "summary": "Représentation paramétrique de droite."
+  },
+  "2021_Metropole_spe_sujet2_8_juin_2021_DV_ex2": {
+    "title": "Algorithmique — Calcul d’espérance avec Python",
+    "summary": "Espérance mathématique, script Python."
+  },
+  "2021_Metropole_spe_sujet2_8_juin_2021_DV_ex3": {
+    "title": "Suites — Deux questions A et B à choisir sur la copie",
+    "summary": "Démonstration par récurrence, calcul de limites, dérivation et variations."
+  },
+  "2021_polynesie_2_2021_spe_dv_fh_ex1": {
+    "title": "Suites — Effectif initial de 10 000 individus",
+    "summary": "Démonstration par récurrence, calcul de limites."
+  },
+  "2021_polynesie_2_2021_spe_dv_fh_ex2": {
+    "title": "Probabilités — Maladie détectée par un test médical",
+    "summary": "Loi binomiale et loi des grands nombres."
+  },
+  "2021_polynesie_2_2021_spe_dv_fh_ex3": {
+    "title": "Géométrie — Arête de longueur 1 dans le cube ABCDEFGH",
+    "summary": "Calcul de limites, équation de tangente, convexité et point d’inflexion."
+  },
+  "2021_Spe_13_Metropole_sept_2021_J1DV-2_ex1": {
+    "title": "Fonctions — Lecture graphique de la courbe C_f",
+    "summary": "Équation de tangente, convexité et point d’inflexion, dérivation et variations."
+  },
+  "2021_Spe_13_Metropole_sept_2021_J1DV-2_ex2": {
+    "title": "Suites — Suite (v_n) définie à partir de (u_n)",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2021_Spe_13_Metropole_sept_2021_J1DV-2_ex3": {
+    "title": "Suites — Chercheur et espèce menacée des Pyrénées",
+    "summary": "Calcul de limites, équation de tangente, dérivation et variations."
+  },
+  "2021_spe_13_metropole_septembre_2021_j2_dv_ex1": {
+    "title": "Probabilités — Courrier électronique reçu par une entreprise",
+    "summary": "Probabilités conditionnelles."
+  },
+  "2021_spe_13_metropole_septembre_2021_j2_dv_ex2": {
+    "title": "QCM — Vecteur AB et ses coordonnées",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite."
+  },
+  "2021_spe_13_metropole_septembre_2021_j2_dv_ex3": {
+    "title": "Fonctions — Distance minimale entre courbe C et un point",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2021_specialite_metropole_juin2021_jcs_1__ex1": {
+    "title": "QCM — Variations de f sur l’intervalle ]0 ; +∞[",
+    "summary": "Calcul de limites, convexité et point d’inflexion, dérivation et variations."
+  },
+  "2021_specialite_metropole_juin2021_jcs_1__ex2": {
+    "title": "Probabilités — Défauts sur des pièces mécaniques",
+    "summary": "Probabilités conditionnelles, loi binomiale, espérance mathématique."
+  },
+  "2021_specialite_metropole_juin2021_jcs_1__ex3": {
+    "title": "Suites — Décongélation de gâteaux individuels",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2021_TS_EDS_1_15_mars_2021_DV_2-2_ex1": {
+    "title": "Probabilités — Échantillon de sept candidats au hasard",
+    "summary": "Loi binomiale."
+  },
+  "2021_TS_EDS_1_15_mars_2021_DV_2-2_ex2": {
+    "title": "Fonctions — Tableau de variations de la fonction f",
+    "summary": "Calcul de limites, équation de tangente, dérivation et variations."
+  },
+  "2021_TS_EDS_1_15_mars_2021_DV_2-2_ex3": {
+    "title": "Géométrie — Milieux K, L, M des arêtes [SD], [SC], [SB]",
+    "summary": "Démonstration par récurrence, calcul de limites, convexité et point d’inflexion."
+  },
+  "2021_ts_eds_2_15_mars_2021_dv_2_ex1": {
+    "title": "Probabilités — Lecture de neuf adresses par une machine",
+    "summary": "Probabilités conditionnelles, loi binomiale."
+  },
+  "2021_ts_eds_2_15_mars_2021_dv_2_ex2": {
+    "title": "Algorithmique — Script Python renvoyant la valeur 5",
+    "summary": "Démonstration par récurrence, calcul de limites, script Python."
+  },
+  "2021_ts_eds_2_15_mars_2021_dv_2_ex3": {
+    "title": "Suites — Candidat choisissant la question A ou B",
+    "summary": "Dérivation et variations, fonction logarithme, fonction exponentielle."
+  },
+  "2022_amerique_nord_spe_18_mai_2022_dv_ex1": {
+    "title": "Probabilités — Paul attendant son train en gare",
+    "summary": "Espérance mathématique."
+  },
+  "2022_amerique_nord_spe_18_mai_2022_dv_ex2": {
+    "title": "Suites — Température au centre d’un gâteau",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2022_amerique_nord_spe_18_mai_2022_dv_ex3": {
+    "title": "Géométrie — Point T de coordonnées (10 ; 9 ; −6)",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite, projeté orthogonal."
+  },
+  "2022_amerique_nord_spe_18_mai_2022_dv_ex4": {
+    "title": "Exponentielle — Étude de g(x) = e^x/(e^x + 1)",
+    "summary": "Convexité et point d’inflexion, fonction exponentielle."
+  },
+  "2022_Amerique_Nord_spe_19_mai_2022_DV-2_ex1": {
+    "title": "Probabilités — Location de vélos en région touristique",
+    "summary": "Démonstration par récurrence, calcul de limites."
+  },
+  "2022_Amerique_Nord_spe_19_mai_2022_DV-2_ex2": {
+    "title": "Fonctions — Courbe C_f utilisée comme profil de toboggan",
+    "summary": "Équation de tangente, dérivation et variations, fonction exponentielle."
+  },
+  "2022_Amerique_Nord_spe_19_mai_2022_DV-2_ex3": {
+    "title": "Géométrie — Salle en pavé droit pour une exposition d’art",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite."
+  },
+  "2022_Amerique_Nord_spe_19_mai_2022_DV-2_ex4": {
+    "title": "Logarithme — Dérivée de f en e et croissance",
+    "summary": "Équation de tangente, fonction logarithme."
+  },
+  "2022_annee_2022_spe_DV_ex1_1": {
+    "title": "Algorithmique — Primitive de ln(x) et script Python",
+    "summary": "Calcul de limites, convexité et point d’inflexion, dérivation et variations."
+  },
+  "2022_annee_2022_spe_DV_ex2_1": {
+    "title": "Probabilités — Fiabilité d’un test de dépistage",
+    "summary": "Primitives et calcul intégral."
+  },
+  "2022_annee_2022_spe_DV_ex3_1": {
+    "title": "Suites — Termes d’une suite en fractions irréductibles",
+    "summary": "Démonstration par récurrence, calcul de limites, dérivation et variations."
+  },
+  "2022_annee_2022_spe_DV_ex4_1": {
+    "title": "Géométrie — Volume d’une pyramide et aire de base",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite, projeté orthogonal."
+  },
+  "2022_annee_2022_spe_DV_ex1_2": {
+    "title": "Logarithme — Absence de limite de g en 0",
+    "summary": "Équation de tangente, dérivation et variations, fonction logarithme."
+  },
+  "2022_annee_2022_spe_DV_ex2_2": {
+    "title": "Probabilités — Loi binomiale et arrondi au millième",
+    "summary": "Loi binomiale."
+  },
+  "2022_annee_2022_spe_DV_ex3_2": {
+    "title": "Fonctions — Fonction f(x) = 0,008x(200 − x) sur [0 ; 100]",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2022_annee_2022_spe_DV_ex4_2": {
+    "title": "Géométrie — Centre K du carré ADHE et milieu I",
+    "summary": "Primitives et calcul intégral, orthogonalité et produit scalaire, représentation paramétrique de droite."
+  },
+  "2022_annee_2022_spe_DV_ex1_3": {
+    "title": "Suites — Efficacité d’un traitement médicamenteux",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2022_annee_2022_spe_DV_ex2_3": {
+    "title": "Géométrie — Coordonnées du projeté orthogonal H",
+    "summary": "Primitives et calcul intégral, orthogonalité et produit scalaire, représentation paramétrique de droite."
+  },
+  "2022_annee_2022_spe_DV_ex3_3": {
+    "title": "Probabilités — Stage proposé aux salariés d’une entreprise",
+    "summary": "Primitives et calcul intégral, loi binomiale, script Python."
+  },
+  "2022_annee_2022_spe_DV_ex4_3": {
+    "title": "Intégrales — Primitive F de f avec F(0) = 1",
+    "summary": "Calcul de limites, convexité et point d’inflexion, dérivation et variations."
+  },
+  "2022_annee_2022_spe_DV_ex1_4": {
+    "title": "Logarithme — Convexité de g sur ]0 ; +∞[",
+    "summary": "Équation de tangente, convexité et point d’inflexion, fonction logarithme."
+  },
+  "2022_annee_2022_spe_DV_ex2_4": {
+    "title": "Géométrie — Repère orthonormé et points de l’espace",
+    "summary": "Probabilités conditionnelles, orthogonalité et produit scalaire, représentation paramétrique de droite."
+  },
+  "2022_annee_2022_spe_DV_ex3_4": {
+    "title": "Suites — Écart entre la courbe C_f et la droite T",
+    "summary": "Calcul de limites, équation de tangente, dérivation et variations."
+  },
+  "2022_annee_2022_spe_DV_ex4_4": {
+    "title": "Probabilités — Verres de lunettes et contrôle qualité",
+    "summary": "Primitives et calcul intégral, probabilités conditionnelles, loi binomiale."
+  },
+  "2022_annee_2022_spe_DV_ex1_5": {
+    "title": "Probabilités — Population de coyotes en Amérique du Nord",
+    "summary": "Primitives et calcul intégral, probabilités conditionnelles."
+  },
+  "2022_annee_2022_spe_DV_ex2_5": {
+    "title": "Suites — Courbe de la dérivée f′ et convergence",
+    "summary": "Étude de convergence, calcul de limites, équation de tangente."
+  },
+  "2022_annee_2022_spe_DV_ex3_5": {
+    "title": "Géométrie — Cube ABCDEFGH et milieu K de [BC]",
+    "summary": "Primitives et calcul intégral, orthogonalité et produit scalaire, représentation paramétrique de droite."
+  },
+  "2022_annee_2022_spe_DV_ex4_5": {
+    "title": "Fonctions — Angle de décollage de la balle et tangente",
+    "summary": "Calcul de limites, équation de tangente, fonction exponentielle."
+  },
+  "2022_annee_2022_spe_DV_ex1_6": {
+    "title": "Fonctions — Convexité de f sur [−1 ; 1]",
+    "summary": "Convexité et point d’inflexion, dérivation et variations, fonction exponentielle."
+  },
+  "2022_annee_2022_spe_DV_ex2_6": {
+    "title": "Suites — Extremum de f sur ]0 ; +∞[ et limites",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2022_annee_2022_spe_DV_ex3_6": {
+    "title": "Géométrie — Points A, B, C, D et projeté orthogonal",
+    "summary": "Orthogonalité et produit scalaire, projeté orthogonal."
+  },
+  "2022_annee_2022_spe_DV_ex4_6": {
+    "title": "Probabilités — Tirage de jetons blancs et noirs dans une urne",
+    "summary": "Primitives et calcul intégral."
+  },
+  "2022_annee_2022_spe_DV_ex1_7": {
+    "title": "Probabilités — Jetons numérotés et gain du joueur",
+    "summary": "Primitives et calcul intégral, probabilités conditionnelles, loi binomiale."
+  },
+  "2022_annee_2022_spe_DV_ex2_7": {
+    "title": "Suites — Concentration d’un médicament par voie intraveineuse",
+    "summary": "Démonstration par récurrence, étude de convergence, primitives et calcul intégral."
+  },
+  "2022_annee_2022_spe_DV_ex3_7": {
+    "title": "Géométrie — Distance d’un point à un plan dans l’espace",
+    "summary": "Primitives et calcul intégral, orthogonalité et produit scalaire, représentation paramétrique de droite."
+  },
+  "2022_annee_2022_spe_DV_ex4_7": {
+    "title": "Fonctions — Tangente à une courbe passant par deux points",
+    "summary": "Équation de tangente, convexité et point d’inflexion, dérivation et variations."
+  },
+  "2022_annee_2022_spe_DV_ex1_8": {
+    "title": "Géométrie — Orthogonalité des vecteurs et calcul de distances",
+    "summary": "Primitives et calcul intégral, orthogonalité et produit scalaire, représentation paramétrique de droite."
+  },
+  "2022_annee_2022_spe_DV_ex2_8": {
+    "title": "Logarithme — Reconnaître la courbe d’une fonction log",
+    "summary": "Dérivation et variations, fonction logarithme, primitives et calcul intégral."
+  },
+  "2022_annee_2022_spe_DV_ex3_8": {
+    "title": "Probabilités — Passagers à l’embarquement et espérance",
+    "summary": "Primitives et calcul intégral, loi binomiale, espérance mathématique."
+  },
+  "2022_annee_2022_spe_DV_ex4_8": {
+    "title": "Suites — Développement d’une colonie de bactéries",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2022_annee_2022_spe_DV_ex1_9": {
+    "title": "Probabilités — Échantillon de skieurs et loi binomiale",
+    "summary": "Primitives et calcul intégral, loi binomiale, espérance mathématique."
+  },
+  "2022_annee_2022_spe_DV_ex2_9": {
+    "title": "Fonctions — Évaporation d’un litre d’eau au soleil",
+    "summary": "Équation de tangente, convexité et point d’inflexion, dérivation et variations."
+  },
+  "2022_annee_2022_spe_DV_ex3_9": {
+    "title": "Algorithmique — Fonction Python valeur et suites",
+    "summary": "Démonstration par récurrence, calcul de limites, dérivation et variations."
+  },
+  "2022_annee_2022_spe_DV_ex4_9": {
+    "title": "Géométrie — Cinq points de l’espace et parallélisme",
+    "summary": "Fonction exponentielle, primitives et calcul intégral, représentation paramétrique de droite."
+  },
+  "2022_annee_2022_spe_DV_ex1_10": {
+    "title": "Probabilités — Journée aléatoire de Paul et espérance",
+    "summary": "Primitives et calcul intégral, espérance mathématique."
+  },
+  "2022_annee_2022_spe_DV_ex2_10": {
+    "title": "Suites — Évolution d’un phénomène et limite de suite",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2022_annee_2022_spe_DV_ex3_10": {
+    "title": "Géométrie — Point T et distances dans l’espace",
+    "summary": "Primitives et calcul intégral, orthogonalité et produit scalaire, représentation paramétrique de droite."
+  },
+  "2022_annee_2022_spe_DV_ex4_10": {
+    "title": "Exponentielle — Convexité de g(x) = e^x/(e^x + 1)",
+    "summary": "Convexité et point d’inflexion, fonction exponentielle."
+  },
+  "2022_annee_2022_spe_DV_ex1_11": {
+    "title": "Probabilités — Personne choisie, femme et évènement C",
+    "summary": "Primitives et calcul intégral, probabilités conditionnelles, loi binomiale."
+  },
+  "2022_annee_2022_spe_DV_ex2_11": {
+    "title": "Géométrie — Droite et plan dans le cube ABCDEFGH",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite, projeté orthogonal."
+  },
+  "2022_annee_2022_spe_DV_ex3_11": {
+    "title": "Suites — Fonction dérivable et tangente à sa courbe",
+    "summary": "Équation de tangente, convexité et point d’inflexion, dérivation et variations."
+  },
+  "2022_annee_2022_spe_DV_ex4_11": {
+    "title": "Algorithmique — Script Python termes et suite récurrente",
+    "summary": "Démonstration par récurrence, calcul de limites, dérivation et variations."
+  },
+  "2022_annee_2022_spe_DV_ex1_12": {
+    "title": "Probabilités — Société de services en région touristique",
+    "summary": "Démonstration par récurrence, calcul de limites, primitives et calcul intégral."
+  },
+  "2022_annee_2022_spe_DV_ex2_12": {
+    "title": "Fonctions — Courbe modélisant la pente d’un toboggan",
+    "summary": "Équation de tangente, convexité et point d’inflexion, dérivation et variations."
+  },
+  "2022_annee_2022_spe_DV_ex3_12": {
+    "title": "Géométrie — Salle d’exposition d’art contemporain",
+    "summary": "Primitives et calcul intégral, orthogonalité et produit scalaire, représentation paramétrique de droite."
+  },
+  "2022_annee_2022_spe_DV_ex4_12": {
+    "title": "Logarithme — Croissance et tangente sur ]0 ; +∞[",
+    "summary": "Équation de tangente, fonction logarithme, primitives et calcul intégral."
+  },
+  "2022_annee_2022_spe_DV_ex1_13": {
+    "title": "Probabilités — Test diagnostique et prescription d’antibiotiques",
+    "summary": "Primitives et calcul intégral, loi binomiale."
+  },
+  "2022_annee_2022_spe_DV_ex2_13": {
+    "title": "Suites — Suite récurrente définie par u0 et une relation",
+    "summary": "Démonstration par récurrence, calcul de limites, dérivation et variations."
+  },
+  "2022_annee_2022_spe_DV_ex3_13": {
+    "title": "Logarithme — Études de fonctions sur ]0 ; +∞[",
+    "summary": "Équation de tangente, dérivation et variations, fonction logarithme."
+  },
+  "2022_annee_2022_spe_DV_ex4_13": {
+    "title": "Géométrie — Pyramide GCFI et produit scalaire",
+    "summary": "Primitives et calcul intégral, orthogonalité et produit scalaire, représentation paramétrique de droite."
+  },
+  "2022_annee_2022_spe_DV_ex1_14": {
+    "title": "Suites — Fonction deux fois dérivable et convexité",
+    "summary": "Calcul de limites, convexité et point d’inflexion, dérivation et variations."
+  },
+  "2022_annee_2022_spe_DV_ex2_14": {
+    "title": "Probabilités — Clients d’hôtel visitant le musée",
+    "summary": "Primitives et calcul intégral, probabilités conditionnelles, espérance mathématique."
+  },
+  "2022_annee_2022_spe_DV_ex3_14": {
+    "title": "Suites — Suite définie par u0 = 1 et récurrence exponentielle",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2022_annee_2022_spe_DV_ex4_14": {
+    "title": "Géométrie — Appartenance du point F à la droite ∆ prime",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite, projeté orthogonal."
+  },
+  "2022_annee_2022_spe_DV_ex1_15": {
+    "title": "Probabilités — Location de vélos de route et tarifs",
+    "summary": "Primitives et calcul intégral, loi binomiale, espérance mathématique."
+  },
+  "2022_annee_2022_spe_DV_ex2_15": {
+    "title": "Fonctions — Convexité de f sur [−2 ; 1] et [−4 ; 0]",
+    "summary": "Convexité et point d’inflexion, dérivation et variations, primitives et calcul intégral."
+  },
+  "2022_annee_2022_spe_DV_ex3_15": {
+    "title": "Suites — Suite récurrente avec u0 = 0,5 et ln(un)",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2022_annee_2022_spe_DV_ex4_15": {
+    "title": "Géométrie — Droite ∆ sécante avec D et D prime",
+    "summary": "Primitives et calcul intégral, représentation paramétrique de droite."
+  },
+  "2022_annee_2022_spe_DV_ex1_16": {
+    "title": "Probabilités — Alarme et probabilité de danger",
+    "summary": "Primitives et calcul intégral, probabilités conditionnelles."
+  },
+  "2022_annee_2022_spe_DV_ex2_16": {
+    "title": "Algorithmique — Fonction suite_u paramétrée par p",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2022_annee_2022_spe_DV_ex3_16": {
+    "title": "Logarithme — Dérivée de g sur ]0 ; +∞[",
+    "summary": "Dérivation et variations, fonction logarithme, primitives et calcul intégral."
+  },
+  "2022_annee_2022_spe_DV_ex4_16": {
+    "title": "Géométrie — Point M de coordonnées données dans l’espace",
+    "summary": "Primitives et calcul intégral, orthogonalité et produit scalaire, représentation paramétrique de droite."
+  },
+  "2022_annee_2022_spe_DV_ex1_17": {
+    "title": "Probabilités — Composants automobiles et contrôle qualité",
+    "summary": "Primitives et calcul intégral, loi binomiale."
+  },
+  "2022_annee_2022_spe_DV_ex2_17": {
+    "title": "Fonctions — Lecture graphique des variations de f",
+    "summary": "Calcul de limites, convexité et point d’inflexion, dérivation et variations."
+  },
+  "2022_annee_2022_spe_DV_ex3_17": {
+    "title": "Suites — Population d’une espèce en voie de disparition",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2022_annee_2022_spe_DV_ex4_17": {
+    "title": "Géométrie — Appartenance du point H à une droite",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite, projeté orthogonal."
+  },
+  "2022_annee_2022_spe_DV_ex1_18": {
+    "title": "Logarithme — Fonction f mêlant polynôme et ln sur ]0 ; +∞[",
+    "summary": "Dérivation et variations, fonction logarithme, orthogonalité et produit scalaire."
+  },
+  "2022_annee_2022_spe_DV_ex2_18": {
+    "title": "Algorithmique — Fonction Python fonc et suite",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2022_annee_2022_spe_DV_ex3_18": {
+    "title": "Géométrie — Maison et prisme sur parallélépipède",
+    "summary": "Primitives et calcul intégral, représentation paramétrique de droite."
+  },
+  "2022_annee_2022_spe_DV_ex4_18": {
+    "title": "Probabilités — Communication binaire et bruit de transmission",
+    "summary": "Primitives et calcul intégral, probabilités conditionnelles."
+  },
+  "2022_annee_2022_spe_DV_ex1_19": {
+    "title": "Probabilités — Tir à deux points et tirs au but",
+    "summary": "Primitives et calcul intégral, loi binomiale, espérance mathématique."
+  },
+  "2022_annee_2022_spe_DV_ex2_19": {
+    "title": "Algorithmique — Fonction seuil écrite en Python",
+    "summary": "Calcul de limites, équation de tangente, convexité et point d’inflexion."
+  },
+  "2022_annee_2022_spe_DV_ex3_19": {
+    "title": "Géométrie — Trajectoire d’un oiseau et droite ∆",
+    "summary": "Primitives et calcul intégral, représentation paramétrique de droite."
+  },
+  "2022_annee_2022_spe_DV_ex4_19": {
+    "title": "Suites — Suite alternée définie par (−1)^n",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2022_Asie_spe_17_mai_2022_J1_DV-2_ex1": {
+    "title": "Probabilités — Gain du joueur, jetons impairs (sujet d’Asie)",
+    "summary": "Probabilités conditionnelles, loi binomiale."
+  },
+  "2022_Asie_spe_17_mai_2022_J1_DV-2_ex2": {
+    "title": "Suites — Diffusion d’un médicament, sujet d’Asie",
+    "summary": "Démonstration par récurrence, étude de convergence, script Python."
+  },
+  "2022_Asie_spe_17_mai_2022_J1_DV-2_ex3": {
+    "title": "Géométrie — Distance d’un point à un plan, sujet d’Asie",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite, projeté orthogonal."
+  },
+  "2022_Asie_spe_17_mai_2022_J1_DV-2_ex4": {
+    "title": "Fonctions — Tangente passant par deux points, sujet d’Asie",
+    "summary": "Équation de tangente, convexité et point d’inflexion, dérivation et variations."
+  },
+  "2022_asie_spe_18_mai_2022_j2_dv_ex1": {
+    "title": "Géométrie — Orthogonalité et distances, sujet d’Asie",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite, projeté orthogonal."
+  },
+  "2022_asie_spe_18_mai_2022_j2_dv_ex2": {
+    "title": "Logarithme — Courbes et fonctions, sujet d’Asie",
+    "summary": "Dérivation et variations, fonction logarithme."
+  },
+  "2022_asie_spe_18_mai_2022_j2_dv_ex3": {
+    "title": "Probabilités — Espérance des passagers, sujet d’Asie",
+    "summary": "Loi binomiale, espérance mathématique."
+  },
+  "2022_asie_spe_18_mai_2022_j2_dv_ex4": {
+    "title": "Suites — Croissance bactérienne, sujet d’Asie",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2022_Bac_spe_Metropole_J1_sept_2022_DV_2-2_ex1": {
+    "title": "Fonctions — Convexité d’une fonction, sujet métropolitain",
+    "summary": "Calcul de limites, convexité et point d’inflexion, dérivation et variations."
+  },
+  "2022_Bac_spe_Metropole_J1_sept_2022_DV_2-2_ex2": {
+    "title": "Probabilités — Musée et clients, sujet métropolitain",
+    "summary": "Probabilités conditionnelles, espérance mathématique."
+  },
+  "2022_Bac_spe_Metropole_J1_sept_2022_DV_2-2_ex3": {
+    "title": "Suites — Récurrence exponentielle, sujet métropolitain",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2022_Bac_spe_Metropole_J1_sept_2022_DV_2-2_ex4": {
+    "title": "Géométrie — Point F et droite ∆′, sujet métropolitain",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite, projeté orthogonal."
+  },
+  "2022_Bac_spe_Metropole_J2_sept_2022_DV_2-3_ex1": {
+    "title": "Probabilités — Tarifs des vélos, sujet métropolitain",
+    "summary": "Loi binomiale, espérance mathématique."
+  },
+  "2022_Bac_spe_Metropole_J2_sept_2022_DV_2-3_ex2": {
+    "title": "Fonctions — Convexité par intervalles, sujet métropolitain",
+    "summary": "Convexité et point d’inflexion, dérivation et variations, primitives et calcul intégral."
+  },
+  "2022_Bac_spe_Metropole_J2_sept_2022_DV_2-3_ex3": {
+    "title": "Suites — Suite avec ln, sujet métropolitain",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2022_Bac_spe_Metropole_J2_sept_2022_DV_2-3_ex4": {
+    "title": "Géométrie — Droites sécantes, sujet métropolitain",
+    "summary": "Représentation paramétrique de droite."
+  },
+  "2022_caledonie_spe_26_10_2022J1_dv_ex1": {
+    "title": "Logarithme — Polynôme et ln, sujet calédonien",
+    "summary": "Convexité et point d’inflexion, dérivation et variations, fonction logarithme."
+  },
+  "2022_caledonie_spe_26_10_2022J1_dv_ex2": {
+    "title": "Algorithmique — Script fonc, sujet calédonien",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2022_caledonie_spe_26_10_2022J1_dv_ex3": {
+    "title": "Géométrie — Toit en prisme, sujet calédonien",
+    "summary": "Représentation paramétrique de droite."
+  },
+  "2022_caledonie_spe_26_10_2022J1_dv_ex4": {
+    "title": "Probabilités — Transmission binaire, sujet calédonien",
+    "summary": "Probabilités conditionnelles."
+  },
+  "2022_caledonie_spe_27_10_2022_J2_dv_ex1": {
+    "title": "Probabilités — Tirs au but, sujet calédonien",
+    "summary": "Loi binomiale, espérance mathématique."
+  },
+  "2022_caledonie_spe_27_10_2022_J2_dv_ex2": {
+    "title": "Algorithmique — Seuil Python, sujet calédonien",
+    "summary": "Calcul de limites, équation de tangente, convexité et point d’inflexion."
+  },
+  "2022_caledonie_spe_27_10_2022_J2_dv_ex3": {
+    "title": "Géométrie — Vol d’un oiseau, sujet calédonien",
+    "summary": "Représentation paramétrique de droite."
+  },
+  "2022_caledonie_spe_27_10_2022_J2_dv_ex4": {
+    "title": "Suites — Suite alternée, sujet calédonien",
+    "summary": "Calcul de limites, dérivation et variations, fonction logarithme."
+  },
+  "2022_Madagascar_spe_18_mai_2022_DV-2_ex1": {
+    "title": "Probabilités — Échantillon de skieurs, sujet de Madagascar",
+    "summary": "Loi binomiale, espérance mathématique."
+  },
+  "2022_Madagascar_spe_18_mai_2022_DV-2_ex2": {
+    "title": "Fonctions — Évaporation au soleil, sujet de Madagascar",
+    "summary": "Équation de tangente, convexité et point d’inflexion, dérivation et variations."
+  },
+  "2022_Madagascar_spe_18_mai_2022_DV-2_ex3": {
+    "title": "Algorithmique — Script Python valeur, sujet de Madagascar",
+    "summary": "Démonstration par récurrence, calcul de limites, dérivation et variations."
+  },
+  "2022_Madagascar_spe_18_mai_2022_DV-2_ex4": {
+    "title": "Géométrie — Points de l’espace, sujet de Madagascar",
+    "summary": "Fonction exponentielle, représentation paramétrique de droite."
+  },
+  "2022_Madagascar_spe_19_mai_2022_DV-2_ex1": {
+    "title": "Probabilités — Évènements F et C, sujet de Madagascar",
+    "summary": "Probabilités conditionnelles, loi binomiale, espérance mathématique."
+  },
+  "2022_Madagascar_spe_19_mai_2022_DV-2_ex2": {
+    "title": "Géométrie — Cube de côté 1, sujet de Madagascar",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite, projeté orthogonal."
+  },
+  "2022_Madagascar_spe_19_mai_2022_DV-2_ex3": {
+    "title": "Fonctions — Tangente à f, sujet de Madagascar",
+    "summary": "Équation de tangente, convexité et point d’inflexion, dérivation et variations."
+  },
+  "2022_Madagascar_spe_19_mai_2022_DV-2_ex4": {
+    "title": "Suites — Question complémentaire hors sujet de Madagascar",
+    "summary": "Démonstration par récurrence, calcul de limites, dérivation et variations."
+  },
+  "2022_Polynesie_spe_J1_sept_2022_DV_ex1": {
+    "title": "Probabilités — Test d’antibiotiques, sujet de Polynésie",
+    "summary": "Loi binomiale."
+  },
+  "2022_Polynesie_spe_J1_sept_2022_DV_ex2": {
+    "title": "Suites — Suite récurrente, sujet de Polynésie",
+    "summary": "Démonstration par récurrence, calcul de limites, dérivation et variations."
+  },
+  "2022_Polynesie_spe_J1_sept_2022_DV_ex3": {
+    "title": "Fonctions — Études sur ]0 ; +∞[, sujet de Polynésie",
+    "summary": "Équation de tangente, dérivation et variations, fonction logarithme."
+  },
+  "2022_Polynesie_spe_J1_sept_2022_DV_ex4": {
+    "title": "Géométrie — Pyramide GCFI, sujet de Polynésie",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite, projeté orthogonal."
+  },
+  "2022_spe_amerique_sud_26_sept_2022_dv_ex1": {
+    "title": "Probabilités — Danger et alarme, sujet sud-américain",
+    "summary": "Probabilités conditionnelles."
+  },
+  "2022_spe_amerique_sud_26_sept_2022_dv_ex2": {
+    "title": "Algorithmique — Script suite_u, sujet sud-américain",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2022_spe_amerique_sud_26_sept_2022_dv_ex3": {
+    "title": "Logarithme — Dérivée de g, sujet sud-américain",
+    "summary": "Dérivation et variations, fonction logarithme."
+  },
+  "2022_spe_amerique_sud_26_sept_2022_dv_ex4": {
+    "title": "Géométrie — Coordonnées du point M, sujet sud-américain",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite, projeté orthogonal."
+  },
+  "2022_spe_amerique_sud_27_sept_2022_dv_ex1": {
+    "title": "Probabilités — Composants, sujet sud-américain",
+    "summary": "Loi binomiale."
+  },
+  "2022_spe_amerique_sud_27_sept_2022_dv_ex2": {
+    "title": "Fonctions — Courbe de f, sujet sud-américain",
+    "summary": "Calcul de limites, convexité et point d’inflexion, dérivation et variations."
+  },
+  "2022_spe_amerique_sud_27_sept_2022_dv_ex3": {
+    "title": "Suites — Espèce menacée, sujet sud-américain",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2022_spe_amerique_sud_27_sept_2022_dv_ex4": {
+    "title": "Géométrie — Point H et droite, sujet sud-américain",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite, projeté orthogonal."
+  },
+  "2022_Spe_centres_etrangers_1_11_mai_2022_DV-2_ex1": {
+    "title": "Logarithme — Convexité de g sur ]0 ; +∞[ — 2022 · Centres étrangers · ex. 1",
+    "summary": "Équation de tangente, convexité et point d’inflexion, fonction logarithme."
+  },
+  "2022_Spe_centres_etrangers_1_11_mai_2022_DV-2_ex2": {
+    "title": "Géométrie — Repère orthonormé et vecteurs de l’espace",
+    "summary": "Probabilités conditionnelles, orthogonalité et produit scalaire, représentation paramétrique de droite."
+  },
+  "2022_Spe_centres_etrangers_1_11_mai_2022_DV-2_ex3": {
+    "title": "Suites — Écart entre ordonnées de deux courbes",
+    "summary": "Calcul de limites, équation de tangente, dérivation et variations."
+  },
+  "2022_Spe_centres_etrangers_1_11_mai_2022_DV-2_ex4": {
+    "title": "Probabilités — Contrôle qualité d’une paire de lunettes",
+    "summary": "Probabilités conditionnelles, loi binomiale."
+  },
+  "2022_Spe_Etranger_2_12_mai_2022_DV-2_ex1": {
+    "title": "Fonctions — Convexité d’une fonction exponentielle",
+    "summary": "Convexité et point d’inflexion, dérivation et variations, fonction exponentielle."
+  },
+  "2022_Spe_Etranger_2_12_mai_2022_DV-2_ex2": {
+    "title": "Suites — Récurrence et convergence d’une suite",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2022_Spe_Etranger_2_12_mai_2022_DV-2_ex3": {
+    "title": "Géométrie — Projeté orthogonal dans l’espace",
+    "summary": "Orthogonalité et produit scalaire, projeté orthogonal."
+  },
+  "2022_Spe_Etranger_2_12_mai_2022_DV-2_ex4": {
+    "title": "Probabilités — Urne de jetons blancs et noirs",
+    "summary": "Loi binomiale et loi des grands nombres."
+  },
+  "2022_spe_metropole_12_mai_2022_dv_ex1": {
+    "title": "Probabilités — Population de coyotes et probabilités conditionnelles",
+    "summary": "Probabilités conditionnelles."
+  },
+  "2022_spe_metropole_12_mai_2022_dv_ex2": {
+    "title": "Fonctions — Lecture de la courbe de la fonction dérivée",
+    "summary": "Étude de convergence, calcul de limites, équation de tangente."
+  },
+  "2022_spe_metropole_12_mai_2022_dv_ex3": {
+    "title": "Géométrie — Milieu d’une arête dans un cube ABCDEFGH",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite, projeté orthogonal."
+  },
+  "2022_spe_metropole_12_mai_2022_dv_ex4": {
+    "title": "Exponentielle — Angle de décollage d’une balle",
+    "summary": "Calcul de limites, équation de tangente, fonction exponentielle."
+  },
+  "2022_Spe_Metropole_1_11_mai_2022_DV-2_ex1": {
+    "title": "Suites — Efficacité d’un traitement médical suivi dans le temps",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2022_Spe_Metropole_1_11_mai_2022_DV-2_ex2": {
+    "title": "Géométrie — Retrouver les équations d’une droite",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite, projeté orthogonal."
+  },
+  "2022_Spe_Metropole_1_11_mai_2022_DV-2_ex3": {
+    "title": "Probabilités — Loi binomiale et sondage en entreprise",
+    "summary": "Loi binomiale, script Python."
+  },
+  "2022_Spe_Metropole_1_11_mai_2022_DV-2_ex4": {
+    "title": "Fonctions — Primitive et convexité sur l’ensemble R",
+    "summary": "Calcul de limites, convexité et point d’inflexion, dérivation et variations."
+  },
+  "2022_spe_polynesie_1_4_mai_2022_dv_fh_2_ex1": {
+    "title": "Logarithme — Primitive de ln(x) et convexité",
+    "summary": "Calcul de limites, convexité et point d’inflexion, dérivation et variations."
+  },
+  "2022_spe_polynesie_1_4_mai_2022_dv_fh_2_ex2": {
+    "title": "Probabilités — Test de dépistage dans un pays",
+    "summary": "Loi binomiale et loi des grands nombres."
+  },
+  "2022_spe_polynesie_1_4_mai_2022_dv_fh_2_ex3": {
+    "title": "Suites — Suite récurrente et valeurs exactes en fractions",
+    "summary": "Démonstration par récurrence, calcul de limites, dérivation et variations."
+  },
+  "2022_spe_polynesie_1_4_mai_2022_dv_fh_2_ex4": {
+    "title": "Géométrie — Volume d’une pyramide et produit scalaire",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite, projeté orthogonal."
+  },
+  "2022_spe_Polynesie_2_6_mai_2022_DV_2-2_ex1": {
+    "title": "Logarithme — Absence de limite en 0 et tangente",
+    "summary": "Équation de tangente, dérivation et variations, fonction logarithme."
+  },
+  "2022_spe_Polynesie_2_6_mai_2022_DV_2-2_ex2": {
+    "title": "Probabilités — Loi binomiale et arrondis de probabilités",
+    "summary": "Loi binomiale."
+  },
+  "2022_spe_Polynesie_2_6_mai_2022_DV_2-2_ex3": {
+    "title": "Suites — Convergence de suite et script Python",
+    "summary": "Étude de convergence, calcul de limites, script Python."
+  },
+  "2022_spe_Polynesie_2_6_mai_2022_DV_2-2_ex4": {
+    "title": "Géométrie — Milieu d’une arête et centre d’une face",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite, projeté orthogonal."
+  },
+  "2023_annee_2023_spe_DV_ex1_1": {
+    "title": "Algorithmique — Script Python et convergence d’une suite",
+    "summary": "Dérivation et variations, primitives et calcul intégral, script Python."
+  },
+  "2023_annee_2023_spe_DV_ex2_1": {
+    "title": "Probabilités — Trottinettes électriques en libre-service",
+    "summary": "Démonstration par récurrence, calcul de limites, primitives et calcul intégral."
+  },
+  "2023_annee_2023_spe_DV_ex3_1": {
+    "title": "Géométrie — Prisme droit à base trapèze rectangle",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite, projeté orthogonal."
+  },
+  "2023_annee_2023_spe_DV_ex4_1": {
+    "title": "Intégrales — Évolution d’une population de bactéries",
+    "summary": "Primitives et calcul intégral."
+  },
+  "2023_annee_2023_spe_DV_ex1_2": {
+    "title": "Probabilités — Sondage d’utilisateurs et âge",
+    "summary": "Primitives et calcul intégral."
+  },
+  "2023_annee_2023_spe_DV_ex2_2": {
+    "title": "Géométrie — Représentation paramétrique d’une droite",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite."
+  },
+  "2023_annee_2023_spe_DV_ex3_2": {
+    "title": "QCM — Logarithme, convexité et exponentielle",
+    "summary": "Convexité et point d’inflexion, fonction logarithme, fonction exponentielle."
+  },
+  "2023_annee_2023_spe_DV_ex4_2": {
+    "title": "Suites — Convergence d’une suite et fonction logarithmique",
+    "summary": "Démonstration par récurrence, calcul de limites, fonction logarithme."
+  },
+  "2023_annee_2023_spe_DV_ex1_3": {
+    "title": "Algorithmique — Primitive définie par script et convexité",
+    "summary": "Convexité et point d’inflexion, primitives et calcul intégral, script Python."
+  },
+  "2023_annee_2023_spe_DV_ex2_3": {
+    "title": "Suites — Suite associée à ln(2x + 3) − 1",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2023_annee_2023_spe_DV_ex3_3": {
+    "title": "Géométrie — Toit pyramidal d’un garage et orthogonalité",
+    "summary": "Primitives et calcul intégral, orthogonalité et produit scalaire, représentation paramétrique de droite."
+  },
+  "2023_annee_2023_spe_DV_ex4_3": {
+    "title": "Intégrales — Opportunité de programmer un jeu télévisé",
+    "summary": "Primitives et calcul intégral."
+  },
+  "2023_annee_2023_spe_DV_ex1_4": {
+    "title": "Suites — Suite définie par un = pn − 0,75",
+    "summary": "Étude de convergence, calcul de limites, primitives et calcul intégral."
+  },
+  "2023_annee_2023_spe_DV_ex2_4": {
+    "title": "Géométrie — Distance AM² au cours d’un mouvement",
+    "summary": "Représentation paramétrique de droite."
+  },
+  "2023_annee_2023_spe_DV_ex3_4": {
+    "title": "Fonctions — Modèle logistique 4/(1 + e^(−kx))",
+    "summary": "Équation de tangente, convexité et point d’inflexion, dérivation et variations."
+  },
+  "2023_annee_2023_spe_DV_ex4_4": {
+    "title": "QCM — Suites, convexité et logarithme",
+    "summary": "Étude de convergence, convexité et point d’inflexion, fonction logarithme."
+  },
+  "2023_annee_2023_spe_DV_ex1_5": {
+    "title": "Probabilités — Contrôle des machines par un technicien",
+    "summary": "Primitives et calcul intégral, probabilités conditionnelles, loi binomiale."
+  },
+  "2023_annee_2023_spe_DV_ex2_5": {
+    "title": "Logarithme — Plus petite valeur de k vérifiant une inéquation",
+    "summary": "Calcul de limites, dérivation et variations, fonction logarithme."
+  },
+  "2023_annee_2023_spe_DV_ex3_5": {
+    "title": "Suites — FAQ d’un site internet et récurrence",
+    "summary": "Démonstration par récurrence, primitives et calcul intégral, script Python."
+  },
+  "2023_annee_2023_spe_DV_ex4_5": {
+    "title": "Géométrie — Cube d’arête 1 et produit scalaire",
+    "summary": "Primitives et calcul intégral, orthogonalité et produit scalaire, représentation paramétrique de droite."
+  },
+  "2023_annee_2023_spe_DV_ex1_6": {
+    "title": "Probabilités — Communauté de joueurs en ligne",
+    "summary": "Primitives et calcul intégral, probabilités conditionnelles."
+  },
+  "2023_annee_2023_spe_DV_ex2_6": {
+    "title": "Suites — Plus petit entier n vérifiant une inéquation",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2023_annee_2023_spe_DV_ex3_6": {
+    "title": "Géométrie — Point extérieur à deux plans P1 et P2",
+    "summary": "Primitives et calcul intégral, orthogonalité et produit scalaire, représentation paramétrique de droite."
+  },
+  "2023_annee_2023_spe_DV_ex4_6": {
+    "title": "Exponentielle — Fonction ln(1 + e^(−x)) et convexité",
+    "summary": "Calcul de limites, équation de tangente, convexité et point d’inflexion."
+  },
+  "2023_annee_2023_spe_DV_ex1_7": {
+    "title": "Logarithme — Interprétation graphique d’une limite",
+    "summary": "Calcul de limites, fonction logarithme."
+  },
+  "2023_annee_2023_spe_DV_ex2_7": {
+    "title": "Probabilités — Habitudes de déplacement de M. Durand",
+    "summary": "Démonstration par récurrence, calcul de limites, primitives et calcul intégral."
+  },
+  "2023_annee_2023_spe_DV_ex3_7": {
+    "title": "Suites — Suite, convexité et intégrales sur R",
+    "summary": "Calcul de limites, convexité et point d’inflexion, primitives et calcul intégral."
+  },
+  "2023_annee_2023_spe_DV_ex4_7": {
+    "title": "Géométrie — Points dans un repère orthonormé",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite."
+  },
+  "2023_annee_2023_spe_DV_ex1_8": {
+    "title": "Fonctions — Courbe sigmoïde 1/(1 + e^(−3x))",
+    "summary": "Calcul de limites, équation de tangente, convexité et point d’inflexion."
+  },
+  "2023_annee_2023_spe_DV_ex2_8": {
+    "title": "Suites — Convergence de (un) déduite des variations",
+    "summary": "Démonstration par récurrence, calcul de limites, dérivation et variations."
+  },
+  "2023_annee_2023_spe_DV_ex3_8": {
+    "title": "Géométrie — Droite passant par deux points donnés",
+    "summary": "Primitives et calcul intégral, représentation paramétrique de droite."
+  },
+  "2023_annee_2023_spe_DV_ex4_8": {
+    "title": "Probabilités — Pièces mécaniques et script Python",
+    "summary": "Primitives et calcul intégral, script Python."
+  },
+  "2023_annee_2023_spe_DV_ex1_9": {
+    "title": "Suites — Évolution du nombre d’arbres d’un verger",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2023_annee_2023_spe_DV_ex2_9": {
+    "title": "Géométrie — Cube ABCDEFGH présenté en annexe",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite, projeté orthogonal."
+  },
+  "2023_annee_2023_spe_DV_ex3_9": {
+    "title": "Logarithme — Variations sans calcul des limites aux bornes",
+    "summary": "Dérivation et variations, fonction logarithme, primitives et calcul intégral."
+  },
+  "2023_annee_2023_spe_DV_ex4_9": {
+    "title": "Probabilités — Urne de 15 billes numérotées",
+    "summary": "Primitives et calcul intégral, probabilités conditionnelles."
+  },
+  "2023_annee_2023_spe_DV_ex1_10": {
+    "title": "Géométrie — Repère orthonormé issu d’un cube",
+    "summary": "Primitives et calcul intégral, orthogonalité et produit scalaire, représentation paramétrique de droite."
+  },
+  "2023_annee_2023_spe_DV_ex2_10": {
+    "title": "Logarithme — Plus grand intervalle de croissance",
+    "summary": "Équation de tangente, dérivation et variations, fonction logarithme."
+  },
+  "2023_annee_2023_spe_DV_ex3_10": {
+    "title": "Suites — Suite (un) exprimée à partir de (vn)",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2023_annee_2023_spe_DV_ex4_10": {
+    "title": "Probabilités — Tirage avec remise d’un élément",
+    "summary": "Primitives et calcul intégral."
+  },
+  "2023_annee_2023_spe_DV_ex1_11": {
+    "title": "Probabilités — Développement durable en entreprise",
+    "summary": "Primitives et calcul intégral, loi binomiale."
+  },
+  "2023_annee_2023_spe_DV_ex2_11": {
+    "title": "Fonctions — Convexité déduite de la dérivée f prime",
+    "summary": "Calcul de limites, convexité et point d’inflexion, dérivation et variations."
+  },
+  "2023_annee_2023_spe_DV_ex3_11": {
+    "title": "Géométrie — Quatre points et produit scalaire",
+    "summary": "Primitives et calcul intégral, orthogonalité et produit scalaire, représentation paramétrique de droite."
+  },
+  "2023_annee_2023_spe_DV_ex4_11": {
+    "title": "Algorithmique — Suite récurrente u0 = 5 et Python",
+    "summary": "Démonstration par récurrence, calcul de limites, script Python."
+  },
+  "2023_annee_2023_spe_DV_ex1_12": {
+    "title": "Probabilités — Échantillon de 30 personnes et espérance",
+    "summary": "Primitives et calcul intégral, loi binomiale, espérance mathématique."
+  },
+  "2023_annee_2023_spe_DV_ex2_12": {
+    "title": "Fonctions — Primitive quelconque sur ]0 ; +∞[",
+    "summary": "Calcul de limites, équation de tangente, dérivation et variations."
+  },
+  "2023_annee_2023_spe_DV_ex3_12": {
+    "title": "Algorithmique — Script Python incomplet à compléter",
+    "summary": "Démonstration par récurrence, calcul de limites, primitives et calcul intégral."
+  },
+  "2023_annee_2023_spe_DV_ex4_12": {
+    "title": "Géométrie — Droite et cube ABCDEFGH d’arête 1",
+    "summary": "Primitives et calcul intégral, orthogonalité et produit scalaire, représentation paramétrique de droite."
+  },
+  "2023_annee_2023_spe_DV_ex1_13": {
+    "title": "Fonctions — Étude d’une fonction dérivable sur R",
+    "summary": "Calcul de limites, équation de tangente, convexité et point d’inflexion."
+  },
+  "2023_annee_2023_spe_DV_ex2_13": {
+    "title": "Probabilités — Répartition de 3 000 sportifs en clubs",
+    "summary": "Démonstration par récurrence, calcul de limites, primitives et calcul intégral."
+  },
+  "2023_annee_2023_spe_DV_ex3_13": {
+    "title": "Géométrie — Repère d’unité 1 cm et points",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite, projeté orthogonal."
+  },
+  "2023_annee_2023_spe_DV_ex4_13": {
+    "title": "QCM — Déterminer la limite d’une fonction en +∞",
+    "summary": "Calcul de limites, primitives et calcul intégral, loi binomiale."
+  },
+  "2023_annee_2023_spe_DV_ex1_14": {
+    "title": "Probabilités — Matelas ressorts et matelas mousse",
+    "summary": "Primitives et calcul intégral, probabilités conditionnelles, loi binomiale."
+  },
+  "2023_annee_2023_spe_DV_ex2_14": {
+    "title": "Algorithmique — Fonction Python seuil et convergence",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2023_annee_2023_spe_DV_ex3_14": {
+    "title": "Géométrie — Droite passant par A de vecteur u",
+    "summary": "Primitives et calcul intégral, représentation paramétrique de droite."
+  },
+  "2023_annee_2023_spe_DV_ex4_14": {
+    "title": "QCM — Limite en −∞ et convexité d’une fonction",
+    "summary": "Calcul de limites, équation de tangente, convexité et point d’inflexion."
+  },
+  "2023_annee_2023_spe_DV_ex1_15": {
+    "title": "Probabilités — Location de bateaux de tourisme",
+    "summary": "Primitives et calcul intégral, probabilités conditionnelles, loi binomiale."
+  },
+  "2023_annee_2023_spe_DV_ex2_15": {
+    "title": "Algorithmique — Script Python incomplet sur une suite",
+    "summary": "Démonstration par récurrence, calcul de limites, dérivation et variations."
+  },
+  "2023_annee_2023_spe_DV_ex3_15": {
+    "title": "QCM — Primitive de f sur R à identifier",
+    "summary": "Primitives et calcul intégral, orthogonalité et produit scalaire, représentation paramétrique de droite."
+  },
+  "2023_annee_2023_spe_DV_ex4_15": {
+    "title": "Logarithme — Fonction dérivable sur ]0 ; +∞[",
+    "summary": "Calcul de limites, dérivation et variations, fonction logarithme."
+  },
+  "2023_annee_2023_spe_DV_ex1_16": {
+    "title": "Géométrie — Figure d’un cube ABCDEFGH",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite."
+  },
+  "2023_annee_2023_spe_DV_ex2_16": {
+    "title": "Fonctions — Situation modélisée par une courbe",
+    "summary": "Équation de tangente, convexité et point d’inflexion, dérivation et variations."
+  },
+  "2023_annee_2023_spe_DV_ex3_16": {
+    "title": "Suites — Suite récurrente de premier terme 0",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2023_annee_2023_spe_DV_ex4_16": {
+    "title": "Probabilités — Adhérents d’un club filles ou garçons",
+    "summary": "Probabilités conditionnelles."
+  },
+  "2023_annee_2023_spe_DV_ex1_17": {
+    "title": "Probabilités — Concession de véhicules électriques",
+    "summary": "Loi binomiale et loi des grands nombres."
+  },
+  "2023_annee_2023_spe_DV_ex2_17": {
+    "title": "Fonctions — Étude d’une courbe et de sa tangente",
+    "summary": "Équation de tangente, convexité et point d’inflexion, dérivation et variations."
+  },
+  "2023_annee_2023_spe_DV_ex3_17": {
+    "title": "Suites — Suite associée à une fonction rationnelle",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2023_annee_2023_spe_DV_ex4_17": {
+    "title": "QCM — Vecteurs de l’espace et orthogonalité",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite."
+  },
+  "2023_annee_2023_spe_DV_ex1_18": {
+    "title": "QCM — Primitive et convergence d’une suite",
+    "summary": "Étude de convergence, script Python."
+  },
+  "2023_annee_2023_spe_DV_ex2_18": {
+    "title": "Géométrie — Quatre points et parallélisme",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite, projeté orthogonal."
+  },
+  "2023_annee_2023_spe_DV_ex3_18": {
+    "title": "Probabilités — Fiabilité d’un test dans une population",
+    "summary": "Loi binomiale et loi des grands nombres."
+  },
+  "2023_annee_2023_spe_DV_ex4_18": {
+    "title": "Logarithme — Convexité d’une fonction logarithmique",
+    "summary": "Convexité et point d’inflexion, dérivation et variations, fonction logarithme."
+  },
+  "2023_annee_2023_spe_DV_ex1_19": {
+    "title": "Probabilités — Paratuberculose dans un troupeau",
+    "summary": "Probabilités conditionnelles."
+  },
+  "2023_annee_2023_spe_DV_ex2_19": {
+    "title": "Fonctions — Courbe de la dérivée et tangente horizontale",
+    "summary": "Calcul de limites, équation de tangente, convexité et point d’inflexion."
+  },
+  "2023_annee_2023_spe_DV_ex3_19": {
+    "title": "Algorithmique — Fonction Python calculant un terme",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2023_annee_2023_spe_DV_ex4_19": {
+    "title": "QCM — Déterminer la nature du triangle ABC",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite."
+  },
+  "2023_annee_2023_spe_DV_ex1_20": {
+    "title": "Algorithmique — Import de ln et tangente à une courbe",
+    "summary": "Équation de tangente, dérivation et variations, fonction logarithme."
+  },
+  "2023_annee_2023_spe_DV_ex2_20": {
+    "title": "Probabilités — Pourcentage négligeable et loi binomiale",
+    "summary": "Loi binomiale et loi des grands nombres."
+  },
+  "2023_annee_2023_spe_DV_ex3_20": {
+    "title": "Géométrie — Droite paramétrique en repère orthonormé",
+    "summary": "Représentation paramétrique de droite."
+  },
+  "2023_annee_2023_spe_DV_ex4_20": {
+    "title": "Suites — Évolution d’une population de 3 000 individus",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2023_annee_2023_spe_DV_ex1_21": {
+    "title": "Probabilités — Tir au but : probabilité d’atteindre la cible",
+    "summary": "Loi binomiale, espérance mathématique."
+  },
+  "2023_annee_2023_spe_DV_ex2_21": {
+    "title": "Géométrie — Plan tangent à une sphère en un point donné",
+    "summary": "Orthogonalité et produit scalaire, projeté orthogonal."
+  },
+  "2023_annee_2023_spe_DV_ex3_21": {
+    "title": "Suites — Suite vn déduite de un par un script Python",
+    "summary": "Démonstration par récurrence, calcul de limites, script Python."
+  },
+  "2023_annee_2023_spe_DV_ex4_21": {
+    "title": "Fonctions — Courbe représentative, tangente et convexité",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2023_Asie_spe_J1_23_mars_2023_DV_ex1": {
+    "title": "Suites — Verger de 400 arbres et évolution des plantations",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2023_Asie_spe_J1_23_mars_2023_DV_ex2": {
+    "title": "Géométrie — Droites et plans dans le cube ABCDEFGH",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite, projeté orthogonal."
+  },
+  "2023_Asie_spe_J1_23_mars_2023_DV_ex3": {
+    "title": "Logarithme — Limites aux bornes de l’intervalle de définition",
+    "summary": "Dérivation et variations, fonction logarithme, orthogonalité et produit scalaire."
+  },
+  "2023_Asie_spe_J1_23_mars_2023_DV_ex4": {
+    "title": "Probabilités — Urne de 15 billes et tirages conditionnels",
+    "summary": "Probabilités conditionnelles."
+  },
+  "2023_Bac_spe_Ame_rique_N_J1_27_mars_ex1": {
+    "title": "Probabilités — Amélioration d’une politique et loi binomiale",
+    "summary": "Loi binomiale."
+  },
+  "2023_Bac_spe_Ame_rique_N_J1_27_mars_ex2": {
+    "title": "Fonctions — Fonction dérivable sur R, convexité et limites",
+    "summary": "Calcul de limites, convexité et point d’inflexion, dérivation et variations."
+  },
+  "2023_Bac_spe_Ame_rique_N_J1_27_mars_ex3": {
+    "title": "Géométrie — Points A, B, C et orthogonalité dans l’espace",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite, projeté orthogonal."
+  },
+  "2023_Bac_spe_Ame_rique_N_J1_27_mars_ex4": {
+    "title": "Suites — Suite récurrente de premier terme 5",
+    "summary": "Démonstration par récurrence, calcul de limites, script Python."
+  },
+  "2023_Bac_spe_Amerique_Nord_J2_DV_28_mars_2023_ex1": {
+    "title": "Fonctions — Limites, tangente et point d’inflexion de f",
+    "summary": "Calcul de limites, équation de tangente, convexité et point d’inflexion."
+  },
+  "2023_Bac_spe_Amerique_Nord_J2_DV_28_mars_2023_ex2": {
+    "title": "Suites — Groupe de 3 000 sportifs et pratiques sportives",
+    "summary": "Démonstration par récurrence, calcul de limites, script Python."
+  },
+  "2023_Bac_spe_Amerique_Nord_J2_DV_28_mars_2023_ex3": {
+    "title": "Géométrie — Repère orthonormé d’unité 1 cm dans l’espace",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite, projeté orthogonal."
+  },
+  "2023_Bac_spe_Amerique_Nord_J2_DV_28_mars_2023_ex4": {
+    "title": "QCM — Limite d’une fonction en plus l’infini",
+    "summary": "Calcul de limites, loi binomiale."
+  },
+  "2023_Bac_spe_Asie_J2_24_mars_2023_DV_ex1": {
+    "title": "Géométrie — Repère d’espace et coordonnées des points",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite."
+  },
+  "2023_Bac_spe_Asie_J2_24_mars_2023_DV_ex2": {
+    "title": "Fonctions — Intervalle de convexité et tangente à la courbe",
+    "summary": "Équation de tangente, dérivation et variations, fonction logarithme."
+  },
+  "2023_Bac_spe_Asie_J2_24_mars_2023_DV_ex3": {
+    "title": "Suites — Suite (un) et convergence par récurrence",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2023_Bac_spe_Asie_J2_24_mars_2023_DV_ex4": {
+    "title": "Probabilités — Événement « obtenir un multiple de 4 »",
+    "summary": "Loi binomiale et loi des grands nombres."
+  },
+  "2023_Bac_spe_DV_madagascar_J2_14_mars_2023_ex1": {
+    "title": "Intégrales — Primitive F sur R d’une fonction donnée",
+    "summary": "Convexité et point d’inflexion, primitives et calcul intégral, script Python."
+  },
+  "2023_Bac_spe_DV_madagascar_J2_14_mars_2023_ex2": {
+    "title": "Suites — Convergence d’une suite définie par récurrence",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2023_Bac_spe_DV_madagascar_J2_14_mars_2023_ex3": {
+    "title": "Géométrie — Maison cubique accolée à un garage cubique",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite."
+  },
+  "2023_Bac_spe_DV_madagascar_J2_14_mars_2023_ex4": {
+    "title": "Probabilités — Société de production face à une opportunité",
+    "summary": "Loi binomiale et loi des grands nombres."
+  },
+  "2023_Bac_spe_Madagascar_DV_13_mars_2023_2_ex1": {
+    "title": "QCM — Comportement d’une suite : divergence ou convergence",
+    "summary": "Dérivation et variations, primitives et calcul intégral, script Python."
+  },
+  "2023_Bac_spe_Madagascar_DV_13_mars_2023_2_ex2": {
+    "title": "Probabilités — Trottinettes électriques en ville française",
+    "summary": "Démonstration par récurrence, calcul de limites, loi binomiale."
+  },
+  "2023_Bac_spe_Madagascar_DV_13_mars_2023_2_ex3": {
+    "title": "Géométrie — Prisme droit à base trapézoïdale ABFE",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite, projeté orthogonal."
+  },
+  "2023_Bac_spe_Madagascar_DV_13_mars_2023_2_ex4": {
+    "title": "Suites — Biologiste modélisant l’évolution d’une population",
+    "summary": "Autre / Transversal."
+  },
+  "2023_Bac_Spe_Metropole_Reunion_FK_12_septembre_2023_ex1": {
+    "title": "Probabilités — Test de dépistage de la paratuberculose",
+    "summary": "Probabilités conditionnelles."
+  },
+  "2023_Bac_Spe_Metropole_Reunion_FK_12_septembre_2023_ex2": {
+    "title": "Fonctions — Courbe de la dérivée et tangente horizontale — 2023 · Métropole · ex. 2",
+    "summary": "Calcul de limites, équation de tangente, convexité et point d’inflexion."
+  },
+  "2023_Bac_Spe_Metropole_Reunion_FK_12_septembre_2023_ex3": {
+    "title": "Algorithmique — Fonction Python générant les termes d’une suite",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2023_Bac_Spe_Metropole_Reunion_FK_12_septembre_2023_ex4": {
+    "title": "QCM — Nature du triangle ABC : équilatéral ou rectangle",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite."
+  },
+  "2023_Caledonie_J1_28_08_23_DV_2_ex1": {
+    "title": "Probabilités — Location de bateaux de tourisme et réservations",
+    "summary": "Probabilités conditionnelles, loi binomiale."
+  },
+  "2023_Caledonie_J1_28_08_23_DV_2_ex2": {
+    "title": "Algorithmique — Fonction Python définissant une suite",
+    "summary": "Démonstration par récurrence, calcul de limites, dérivation et variations."
+  },
+  "2023_Caledonie_J1_28_08_23_DV_2_ex3": {
+    "title": "QCM — Expression d’une primitive F sur R",
+    "summary": "Primitives et calcul intégral, orthogonalité et produit scalaire, représentation paramétrique de droite."
+  },
+  "2023_Caledonie_J1_28_08_23_DV_2_ex4": {
+    "title": "Logarithme — Limites et variations d’une fonction logarithmique",
+    "summary": "Calcul de limites, dérivation et variations, fonction logarithme."
+  },
+  "2023_Caledonie_spe_J2_29_08_23_DV_ex1": {
+    "title": "Géométrie — Cube ABCDEFGH d’arête 1 et vecteurs",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite."
+  },
+  "2023_Caledonie_spe_J2_29_08_23_DV_ex2": {
+    "title": "Fonctions — Convexité d’une courbe et tangente associée",
+    "summary": "Équation de tangente, convexité et point d’inflexion, dérivation et variations."
+  },
+  "2023_Caledonie_spe_J2_29_08_23_DV_ex3": {
+    "title": "Suites — Suite (un) de premier terme 0 et convergence",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2023_Caledonie_spe_J2_29_08_23_DV_ex4": {
+    "title": "Probabilités — Club de 200 adhérents filles ou garçons",
+    "summary": "Probabilités conditionnelles."
+  },
+  "2023_Corr_Spe_J2_Am_du_Sud_27_9_2023_DV_3_ex1": {
+    "title": "Probabilités — Joueur et cible : probabilité au premier tir",
+    "summary": "Fonction logarithme, loi binomiale."
+  },
+  "2023_Corr_Spe_J2_Am_du_Sud_27_9_2023_DV_3_ex2": {
+    "title": "Géométrie — Vecteurs non colinéaires et points A, B, C",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite, projeté orthogonal."
+  },
+  "2023_Corr_Spe_J2_Am_du_Sud_27_9_2023_DV_3_ex3": {
+    "title": "Suites — Relation vn = un − 2n + 1 et limites",
+    "summary": "Démonstration par récurrence, calcul de limites, script Python."
+  },
+  "2023_Corr_Spe_J2_Am_du_Sud_27_9_2023_DV_3_ex4": {
+    "title": "Logarithme — Courbe C f, tangente et point d’inflexion",
+    "summary": "Équation de tangente, convexité et point d’inflexion, théorème des valeurs intermédiaires."
+  },
+  "2023_Corr_Spe_Metropole_Reunion_12_sept_23_FH_ex1": {
+    "title": "Probabilités — Paratuberculose et fiabilité du dépistage",
+    "summary": "Fonction logarithme, probabilités conditionnelles, loi binomiale."
+  },
+  "2023_Corr_Spe_Metropole_Reunion_12_sept_23_FH_ex2": {
+    "title": "Fonctions — Tangente horizontale (T) à la courbe dérivée",
+    "summary": "Équation de tangente, convexité et point d’inflexion, dérivation et variations."
+  },
+  "2023_Corr_Spe_Metropole_Reunion_12_sept_23_FH_ex3": {
+    "title": "Algorithmique — Script Python de convergence, version corrigée",
+    "summary": "Démonstration par récurrence, étude de convergence, script Python."
+  },
+  "2023_Corr_Spe_Metropole_Reunion_12_sept_23_FH_ex4": {
+    "title": "QCM — Classification du triangle ABC, sujet corrigé",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite."
+  },
+  "2023_Etranger_Europe_J2_22_mars_2023-2_ex1": {
+    "title": "Fonctions — Limites et convexité d’une fonction f définie sur R",
+    "summary": "Calcul de limites, équation de tangente, convexité et point d’inflexion."
+  },
+  "2023_Etranger_Europe_J2_22_mars_2023-2_ex2": {
+    "title": "Suites — Convergence de la suite (un) démontrée",
+    "summary": "Démonstration par récurrence, calcul de limites, dérivation et variations."
+  },
+  "2023_Etranger_Europe_J2_22_mars_2023-2_ex3": {
+    "title": "Géométrie — Points A, B, C et produit scalaire",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite."
+  },
+  "2023_Etranger_Europe_J2_22_mars_2023-2_ex4": {
+    "title": "Probabilités — Chaîne de fabrication de pièces mécaniques",
+    "summary": "Script Python."
+  },
+  "2023_Etranger_EuropeJ1_21_mars_2023_DV_ex1": {
+    "title": "Logarithme — Interprétation graphique d’une limite — 2023 · Centres étrangers · ex. 1",
+    "summary": "Calcul de limites, fonction logarithme."
+  },
+  "2023_Etranger_EuropeJ1_21_mars_2023_DV_ex2": {
+    "title": "Probabilités — Préservation de l’environnement et sondage",
+    "summary": "Démonstration par récurrence, calcul de limites."
+  },
+  "2023_Etranger_EuropeJ1_21_mars_2023_DV_ex3": {
+    "title": "Suites — Limites d’une suite et convexité d’une primitive",
+    "summary": "Calcul de limites, convexité et point d’inflexion, primitives et calcul intégral."
+  },
+  "2023_Etranger_EuropeJ1_21_mars_2023_DV_ex4": {
+    "title": "Géométrie — Repère orthonormé et droite de l’espace",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite."
+  },
+  "2023_La_Reunion_spe_J1_28_mars_2023_DV_ex1": {
+    "title": "Probabilités — Échantillon aléatoire de 30 personnes",
+    "summary": "Loi binomiale, espérance mathématique."
+  },
+  "2023_La_Reunion_spe_J1_28_mars_2023_DV_ex2": {
+    "title": "Intégrales — Primitive quelconque de la fonction f",
+    "summary": "Calcul de limites, équation de tangente, dérivation et variations."
+  },
+  "2023_La_Reunion_spe_J1_28_mars_2023_DV_ex3": {
+    "title": "QCM — Valeur du terme u2 d’une suite récurrente",
+    "summary": "Démonstration par récurrence, calcul de limites, script Python."
+  },
+  "2023_La_Reunion_spe_J1_28_mars_2023_DV_ex4": {
+    "title": "Géométrie — Cube ABCDEFGH avec arête AB de longueur 1",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite, projeté orthogonal."
+  },
+  "2023_La_Reunion_spe_J2_DV_29_mars_2023_ex1": {
+    "title": "Probabilités — Commerçant vendant deux types de matelas",
+    "summary": "Probabilités conditionnelles, loi binomiale."
+  },
+  "2023_La_Reunion_spe_J2_DV_29_mars_2023_ex2": {
+    "title": "Algorithmique — Fonction Python « seuil » et arrêt d’une suite",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2023_La_Reunion_spe_J2_DV_29_mars_2023_ex3": {
+    "title": "Géométrie — Droite passant par A(1 ; 1 ; 0) de vecteur u",
+    "summary": "Représentation paramétrique de droite."
+  },
+  "2023_La_Reunion_spe_J2_DV_29_mars_2023_ex4": {
+    "title": "QCM — Limite de la fonction g en moins l’infini",
+    "summary": "Calcul de limites, équation de tangente, convexité et point d’inflexion."
+  },
+  "2023_Metropole_J2_21_mars_2023_DV_ex1": {
+    "title": "Probabilités — Communauté de joueurs d’un jeu vidéo",
+    "summary": "Probabilités conditionnelles."
+  },
+  "2023_Metropole_J2_21_mars_2023_DV_ex2": {
+    "title": "Suites — Plus petit entier déterminé par une inéquation",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2023_Metropole_J2_21_mars_2023_DV_ex3": {
+    "title": "Géométrie — Point A(1 ; 1 ; 1) et projection orthogonale",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite, projeté orthogonal."
+  },
+  "2023_Metropole_J2_21_mars_2023_DV_ex4": {
+    "title": "Logarithme — Fonction définie par un logarithme et limites",
+    "summary": "Calcul de limites, équation de tangente, convexité et point d’inflexion."
+  },
+  "2023_Metropole_spe_J1_20_mars_2023_DV_ex1": {
+    "title": "Probabilités — Technicien contrôlant des machines",
+    "summary": "Probabilités conditionnelles, loi binomiale."
+  },
+  "2023_Metropole_spe_J1_20_mars_2023_DV_ex2": {
+    "title": "Logarithme — Variations de f et résolution d’équation",
+    "summary": "Calcul de limites, dérivation et variations, fonction logarithme."
+  },
+  "2023_Metropole_spe_J1_20_mars_2023_DV_ex3": {
+    "title": "Suites — FAQ d’entreprise et progression des réponses",
+    "summary": "Démonstration par récurrence, script Python."
+  },
+  "2023_Metropole_spe_J1_20_mars_2023_DV_ex4": {
+    "title": "Géométrie — Cube ABCDEFGH d’arête 1 et angle entre droites",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite."
+  },
+  "2023_Spe_J1_11_9_2023_Metropole_DV_ex1": {
+    "title": "Intégrales — Primitive F de f utilisée pour une suite",
+    "summary": "Étude de convergence, script Python."
+  },
+  "2023_Spe_J1_11_9_2023_Metropole_DV_ex2": {
+    "title": "Géométrie — Points A, B, C et orthogonalité des droites",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite, projeté orthogonal."
+  },
+  "2023_Spe_J1_11_9_2023_Metropole_DV_ex3": {
+    "title": "Probabilités — Test de dépistage et fiabilité dans une population",
+    "summary": "Loi binomiale et loi des grands nombres."
+  },
+  "2023_Spe_J1_11_9_2023_Metropole_DV_ex4": {
+    "title": "Logarithme — Convexité et point d’inflexion d’une courbe log",
+    "summary": "Convexité et point d’inflexion, dérivation et variations, fonction logarithme."
+  },
+  "2023_Spe_J1_Ameri_Sud_26_9_2023_DV_2_ex1": {
+    "title": "Algorithmique — Import Python « from lycee import * »",
+    "summary": "Équation de tangente, dérivation et variations, fonction logarithme."
+  },
+  "2023_Spe_J1_Ameri_Sud_26_9_2023_DV_2_ex2": {
+    "title": "Probabilités — Pourcentage négligeable et loi binomiale — 2023 · Autre · ex. 2",
+    "summary": "Loi binomiale et loi des grands nombres."
+  },
+  "2023_Spe_J1_Ameri_Sud_26_9_2023_DV_2_ex3": {
+    "title": "Géométrie — Repère orthonormé et équation paramétrique",
+    "summary": "Représentation paramétrique de droite."
+  },
+  "2023_Spe_J1_Ameri_Sud_26_9_2023_DV_2_ex4": {
+    "title": "Suites — Population de 3 000 individus en 2022, suite associée",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2023_Spe_J2_Am_du_Sud_27_9_2023_DV_2_ex1": {
+    "title": "Probabilités — Cible atteinte par un joueur, corrigé",
+    "summary": "Loi binomiale, espérance mathématique."
+  },
+  "2023_Spe_J2_Am_du_Sud_27_9_2023_DV_2_ex2": {
+    "title": "Géométrie — Sphère S et plan tangent en K, corrigé",
+    "summary": "Orthogonalité et produit scalaire, projeté orthogonal."
+  },
+  "2023_Spe_J2_Am_du_Sud_27_9_2023_DV_2_ex3": {
+    "title": "Algorithmique — Fonctions Python suite_u et suite_v",
+    "summary": "Démonstration par récurrence, calcul de limites, script Python."
+  },
+  "2023_Spe_J2_Am_du_Sud_27_9_2023_DV_2_ex4": {
+    "title": "Fonctions — Courbe C f et tangente, dérivation et limites",
+    "summary": "Calcul de limites, équation de tangente, dérivation et variations."
+  },
+  "2023_Spe_Polynesie_sept_2023_ex1": {
+    "title": "Probabilités — Concession automobile et véhicules vendus",
+    "summary": "Loi binomiale et loi des grands nombres."
+  },
+  "2023_Spe_Polynesie_sept_2023_ex2": {
+    "title": "Fonctions — Convexité, point d’inflexion et tangente",
+    "summary": "Équation de tangente, convexité et point d’inflexion, dérivation et variations."
+  },
+  "2023_Spe_Polynesie_sept_2023_ex3": {
+    "title": "Suites — Fonction f et suite récurrente associée",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2023_Spe_Polynesie_sept_2023_ex4": {
+    "title": "Géométrie — Vecteur directeur d’une droite dans l’espace",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite."
+  },
+  "2023_Terminale_spe_Polynesie_DV_3_mars_2023_ex1": {
+    "title": "Probabilités — Sondage et résultats en pourcentages",
+    "summary": "Loi binomiale et loi des grands nombres."
+  },
+  "2023_Terminale_spe_Polynesie_DV_3_mars_2023_ex2": {
+    "title": "Géométrie — Représentation paramétrique d’une droite — 2023 · Polynésie · ex. 2",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite."
+  },
+  "2023_Terminale_spe_Polynesie_DV_3_mars_2023_ex3": {
+    "title": "QCM — Convexité du logarithme et exponentielle",
+    "summary": "Convexité et point d’inflexion, fonction logarithme, fonction exponentielle."
+  },
+  "2023_Terminale_spe_Polynesie_DV_3_mars_2023_ex4": {
+    "title": "Logarithme — Variations de g et calcul de limites",
+    "summary": "Démonstration par récurrence, calcul de limites, fonction logarithme."
+  },
+  "2023_Terminale_spe_Polynesie_J2_14_mars_2023_DV_ex1": {
+    "title": "Suites — Suite (un) définie sur les entiers naturels",
+    "summary": "Étude de convergence, calcul de limites."
+  },
+  "2023_Terminale_spe_Polynesie_J2_14_mars_2023_DV_ex2": {
+    "title": "Géométrie — Fonction f associant un point à tout réel t",
+    "summary": "Représentation paramétrique de droite."
+  },
+  "2023_Terminale_spe_Polynesie_J2_14_mars_2023_DV_ex3": {
+    "title": "Exponentielle — Fonction g exponentielle et point d’inflexion",
+    "summary": "Équation de tangente, convexité et point d’inflexion, dérivation et variations."
+  },
+  "2023_Terminale_spe_Polynesie_J2_14_mars_2023_DV_ex4": {
+    "title": "QCM — Convergence d’une suite et logarithme",
+    "summary": "Étude de convergence, convexité et point d’inflexion, fonction logarithme."
+  },
+  "2024_Corrrige_Spe_J1_Metropole_11_09_2024_FH_ex1": {
+    "title": "Géométrie — Cube ABCDEFGH, points I, K, L et droite ∆",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite, projeté orthogonal."
+  },
+  "2024_Corrrige_Spe_J1_Metropole_11_09_2024_FH_ex2": {
+    "title": "Théorème des valeurs intermédiaires — Base d’un bonbon modélisée",
+    "summary": "Théorème des valeurs intermédiaires, dérivation et variations, fonction logarithme."
+  },
+  "2024_Corrrige_Spe_J1_Metropole_11_09_2024_FH_ex3": {
+    "title": "Suites — Suite (tn) et relation de récurrence",
+    "summary": "Démonstration par récurrence, étude de convergence, script Python."
+  },
+  "2024_Corrrige_Spe_J1_Metropole_11_09_2024_FH_ex4": {
+    "title": "Probabilités — Contrôle qualité des cachets d’un laboratoire",
+    "summary": "Fonction logarithme, loi binomiale, loi des grands nombres / Tchebychev."
+  },
+  "2024_Etranger_J1_spe_5_06_2024_DV_ex1": {
+    "title": "Probabilités — Fiabilité d’un test de dépistage — 2024 · Centres étrangers · ex. 1",
+    "summary": "Dérivation et variations, probabilités conditionnelles."
+  },
+  "2024_Etranger_J1_spe_5_06_2024_DV_ex2": {
+    "title": "Suites — Convergence d’une suite récurrente sur [0 ; 1]",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2024_Etranger_J1_spe_5_06_2024_DV_ex3": {
+    "title": "Intégrales — Primitives d’une fonction dérivable sur ℝ",
+    "summary": "Primitives et intégrales."
+  },
+  "2024_Etranger_J1_spe_5_06_2024_DV_ex4": {
+    "title": "Géométrie — Orthogonalité des droites du tétraèdre ABCD",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite, projeté orthogonal."
+  },
+  "2024_Etranger_spe_J2_6_06_2024_DV_ex1": {
+    "title": "Probabilités — Jetons numérotés dans un sac opaque",
+    "summary": "Espérance mathématique."
+  },
+  "2024_Etranger_spe_J2_6_06_2024_DV_ex2": {
+    "title": "Fonctions — Tangente à une courbe exponentielle sur ]−∞ ; 1[",
+    "summary": "Calcul de limites, équation de tangente."
+  },
+  "2024_Etranger_spe_J2_6_06_2024_DV_ex3": {
+    "title": "Géométrie — Milieux des segments [AB] et [CG] dans l’espace",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite, projeté orthogonal."
+  },
+  "2024_Etranger_spe_J2_6_06_2024_DV_ex4": {
+    "title": "Algorithmique — Script Python étudiant une suite récurrente",
+    "summary": "Démonstration par récurrence, script Python."
+  },
+  "2024_Exercices_0_2024_FK_2_ex1": {
+    "title": "Exponentielle — Équation différentielle y′ + y = 0",
+    "summary": "Orthogonalité et produit scalaire."
+  },
+  "2024_Exercices_0_2024_FK_2_ex2": {
+    "title": "Algorithmique — Courbes C₁ à C₃₀ et convergence d’une suite",
+    "summary": "Calcul de limites, primitives et calcul intégral, script Python."
+  },
+  "2024_Exercices_0_2024_FK_2_ex3": {
+    "title": "QCM — Points attribués aux réponses correctes",
+    "summary": "Loi binomiale, espérance mathématique."
+  },
+  "2024_Exercices_0_2024_FK_2_ex4": {
+    "title": "QCM — Volume du prisme droit ABFEDCGH",
+    "summary": "Géométrie dans l'espace."
+  },
+  "2024_Exercices_0_2024_FK_2_ex5": {
+    "title": "QCM — Convexité de f sur l’intervalle [0 ; π]",
+    "summary": "Convexité et point d’inflexion."
+  },
+  "2024_Exercices_0_2024_FK_2_ex6": {
+    "title": "Suites — Suite récurrente uₙ₊₁ = uₙ/(1 + 2uₙ)",
+    "summary": "Suites numériques et récurrence."
+  },
+  "2024_Exercices_0_2024_FK_2_ex7": {
+    "title": "QCM — Affirmation sur le logarithme et la dérivation",
+    "summary": "Dérivation et variations, fonction logarithme."
+  },
+  "2024_Exercices_0_2024_FK_2_ex8": {
+    "title": "Algorithmique — Script Python pour la suite uₙ₊₁ = 3uₙ + 1",
+    "summary": "Script Python."
+  },
+  "2024_Me_tropole_J2_spe_20_06_2024_VTFK_ex1": {
+    "title": "Probabilités — Loi binomiale et inégalité de Tchebychev",
+    "summary": "Loi binomiale, loi des grands nombres / Tchebychev, espérance mathématique."
+  },
+  "2024_Me_tropole_J2_spe_20_06_2024_VTFK_ex2": {
+    "title": "Algorithmique — Évolution du taux de chlore dans l’eau",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2024_Me_tropole_J2_spe_20_06_2024_VTFK_ex3": {
+    "title": "Fonctions — Convexité d’une fonction sur ]−2 ; +∞[",
+    "summary": "Calcul de limites, équation de tangente, convexité et point d’inflexion."
+  },
+  "2024_Me_tropole_J2_spe_20_06_2024_VTFK_ex4": {
+    "title": "Géométrie — Projeté orthogonal dans un tétraèdre",
+    "summary": "Orthogonalité et produit scalaire, projeté orthogonal."
+  },
+  "2024_Metropole_J1_spe_19_06_2024_VTFK_ex1": {
+    "title": "Suites — Récurrence et limites d’une suite numérique",
+    "summary": "Suites numériques et récurrence."
+  },
+  "2024_Metropole_J1_spe_19_06_2024_VTFK_ex2": {
+    "title": "Probabilités — Satisfaction des clients d’une agence",
+    "summary": "Loi binomiale, espérance mathématique."
+  },
+  "2024_Metropole_J1_spe_19_06_2024_VTFK_ex3": {
+    "title": "Géométrie — Orthogonalité des arêtes du tétraèdre ABCD",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite, projeté orthogonal."
+  },
+  "2024_Metropole_J1_spe_19_06_2024_VTFK_ex4": {
+    "title": "Logarithme — Étude d’une fonction logarithmique et variations",
+    "summary": "Dérivation et variations, fonction logarithme."
+  },
+  "2024_Spe__Ame_rique_Nord_J2_22_mai_2024_ex1": {
+    "title": "Probabilités — Probabilités conditionnelles au dix-millième",
+    "summary": "Probabilités conditionnelles, loi binomiale."
+  },
+  "2024_Spe__Ame_rique_Nord_J2_22_mai_2024_ex2": {
+    "title": "Géométrie — Projeté orthogonal du point G sur une droite",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite, projeté orthogonal."
+  },
+  "2024_Spe__Ame_rique_Nord_J2_22_mai_2024_ex3": {
+    "title": "Suites — Suite récurrente associée à 2x − x²",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2024_Spe__Ame_rique_Nord_J2_22_mai_2024_ex4": {
+    "title": "Logarithme — Tangente et intégrale d’une fonction log",
+    "summary": "Équation de tangente, fonction logarithme, primitives et calcul intégral."
+  },
+  "2024_Spe_Amerique_Nord21_05_2024_DV_ex1": {
+    "title": "Probabilités — Objets tirés au sort dans un jeu vidéo",
+    "summary": "Espérance mathématique."
+  },
+  "2024_Spe_Amerique_Nord21_05_2024_DV_ex2": {
+    "title": "Géométrie — Droites paramétriques, questions indépendantes",
+    "summary": "Représentation paramétrique de droite."
+  },
+  "2024_Spe_Amerique_Nord21_05_2024_DV_ex3": {
+    "title": "Fonctions — Tangente passant par le point B(0 ; −4)",
+    "summary": "Calcul de limites, équation de tangente, convexité et point d’inflexion."
+  },
+  "2024_Spe_Amerique_Nord21_05_2024_DV_ex4": {
+    "title": "Intégrales — Intégrale Iₙ calculée par deux intégrations par parties",
+    "summary": "Calcul de limites, fonction exponentielle, primitives et calcul intégral."
+  },
+  "2024_Spe_annee_2024_DV_FH4_ex1_1": {
+    "title": "Probabilités — Récompense aléatoire dans un jeu vidéo",
+    "summary": "Primitives et calcul intégral, espérance mathématique."
+  },
+  "2024_Spe_annee_2024_DV_FH4_ex2_1": {
+    "title": "Géométrie — Représentation paramétrique d’une droite — 2024 · ex. 2",
+    "summary": "Représentation paramétrique de droite."
+  },
+  "2024_Spe_annee_2024_DV_FH4_ex3_1": {
+    "title": "Fonctions — Tangente commune et point d’inflexion d’une courbe",
+    "summary": "Calcul de limites, équation de tangente, convexité et point d’inflexion."
+  },
+  "2024_Spe_annee_2024_DV_FH4_ex4_1": {
+    "title": "Intégrales — Deux intégrations par parties pour Iₙ",
+    "summary": "Calcul de limites, fonction exponentielle, primitives et calcul intégral."
+  },
+  "2024_Spe_annee_2024_DV_FH4_ex1_2": {
+    "title": "Probabilités — Loi binomiale et probabilités conditionnelles",
+    "summary": "Primitives et calcul intégral, probabilités conditionnelles, loi binomiale."
+  },
+  "2024_Spe_annee_2024_DV_FH4_ex2_2": {
+    "title": "Géométrie — Le point R est-il le projeté orthogonal de G ?",
+    "summary": "Primitives et calcul intégral, orthogonalité et produit scalaire, représentation paramétrique de droite."
+  },
+  "2024_Spe_annee_2024_DV_FH4_ex3_2": {
+    "title": "Suites — Convergence de la suite définie par g(x) = 2x − x²",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2024_Spe_annee_2024_DV_FH4_ex4_2": {
+    "title": "Intégrales — Tangente, logarithme et calcul d’une intégrale",
+    "summary": "Équation de tangente, fonction logarithme, primitives et calcul intégral."
+  },
+  "2024_Spe_annee_2024_DV_FH4_ex1_3": {
+    "title": "Probabilités — Test de dépistage et probabilités conditionnelles — 2024 · ex. 1",
+    "summary": "Dérivation et variations, primitives et calcul intégral, probabilités conditionnelles."
+  },
+  "2024_Spe_annee_2024_DV_FH4_ex2_3": {
+    "title": "Suites — Récurrence et convergence d’une suite sur [0 ; 1]",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2024_Spe_annee_2024_DV_FH4_ex3_3": {
+    "title": "Intégrales — Calcul intégral d’une fonction dérivable sur ℝ",
+    "summary": "Primitives et intégrales."
+  },
+  "2024_Spe_annee_2024_DV_FH4_ex4_3": {
+    "title": "Géométrie — Étude vectorielle du tétraèdre ABCD",
+    "summary": "Primitives et calcul intégral, orthogonalité et produit scalaire, représentation paramétrique de droite."
+  },
+  "2024_Spe_annee_2024_DV_FH4_ex1_4": {
+    "title": "Probabilités — Tirage au sort de huit jetons numérotés",
+    "summary": "Espérance mathématique."
+  },
+  "2024_Spe_annee_2024_DV_FH4_ex2_4": {
+    "title": "Fonctions — Limites et tangente d’une courbe sur ]−∞ ; 1[",
+    "summary": "Calcul de limites, équation de tangente, primitives et calcul intégral."
+  },
+  "2024_Spe_annee_2024_DV_FH4_ex3_4": {
+    "title": "Géométrie — Milieux I et J, orthogonalité et distance",
+    "summary": "Primitives et calcul intégral, orthogonalité et produit scalaire, représentation paramétrique de droite."
+  },
+  "2024_Spe_annee_2024_DV_FH4_ex4_4": {
+    "title": "Algorithmique — Fonction Python « seuil » et suite bornée",
+    "summary": "Démonstration par récurrence, script Python."
+  },
+  "2024_Spe_annee_2024_DV_FH4_ex1_5": {
+    "title": "Suites — Limites d’une suite et fonction logarithme",
+    "summary": "Calcul de limites, équation de tangente, fonction logarithme."
+  },
+  "2024_Spe_annee_2024_DV_FH4_ex2_5": {
+    "title": "Probabilités — Services d’un joueur de volley-ball",
+    "summary": "Calcul de limites, primitives et calcul intégral, probabilités conditionnelles."
+  },
+  "2024_Spe_annee_2024_DV_FH4_ex3_5": {
+    "title": "Intégrales — Comparaison de deux appareils de chauffage",
+    "summary": "Calcul de limites, primitives et calcul intégral."
+  },
+  "2024_Spe_annee_2024_DV_FH4_ex4_5": {
+    "title": "Intégrales — Risque de collision entre deux avions",
+    "summary": "Primitives et calcul intégral."
+  },
+  "2024_Spe_annee_2024_DV_FH4_ex1_6": {
+    "title": "Fonctions — Tangente T à la courbe C en A d’abscisse 5/2",
+    "summary": "Équation de tangente, convexité et point d’inflexion, dérivation et variations."
+  },
+  "2024_Spe_annee_2024_DV_FH4_ex2_6": {
+    "title": "Géométrie — Pyramide SABDC à base ABDC dans l’espace",
+    "summary": "Primitives et calcul intégral, orthogonalité et produit scalaire, représentation paramétrique de droite."
+  },
+  "2024_Spe_annee_2024_DV_FH4_ex3_6": {
+    "title": "Probabilités — Étude publiée dans « Lancet Public Health »",
+    "summary": "Primitives et calcul intégral, probabilités conditionnelles, loi binomiale."
+  },
+  "2024_Spe_annee_2024_DV_FH4_ex4_6": {
+    "title": "Algorithmique — Suite majorée par −9n et script Python",
+    "summary": "Primitives et calcul intégral, script Python."
+  },
+  "2024_Spe_annee_2024_DV_FH4_ex1_7": {
+    "title": "Fonctions — Limites de la dérivée aux bornes du domaine",
+    "summary": "Démonstration par récurrence, calcul de limites, dérivation et variations."
+  },
+  "2024_Spe_annee_2024_DV_FH4_ex2_7": {
+    "title": "Probabilités — Série de services réussis au volley-ball",
+    "summary": "Calcul de limites, primitives et calcul intégral, probabilités conditionnelles."
+  },
+  "2024_Spe_annee_2024_DV_FH4_ex3_7": {
+    "title": "QCM — Convexité et point d’inflexion d’une courbe",
+    "summary": "Convexité et point d’inflexion, dérivation et variations, primitives et calcul intégral."
+  },
+  "2024_Spe_annee_2024_DV_FH4_ex4_7": {
+    "title": "Géométrie — Points A, B, C et orthogonalité dans l’espace — 2024 · ex. 4",
+    "summary": "Primitives et calcul intégral, orthogonalité et produit scalaire, représentation paramétrique de droite."
+  },
+  "2024_Spe_annee_2024_DV_FH4_ex1_8": {
+    "title": "Suites — Convergence d’une suite définie par récurrence — 2024 · ex. 1",
+    "summary": "Suites numériques et récurrence."
+  },
+  "2024_Spe_annee_2024_DV_FH4_ex2_8": {
+    "title": "Probabilités — Enquête de satisfaction d’une agence de marketing",
+    "summary": "Primitives et calcul intégral, loi binomiale, espérance mathématique."
+  },
+  "2024_Spe_annee_2024_DV_FH4_ex3_8": {
+    "title": "Géométrie — Coordonnées des sommets d’un tétraèdre",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite, projeté orthogonal."
+  },
+  "2024_Spe_annee_2024_DV_FH4_ex4_8": {
+    "title": "Logarithme — Variations d’une fonction sans étude des limites",
+    "summary": "Dérivation et variations, fonction logarithme, primitives et calcul intégral."
+  },
+  "2024_Spe_annee_2024_DV_FH4_ex1_9": {
+    "title": "Géométrie — Milieu de l’arête [EF] d’un cube",
+    "summary": "Primitives et calcul intégral, orthogonalité et produit scalaire, représentation paramétrique de droite."
+  },
+  "2024_Spe_annee_2024_DV_FH4_ex2_9": {
+    "title": "Probabilités — Deux voitures devant une pompe à essence",
+    "summary": "Primitives et calcul intégral, espérance mathématique."
+  },
+  "2024_Spe_annee_2024_DV_FH4_ex3_9": {
+    "title": "Suites — Convergence d’une suite, sujet secours de métropole",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2024_Spe_annee_2024_DV_FH4_ex4_9": {
+    "title": "Logarithme — Convexité et point d’inflexion logarithmiques",
+    "summary": "Convexité et point d’inflexion, fonction logarithme."
+  },
+  "2024_Spe_annee_2024_DV_FH4_ex1_10": {
+    "title": "Probabilités — Tchebychev et probabilités arrondies au millième",
+    "summary": "Primitives et calcul intégral, loi binomiale, loi des grands nombres / Tchebychev."
+  },
+  "2024_Spe_annee_2024_DV_FH4_ex2_10": {
+    "title": "Algorithmique — Modélisation du taux de chlore par une suite",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2024_Spe_annee_2024_DV_FH4_ex3_10": {
+    "title": "Fonctions — Tangente et point d’inflexion sur ]−2 ; +∞[",
+    "summary": "Calcul de limites, équation de tangente, convexité et point d’inflexion."
+  },
+  "2024_Spe_annee_2024_DV_FH4_ex4_10": {
+    "title": "Géométrie — Projection orthogonale, réponses non justifiées",
+    "summary": "Orthogonalité et produit scalaire, projeté orthogonal."
+  },
+  "2024_Spe_annee_2024_DV_FH4_ex1_11": {
+    "title": "Probabilités — Client régulier selon ses achats annuels",
+    "summary": "Primitives et calcul intégral, probabilités conditionnelles, loi binomiale."
+  },
+  "2024_Spe_annee_2024_DV_FH4_ex2_11": {
+    "title": "Géométrie — Orthogonalité et distances dans l’espace",
+    "summary": "Primitives et calcul intégral, orthogonalité et produit scalaire, représentation paramétrique de droite."
+  },
+  "2024_Spe_annee_2024_DV_FH4_ex3_11": {
+    "title": "Suites — Égalités établies pour étudier la convergence",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2024_Spe_annee_2024_DV_FH4_ex4_11": {
+    "title": "Fonctions — Convexité d’une courbe dans un repère orthonormé",
+    "summary": "Calcul de limites, équation de tangente, convexité et point d’inflexion."
+  },
+  "2024_Spe_annee_2024_DV_FH4_ex1_12": {
+    "title": "Géométrie — Questions indépendantes en géométrie spatiale",
+    "summary": "Représentation paramétrique de droite."
+  },
+  "2024_Spe_annee_2024_DV_FH4_ex2_12": {
+    "title": "Exponentielle — Plastique injecté dans un moule et refroidissement",
+    "summary": "Fonction exponentielle, primitives et calcul intégral."
+  },
+  "2024_Spe_annee_2024_DV_FH4_ex3_12": {
+    "title": "Probabilités — Événement « la partie est gagnée »",
+    "summary": "Primitives et calcul intégral."
+  },
+  "2024_Spe_annee_2024_DV_FH4_ex4_12": {
+    "title": "Suites — Suite de Polynésie avec u₀ = 3",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2024_Spe_annee_2024_DV_FH4_ex1_13": {
+    "title": "Probabilités — Arrondis au dix-millième et loi binomiale",
+    "summary": "Primitives et calcul intégral, probabilités conditionnelles."
+  },
+  "2024_Spe_annee_2024_DV_FH4_ex2_13": {
+    "title": "Intégrales — Courbe d’une fonction sur [0 ; +∞[",
+    "summary": "Primitives et calcul intégral."
+  },
+  "2024_Spe_annee_2024_DV_FH4_ex3_13": {
+    "title": "Algorithmique — Fonction Python « mystère » et suite",
+    "summary": "Démonstration par récurrence, calcul de limites, primitives et calcul intégral."
+  },
+  "2024_Spe_annee_2024_DV_FH4_ex4_13": {
+    "title": "Géométrie — Feu d’artifice du 14 juillet remplacé",
+    "summary": "Primitives et calcul intégral, probabilités conditionnelles, représentation paramétrique de droite."
+  },
+  "2024_Spe_annee_2024_DV_FH4_ex1_14": {
+    "title": "Probabilités — Deux sortes de véhicules en concession",
+    "summary": "Primitives et calcul intégral, espérance mathématique."
+  },
+  "2024_Spe_annee_2024_DV_FH4_ex2_14": {
+    "title": "Logarithme — Intégrale d’une fonction logarithmique",
+    "summary": "Fonction logarithme, primitives et calcul intégral."
+  },
+  "2024_Spe_annee_2024_DV_FH4_ex3_14": {
+    "title": "Algorithmique — Fonction « pyramide » à compléter en Python",
+    "summary": "Démonstration par récurrence, primitives et calcul intégral, script Python."
+  },
+  "2024_Spe_annee_2024_DV_FH4_ex4_14": {
+    "title": "Géométrie — Cube ABCDEFGH rapporté à un repère orthonormé",
+    "summary": "Primitives et calcul intégral."
+  },
+  "2024_Spe_annee_2024_DV_FH4_ex1_15": {
+    "title": "Géométrie — Cube ABCDEFGH de côté 1 et milieu I",
+    "summary": "Primitives et calcul intégral, représentation paramétrique de droite."
+  },
+  "2024_Spe_annee_2024_DV_FH4_ex2_15": {
+    "title": "Logarithme — Surface d’un bonbon et fonction logarithme",
+    "summary": "Dérivation et variations, fonction logarithme, primitives et calcul intégral."
+  },
+  "2024_Spe_annee_2024_DV_FH4_ex3_15": {
+    "title": "Algorithmique — Script Python de calcul d’une suite",
+    "summary": "Démonstration par récurrence, primitives et calcul intégral, script Python."
+  },
+  "2024_Spe_annee_2024_DV_FH4_ex4_15": {
+    "title": "Probabilités — Cachets de médicament et loi des grands nombres",
+    "summary": "Primitives et calcul intégral, loi binomiale, loi des grands nombres / Tchebychev."
+  },
+  "2024_Spe_annee_2024_DV_FH4_ex1_16": {
+    "title": "Géométrie — Orthogonalité dans le cube ABCDEFGH",
+    "summary": "Primitives et calcul intégral, orthogonalité et produit scalaire, représentation paramétrique de droite."
+  },
+  "2024_Spe_annee_2024_DV_FH4_ex2_16": {
+    "title": "Suites — Récurrence et convergence d’une suite — 2024 · ex. 2",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2024_Spe_annee_2024_DV_FH4_ex3_16": {
+    "title": "Logarithme — Convexité de Fₖ(x) = k ln(eˣ + 5)",
+    "summary": "Convexité et point d’inflexion, dérivation et variations, fonction logarithme."
+  },
+  "2024_Spe_annee_2024_DV_FH4_ex4_16": {
+    "title": "QCM — Script Python et réponses non justifiées",
+    "summary": "Script Python."
+  },
+  "2024_Spe_annee_2024_DV_FH4_ex1_17": {
+    "title": "Exponentielle — Équation différentielle y′ + ¼ y = 0",
+    "summary": "Dérivation et variations, fonction exponentielle, primitives et calcul intégral."
+  },
+  "2024_Spe_annee_2024_DV_FH4_ex2_17": {
+    "title": "Probabilités — Tirage d’une boule dans l’urne U₁",
+    "summary": "Primitives et calcul intégral, probabilités conditionnelles."
+  },
+  "2024_Spe_annee_2024_DV_FH4_ex3_17": {
+    "title": "Suites — Suite alternée à partir de 25 + (−1)ⁿ",
+    "summary": "Fonction logarithme."
+  },
+  "2024_Spe_annee_2024_DV_FH4_ex4_17": {
+    "title": "Géométrie — Distance entre deux droites non coplanaires",
+    "summary": "Primitives et calcul intégral, orthogonalité et produit scalaire, représentation paramétrique de droite."
+  },
+  "2024_Spe_annee_2024_DV_FH4_ex1_18": {
+    "title": "Probabilités — Expérience aléatoire et choix d’une personne",
+    "summary": "Primitives et calcul intégral, loi binomiale, script Python."
+  },
+  "2024_Spe_annee_2024_DV_FH4_ex2_18": {
+    "title": "Suites — Décroissance d’une suite minorée par zéro",
+    "summary": "Équation de tangente, primitives et calcul intégral."
+  },
+  "2024_Spe_annee_2024_DV_FH4_ex3_18": {
+    "title": "Intégrales — Domaine hachuré borné par l’axe des abscisses",
+    "summary": "Dérivation et variations, primitives et calcul intégral."
+  },
+  "2024_Spe_annee_2024_DV_FH4_ex4_18": {
+    "title": "Géométrie — Plan défini par trois points de l’espace",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2024_Spe_Asie_11_06_2024_DV_ex1": {
+    "title": "Fonctions — Limites de la dérivée aux bornes d’un intervalle",
+    "summary": "Démonstration par récurrence, calcul de limites, dérivation et variations."
+  },
+  "2024_Spe_Asie_11_06_2024_DV_ex2": {
+    "title": "Probabilités — Série de parties et probabilité de victoire",
+    "summary": "Calcul de limites, probabilités conditionnelles, script Python."
+  },
+  "2024_Spe_Asie_11_06_2024_DV_ex3": {
+    "title": "Fonctions — Convexité et point d’inflexion d’une courbe",
+    "summary": "Convexité et point d’inflexion, dérivation et variations."
+  },
+  "2024_Spe_Asie_11_06_2024_DV_ex4": {
+    "title": "Géométrie — Trois points et représentation paramétrique",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite, projeté orthogonal."
+  },
+  "2024_Spe_Asie_J1_10_06_2024_DV_ex1": {
+    "title": "Fonctions — Tangente à une courbe en un point donné",
+    "summary": "Équation de tangente, convexité et point d’inflexion, dérivation et variations."
+  },
+  "2024_Spe_Asie_J1_10_06_2024_DV_ex2": {
+    "title": "Géométrie — Démonstration de la nature du solide SABDC",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite, projeté orthogonal."
+  },
+  "2024_Spe_Asie_J1_10_06_2024_DV_ex3": {
+    "title": "Probabilités — Données de la revue Lancet Public Health",
+    "summary": "Probabilités conditionnelles, loi binomiale, espérance mathématique."
+  },
+  "2024_Spe_Asie_J1_10_06_2024_DV_ex4": {
+    "title": "Suites — Suite récurrente et script Python",
+    "summary": "Script Python."
+  },
+  "2024_Spe_J1_Metropole_11_09_2024_DV_2_ex1": {
+    "title": "Géométrie — Cube de côté un et droites associées",
+    "summary": "Représentation paramétrique de droite."
+  },
+  "2024_Spe_J1_Metropole_11_09_2024_DV_2_ex2": {
+    "title": "Logarithme — Forme d’un bonbon et fonction logarithme",
+    "summary": "Dérivation et variations, fonction logarithme."
+  },
+  "2024_Spe_J1_Metropole_11_09_2024_DV_2_ex3": {
+    "title": "Algorithmique — Script Python et démonstration par récurrence",
+    "summary": "Démonstration par récurrence, script Python."
+  },
+  "2024_Spe_J1_Metropole_11_09_2024_DV_2_ex4": {
+    "title": "Probabilités — Contrôle de médicaments en laboratoire",
+    "summary": "Loi binomiale, loi des grands nombres / Tchebychev, espérance mathématique."
+  },
+  "2024_Spe_J2_12_09_2024_Metropole_DV_ex1": {
+    "title": "Géométrie — Produit scalaire dans le cube ABCDEFGH",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite."
+  },
+  "2024_Spe_J2_12_09_2024_Metropole_DV_ex2": {
+    "title": "Probabilités — Loi des grands nombres et convergence",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2024_Spe_J2_12_09_2024_Metropole_DV_ex3": {
+    "title": "Logarithme — Fonction Fk définie avec un logarithme",
+    "summary": "Convexité et point d’inflexion, dérivation et variations, fonction logarithme."
+  },
+  "2024_Spe_J2_12_09_2024_Metropole_DV_ex4": {
+    "title": "Algorithmique — Script Python à compléter",
+    "summary": "Script Python."
+  },
+  "2024_Spe_Metropole_devoile_J2_20_06_2024_DV_2_ex1": {
+    "title": "Probabilités — Client régulier et probabilités conditionnelles",
+    "summary": "Probabilités conditionnelles, loi binomiale, loi des grands nombres / Tchebychev."
+  },
+  "2024_Spe_Metropole_devoile_J2_20_06_2024_DV_2_ex2": {
+    "title": "Géométrie — Droites et produit scalaire dans l’espace",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite."
+  },
+  "2024_Spe_Metropole_devoile_J2_20_06_2024_DV_2_ex3": {
+    "title": "Suites — Étude de convergence par égalités établies",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2024_Spe_Metropole_devoile_J2_20_06_2024_DV_2_ex4": {
+    "title": "Fonctions — Courbes dans un repère orthonormé et tangente",
+    "summary": "Calcul de limites, équation de tangente, convexité et point d’inflexion."
+  },
+  "2024_Spe_MetropoleJ1devoile_19_06_2024_DV_ex1": {
+    "title": "Géométrie — Milieu de l’arête [EF] dans un solide",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite."
+  },
+  "2024_Spe_MetropoleJ1devoile_19_06_2024_DV_ex2": {
+    "title": "Probabilités — Voitures devant lui et espérance",
+    "summary": "Espérance mathématique."
+  },
+  "2024_Spe_MetropoleJ1devoile_19_06_2024_DV_ex3": {
+    "title": "Intégrales — Interprétation graphique d’une intégrale",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2024_Spe_MetropoleJ1devoile_19_06_2024_DV_ex4": {
+    "title": "Logarithme — Convexité d’une courbe et point d’inflexion",
+    "summary": "Convexité et point d’inflexion, fonction logarithme."
+  },
+  "2024_Spe_Polynesie_9_09_2024_DV_ex1": {
+    "title": "Probabilités — Concession vendant deux types de véhicules",
+    "summary": "Espérance mathématique."
+  },
+  "2024_Spe_Polynesie_9_09_2024_DV_ex2": {
+    "title": "Logarithme — Primitives impliquant le logarithme népérien",
+    "summary": "Fonction logarithme, primitives et calcul intégral."
+  },
+  "2024_Spe_Polynesie_9_09_2024_DV_ex3": {
+    "title": "Algorithmique — Fonction Python nommée pyramide",
+    "summary": "Démonstration par récurrence, script Python."
+  },
+  "2024_Spe_Polynesie_9_09_2024_DV_ex4": {
+    "title": "Géométrie — Cube rapporté à un repère orthonormé",
+    "summary": "Géométrie dans l'espace."
+  },
+  "2024_Spe_Polynesie_J1_19_06_2024_DV__2_ex1": {
+    "title": "Géométrie — Représentation paramétrique d’une droite — 2024 · Polynésie · ex. 1",
+    "summary": "Représentation paramétrique de droite."
+  },
+  "2024_Spe_Polynesie_J1_19_06_2024_DV__2_ex2": {
+    "title": "Exponentielle — Injection de plastique dans un moule",
+    "summary": "Fonction exponentielle, primitives et calcul intégral."
+  },
+  "2024_Spe_Polynesie_J1_19_06_2024_DV__2_ex3": {
+    "title": "Probabilités — Partie gagnée et événements associés",
+    "summary": "Loi binomiale et loi des grands nombres."
+  },
+  "2024_Spe_Polynesie_J1_19_06_2024_DV__2_ex4": {
+    "title": "Suites — Suite définie par u0 = 3 et un+1 = 4/5 − un",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2024_Spe_Polynesie_J2_20_06_2024_DV_ex1": {
+    "title": "Probabilités — Probabilités données pour deux questions",
+    "summary": "Probabilités conditionnelles."
+  },
+  "2024_Spe_Polynesie_J2_20_06_2024_DV_ex2": {
+    "title": "Intégrales — Courbe d’une fonction sur [0 ; +∞[ — 2024 · Polynésie · ex. 2",
+    "summary": "Primitives et calcul intégral."
+  },
+  "2024_Spe_Polynesie_J2_20_06_2024_DV_ex3": {
+    "title": "Algorithmique — Fonction Python mystère et limites",
+    "summary": "Démonstration par récurrence, calcul de limites, fonction logarithme."
+  },
+  "2024_Spe_Polynesie_J2_20_06_2024_DV_ex4": {
+    "title": "Géométrie — Remplacement d’un feu par un rond-point",
+    "summary": "Probabilités conditionnelles, représentation paramétrique de droite."
+  },
+  "2024_Spe_Suede_7_06_2024_DV_ex1": {
+    "title": "Logarithme — Limites et tangente faisant intervenir ln",
+    "summary": "Calcul de limites, équation de tangente, fonction logarithme."
+  },
+  "2024_Spe_Suede_7_06_2024_DV_ex2": {
+    "title": "Probabilités — Joueur de volley-ball à l’entraînement",
+    "summary": "Calcul de limites, probabilités conditionnelles, espérance mathématique."
+  },
+  "2024_Spe_Suede_7_06_2024_DV_ex3": {
+    "title": "Intégrales — Organisme certificateur évaluant deux offres",
+    "summary": "Calcul de limites."
+  },
+  "2024_Spe_Suede_7_06_2024_DV_ex4": {
+    "title": "QCM — Deux avions risquant de se percuter",
+    "summary": "Autre / Transversal."
+  },
+  "2024_SpeJ1_21_11_2024_Ameri_Sud_DV_2_ex1": {
+    "title": "Exponentielle — Équation différentielle y′ + y/4 = 0",
+    "summary": "Dérivation et variations, fonction exponentielle, script Python."
+  },
+  "2024_SpeJ1_21_11_2024_Ameri_Sud_DV_2_ex2": {
+    "title": "Probabilités — Expérience de tirage au hasard",
+    "summary": "Probabilités conditionnelles."
+  },
+  "2024_SpeJ1_21_11_2024_Ameri_Sud_DV_2_ex3": {
+    "title": "Suites — Suite définie à l’aide du logarithme",
+    "summary": "Fonction logarithme."
+  },
+  "2024_SpeJ1_21_11_2024_Ameri_Sud_DV_2_ex4": {
+    "title": "Géométrie — Distance entre une droite et un plan",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite."
+  },
+  "2024_SpeJ2_22_11_2024_Am_du_Sud_DV_ex1": {
+    "title": "Probabilités — Sondage aléatoire et loi binomiale",
+    "summary": "Loi binomiale, script Python."
+  },
+  "2024_SpeJ2_22_11_2024_Am_du_Sud_DV_ex2": {
+    "title": "Suites — Suite définie par récurrence et tangente",
+    "summary": "Équation de tangente."
+  },
+  "2024_SpeJ2_22_11_2024_Am_du_Sud_DV_ex3": {
+    "title": "Intégrales — Calcul d’aire d’un domaine curviligne",
+    "summary": "Dérivation et variations."
+  },
+  "2024_SpeJ2_22_11_2024_Am_du_Sud_DV_ex4": {
+    "title": "Géométrie — Vecteurs associés aux points A, B et C",
+    "summary": "Représentation paramétrique de droite."
+  },
+  "2025_Ame_du_Sud_J2_14_11_2025_DV_ex1": {
+    "title": "Probabilités — Loi des grands nombres et arrondis",
+    "summary": "Loi des grands nombres / Tchebychev, espérance mathématique."
+  },
+  "2025_Ame_du_Sud_J2_14_11_2025_DV_ex2": {
+    "title": "Géométrie — Espace rapporté à un repère orthonormé",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite."
+  },
+  "2025_Ame_du_Sud_J2_14_11_2025_DV_ex3": {
+    "title": "Logarithme — Feuille de calcul et termes d’une suite",
+    "summary": "Démonstration par récurrence, calcul de limites, dérivation et variations."
+  },
+  "2025_Ame_du_Sud_J2_14_11_2025_DV_ex4": {
+    "title": "Fonctions — Équation à deux solutions étudiée comme événement",
+    "summary": "Calcul de limites, dérivation et variations, primitives et calcul intégral."
+  },
+  "2025_Ame_rique_du_Nord_J1_spe_21_05_2025_FK_ex1": {
+    "title": "Probabilités — Détection de pannes sur des serveurs",
+    "summary": "Loi binomiale, espérance mathématique."
+  },
+  "2025_Ame_rique_du_Nord_J1_spe_21_05_2025_FK_ex2": {
+    "title": "Algorithmique — Programme Python algo(p) étudiant une suite",
+    "summary": "Démonstration par récurrence, calcul de limites, script Python."
+  },
+  "2025_Ame_rique_du_Nord_J1_spe_21_05_2025_FK_ex3": {
+    "title": "Géométrie — Orthogonalité de droites dans l’espace",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite, projeté orthogonal."
+  },
+  "2025_Ame_rique_du_Nord_J1_spe_21_05_2025_FK_ex4": {
+    "title": "Fonctions — Limites, tangente et convexité",
+    "summary": "Calcul de limites, équation de tangente, convexité et point d’inflexion."
+  },
+  "2025_Ameri_du_Sud_J1__13_11_2025_DV_ex1": {
+    "title": "Probabilités — Repas quotidiens au restaurant universitaire",
+    "summary": "Démonstration par récurrence, calcul de limites, probabilités conditionnelles."
+  },
+  "2025_Ameri_du_Sud_J1__13_11_2025_DV_ex2": {
+    "title": "Probabilités — Probabilités conditionnelles et loi binomiale",
+    "summary": "Probabilités conditionnelles, loi binomiale."
+  },
+  "2025_Ameri_du_Sud_J1__13_11_2025_DV_ex3": {
+    "title": "Intégrales — Temps écoulé après ingestion d’un médicament",
+    "summary": "Calcul de limites, dérivation et variations."
+  },
+  "2025_Ameri_du_Sud_J1__13_11_2025_DV_ex4": {
+    "title": "Géométrie — Points A, B, C et point K de l’espace",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite, projeté orthogonal."
+  },
+  "2025_Amerique_du_Nord_J2_secours_spe_22_05_2025_FK_ex1": {
+    "title": "Fonctions — Limites de f′ aux bornes d’un intervalle ouvert",
+    "summary": "Calcul de limites, dérivation et variations, orthogonalité et produit scalaire."
+  },
+  "2025_Amerique_du_Nord_J2_secours_spe_22_05_2025_FK_ex2": {
+    "title": "Géométrie — Droite D de représentation paramétrique",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite, projeté orthogonal."
+  },
+  "2025_Amerique_du_Nord_J2_secours_spe_22_05_2025_FK_ex3": {
+    "title": "Probabilités — Probabilités conditionnelles arrondies",
+    "summary": "Probabilités conditionnelles."
+  },
+  "2025_Amerique_du_Nord_J2_secours_spe_22_05_2025_FK_ex4": {
+    "title": "Suites — Tableau de valeurs d’une suite à compléter",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2025_Amerique_du_Nord_J2_spe_22_05_2025_DV_FK_ex1": {
+    "title": "Probabilités — Victor et les paniers à trois points",
+    "summary": "Loi binomiale, espérance mathématique."
+  },
+  "2025_Amerique_du_Nord_J2_spe_22_05_2025_DV_FK_ex2": {
+    "title": "Suites — Suite dont les termes sont des abscisses",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2025_Amerique_du_Nord_J2_spe_22_05_2025_DV_FK_ex3": {
+    "title": "Géométrie — Paramétrisation d’une droite dans l’espace",
+    "summary": "Représentation paramétrique de droite."
+  },
+  "2025_Amerique_du_Nord_J2_spe_22_05_2025_DV_FK_ex4": {
+    "title": "Fonctions — Courbes des fonctions f et g dans un repère",
+    "summary": "Équation de tangente, convexité et point d’inflexion, primitives et calcul intégral."
+  },
+  "2025_Annee_spe_2025_DV_4_ex1_1": {
+    "title": "Probabilités — Échantillon de serveurs à contrôler",
+    "summary": "Primitives et calcul intégral, loi binomiale, espérance mathématique."
+  },
+  "2025_Annee_spe_2025_DV_4_ex2_1": {
+    "title": "Algorithmique — Programme Python et limites d’une suite",
+    "summary": "Démonstration par récurrence, calcul de limites, primitives et calcul intégral."
+  },
+  "2025_Annee_spe_2025_DV_4_ex3_1": {
+    "title": "Géométrie — Produit scalaire et droite paramétrique",
+    "summary": "Primitives et calcul intégral, orthogonalité et produit scalaire, représentation paramétrique de droite."
+  },
+  "2025_Annee_spe_2025_DV_4_ex4_1": {
+    "title": "Intégrales — Tangente, convexité et calcul intégral",
+    "summary": "Calcul de limites, équation de tangente, convexité et point d’inflexion."
+  },
+  "2025_Annee_spe_2025_DV_4_ex1_2": {
+    "title": "Probabilités — Victor et la réussite au panier",
+    "summary": "Loi binomiale, espérance mathématique."
+  },
+  "2025_Annee_spe_2025_DV_4_ex2_2": {
+    "title": "Suites — Abscisses u₀, u₁, u₂ et convergence",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2025_Annee_spe_2025_DV_4_ex3_2": {
+    "title": "Géométrie — Milieux des arêtes d’un cube",
+    "summary": "Représentation paramétrique de droite."
+  },
+  "2025_Annee_spe_2025_DV_4_ex4_2": {
+    "title": "Fonctions — Courbes de f et g et tangentes associées",
+    "summary": "Équation de tangente, convexité et point d’inflexion, primitives et calcul intégral."
+  },
+  "2025_Annee_spe_2025_DV_4_ex1_3": {
+    "title": "Fonctions — Comportement de f′ aux extrémités d’un intervalle",
+    "summary": "Calcul de limites, dérivation et variations, orthogonalité et produit scalaire."
+  },
+  "2025_Annee_spe_2025_DV_4_ex2_3": {
+    "title": "Géométrie — Droite D et vecteur directeur",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite, projeté orthogonal."
+  },
+  "2025_Annee_spe_2025_DV_4_ex3_3": {
+    "title": "Probabilités — Calcul conditionnel avec arrondis",
+    "summary": "Probabilités conditionnelles."
+  },
+  "2025_Annee_spe_2025_DV_4_ex4_3": {
+    "title": "Suites — Tableau complété pour une suite récurrente",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2025_Annee_spe_2025_DV_4_ex1_4": {
+    "title": "Géométrie — Points A, B, C dépendant d’un paramètre",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite, projeté orthogonal."
+  },
+  "2025_Annee_spe_2025_DV_4_ex2_4": {
+    "title": "Probabilités — Contrôle de conformité de jouets",
+    "summary": "Loi binomiale, loi des grands nombres / Tchebychev, espérance mathématique."
+  },
+  "2025_Annee_spe_2025_DV_4_ex3_4": {
+    "title": "Suites — Patient recevant 2 ml chaque heure",
+    "summary": "Démonstration par récurrence, script Python."
+  },
+  "2025_Annee_spe_2025_DV_4_ex4_4": {
+    "title": "Exponentielle — Fonction exponentielle sur ]0 ; +∞[",
+    "summary": "Calcul de limites, dérivation et variations."
+  },
+  "2025_Annee_spe_2025_DV_4_ex1_5": {
+    "title": "Probabilités — Individu tiré au hasard dans la population",
+    "summary": "Loi binomiale."
+  },
+  "2025_Annee_spe_2025_DV_4_ex2_5": {
+    "title": "Suites — Expression de vₙ en fonction de n",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2025_Annee_spe_2025_DV_4_ex3_5": {
+    "title": "Géométrie — Points C, D, H, J et coplanarité",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite, projeté orthogonal."
+  },
+  "2025_Annee_spe_2025_DV_4_ex4_5": {
+    "title": "Fonctions — Réaction chimique dans un réacteur fermé",
+    "summary": "Dérivation et variations, orthogonalité et produit scalaire."
+  },
+  "2025_Annee_spe_2025_DV_4_ex1_6": {
+    "title": "Probabilités — Demandes de vérification d’une caisse",
+    "summary": "Probabilités conditionnelles, loi binomiale, loi des grands nombres / Tchebychev."
+  },
+  "2025_Annee_spe_2025_DV_4_ex2_6": {
+    "title": "Géométrie — Quatre questions sur les droites de l’espace",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite."
+  },
+  "2025_Annee_spe_2025_DV_4_ex3_6": {
+    "title": "Algorithmique — Script Python des centres étrangers",
+    "summary": "Démonstration par récurrence, calcul de limites, script Python."
+  },
+  "2025_Annee_spe_2025_DV_4_ex4_6": {
+    "title": "Intégrales — Interprétation d’une intégrale dans un contexte",
+    "summary": "Primitives et intégrales."
+  },
+  "2025_Annee_spe_2025_DV_4_ex1_7": {
+    "title": "Suites — Population et année de dépassement d’un seuil",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2025_Annee_spe_2025_DV_4_ex2_7": {
+    "title": "Fonctions — Courbe graphique de f et tangente",
+    "summary": "Équation de tangente, primitives et calcul intégral."
+  },
+  "2025_Annee_spe_2025_DV_4_ex3_7": {
+    "title": "Probabilités — Séquences ordonnées « m5C2 » et « 5C2m »",
+    "summary": "Loi binomiale, espérance mathématique."
+  },
+  "2025_Annee_spe_2025_DV_4_ex4_7": {
+    "title": "Géométrie — Points A, B, C et distance dans l’espace",
+    "summary": "Géométrie dans l'espace."
+  },
+  "2025_Annee_spe_2025_DV_4_ex1_8": {
+    "title": "Probabilités — Groupe O de rhésus négatif et loi binomiale",
+    "summary": "Loi binomiale, loi des grands nombres / Tchebychev, espérance mathématique."
+  },
+  "2025_Annee_spe_2025_DV_4_ex2_8": {
+    "title": "Fonctions — Fonction définie sur ]0 ; +∞[ et tangente",
+    "summary": "Calcul de limites, équation de tangente, convexité et point d’inflexion."
+  },
+  "2025_Annee_spe_2025_DV_4_ex3_8": {
+    "title": "Géométrie — Paramétrage d’une droite de l’espace",
+    "summary": "Représentation paramétrique de droite."
+  },
+  "2025_Annee_spe_2025_DV_4_ex4_8": {
+    "title": "Algorithmique — Zone de 20 hectares et script Python",
+    "summary": "Calcul de limites, dérivation et variations, script Python."
+  },
+  "2025_Annee_spe_2025_DV_4_ex1_9": {
+    "title": "Probabilités — Allergies alimentaires et espérance",
+    "summary": "Loi binomiale, espérance mathématique."
+  },
+  "2025_Annee_spe_2025_DV_4_ex2_9": {
+    "title": "Géométrie — Trajectoires d’avions et risque de collision",
+    "summary": "Représentation paramétrique de droite."
+  },
+  "2025_Annee_spe_2025_DV_4_ex3_9": {
+    "title": "Suites — Convergence d’une suite et script Python",
+    "summary": "Étude de convergence, calcul de limites, script Python."
+  },
+  "2025_Annee_spe_2025_DV_4_ex4_9": {
+    "title": "Suites — Convexité et point d’inflexion d’une fonction",
+    "summary": "Convexité et point d’inflexion, dérivation et variations."
+  },
+  "2025_Annee_spe_2025_DV_4_ex1_10": {
+    "title": "Probabilités — Séjour dans un centre et loi binomiale",
+    "summary": "Loi binomiale, loi des grands nombres / Tchebychev, espérance mathématique."
+  },
+  "2025_Annee_spe_2025_DV_4_ex2_10": {
+    "title": "Géométrie — Points A, B, C et droite d du sujet",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite, projeté orthogonal."
+  },
+  "2025_Annee_spe_2025_DV_4_ex3_10": {
+    "title": "Suites — Tangente, convexité et fonction logarithme",
+    "summary": "Équation de tangente, convexité et point d’inflexion, fonction logarithme."
+  },
+  "2025_Annee_spe_2025_DV_4_ex4_10": {
+    "title": "Fonctions — Fonction v sur [0 ; +∞[ et variations",
+    "summary": "Calcul de limites, équation de tangente, dérivation et variations."
+  },
+  "2025_Annee_spe_2025_DV_4_ex1_11": {
+    "title": "Probabilités — Loi binomiale, conditionnement et arrondis",
+    "summary": "Démonstration par récurrence, calcul de limites, probabilités conditionnelles."
+  },
+  "2025_Annee_spe_2025_DV_4_ex2_11": {
+    "title": "Fonctions — Tangente à la courbe d’une fonction",
+    "summary": "Équation de tangente, convexité et point d’inflexion, dérivation et variations."
+  },
+  "2025_Annee_spe_2025_DV_4_ex3_11": {
+    "title": "Géométrie — Orthogonalité et produit scalaire en Polynésie",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite, projeté orthogonal."
+  },
+  "2025_Annee_spe_2025_DV_4_ex4_11": {
+    "title": "Intégrales — Logarithme et calcul intégral",
+    "summary": "Fonction logarithme, primitives et calcul intégral."
+  },
+  "2025_Annee_spe_2025_DV_4_ex1_12": {
+    "title": "Probabilités — Réussite au permis dès la première tentative",
+    "summary": "Loi binomiale, loi des grands nombres / Tchebychev."
+  },
+  "2025_Annee_spe_2025_DV_4_ex2_12": {
+    "title": "Fonctions — Évolution d’une population animale en réserve",
+    "summary": "Calcul de limites, convexité et point d’inflexion, dérivation et variations."
+  },
+  "2025_Annee_spe_2025_DV_4_ex3_12": {
+    "title": "Suites — Conjecture sur les variations d’une suite",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2025_Annee_spe_2025_DV_4_ex4_12": {
+    "title": "Géométrie — Logarithme et orthogonalité dans l’espace",
+    "summary": "Fonction logarithme, orthogonalité et produit scalaire, représentation paramétrique de droite."
+  },
+  "2025_Annee_spe_2025_DV_4_ex1_13": {
+    "title": "Exponentielle — Équation différentielle y′ + 2y = e−2x",
+    "summary": "Convexité et point d’inflexion, dérivation et variations."
+  },
+  "2025_Annee_spe_2025_DV_4_ex2_13": {
+    "title": "Géométrie — Droite d’Euler dans l’espace",
+    "summary": "Représentation paramétrique de droite."
+  },
+  "2025_Annee_spe_2025_DV_4_ex3_13": {
+    "title": "Probabilités — Note finale négative et espérance du jeu",
+    "summary": "Espérance mathématique."
+  },
+  "2025_Annee_spe_2025_DV_4_ex4_13": {
+    "title": "Suites — Évènements An et convergence des probabilités",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2025_Annee_spe_2025_DV_4_ex1_14": {
+    "title": "Fonctions — Solutions dérivables sur ℝ d’une équation",
+    "summary": "Primitives et intégrales."
+  },
+  "2025_Annee_spe_2025_DV_4_ex2_14": {
+    "title": "Géométrie — Cube ABCDEFGH et droite paramétrique",
+    "summary": "Représentation paramétrique de droite."
+  },
+  "2025_Annee_spe_2025_DV_4_ex3_14": {
+    "title": "Suites — Fonction rang en Python et suites",
+    "summary": "Démonstration par récurrence, calcul de limites, script Python."
+  },
+  "2025_Annee_spe_2025_DV_4_ex4_14": {
+    "title": "Probabilités — Espérance et probabilités conditionnelles",
+    "summary": "Probabilités conditionnelles, espérance mathématique."
+  },
+  "2025_Annee_spe_2025_DV_4_ex1_15": {
+    "title": "Suites — Modélisation de l’apparition d’un phénomène",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2025_Annee_spe_2025_DV_4_ex2_15": {
+    "title": "Fonctions — Équation différentielle et solutions sur ℝ",
+    "summary": "Équation de tangente, dérivation et variations, fonction logarithme."
+  },
+  "2025_Annee_spe_2025_DV_4_ex3_15": {
+    "title": "Algorithmique — Aire du rectangle ONMP et script Python",
+    "summary": "Fonction logarithme, script Python."
+  },
+  "2025_Annee_spe_2025_DV_4_ex4_15": {
+    "title": "Géométrie — Points A, B, C, D et orthogonalité",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite."
+  },
+  "2025_Annee_spe_2025_DV_4_ex1_16": {
+    "title": "Probabilités — Étudiant au restaurant universitaire et loi binomiale",
+    "summary": "Démonstration par récurrence, calcul de limites, probabilités conditionnelles."
+  },
+  "2025_Annee_spe_2025_DV_4_ex2_16": {
+    "title": "Probabilités — Loi binomiale et tirages conditionnés",
+    "summary": "Probabilités conditionnelles, loi binomiale."
+  },
+  "2025_Annee_spe_2025_DV_4_ex3_16": {
+    "title": "Intégrales — Temps écoulé depuis l’ingestion",
+    "summary": "Calcul de limites."
+  },
+  "2025_Annee_spe_2025_DV_4_ex4_16": {
+    "title": "Géométrie — Points A et B à coordonnées radicales dans l’espace",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite, projeté orthogonal."
+  },
+  "2025_Annee_spe_2025_DV_4_ex1_17": {
+    "title": "Probabilités — Arrondis au millième et loi des grands nombres",
+    "summary": "Loi des grands nombres / Tchebychev, espérance mathématique."
+  },
+  "2025_Annee_spe_2025_DV_4_ex2_17": {
+    "title": "Géométrie — Repère orthonormé et produit scalaire, sujet d’Asie",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite."
+  },
+  "2025_Annee_spe_2025_DV_4_ex3_17": {
+    "title": "Logarithme — Indices d’une feuille de calcul",
+    "summary": "Calcul de limites, dérivation et variations, fonction logarithme."
+  },
+  "2025_Annee_spe_2025_DV_4_ex4_17": {
+    "title": "Fonctions — Limites, dérivation et primitive d’une fonction",
+    "summary": "Calcul de limites, dérivation et variations, primitives et calcul intégral."
+  },
+  "2025_Annee_spe_2025_DV_4_ex1_18": {
+    "title": "Probabilités — Billet de 10 euros et gain espéré",
+    "summary": "Espérance mathématique."
+  },
+  "2025_Annee_spe_2025_DV_4_ex2_18": {
+    "title": "Géométrie — Repère orthonormé et points de l’espace — 2025 · ex. 2",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite, projeté orthogonal."
+  },
+  "2025_Annee_spe_2025_DV_4_ex3_18": {
+    "title": "Suites — Suite associée à un entier naturel non nul",
+    "summary": "Étude de convergence, calcul de limites, dérivation et variations."
+  },
+  "2025_Annee_spe_2025_DV_4_ex4_18": {
+    "title": "Suites — Logarithme et convexité d’une suite",
+    "summary": "Convexité et point d’inflexion, fonction logarithme."
+  },
+  "2025_Annee_spe_2025_DV_4_ex1_19": {
+    "title": "Géométrie — Droites et vecteurs de l’espace",
+    "summary": "Géométrie dans l'espace."
+  },
+  "2025_Annee_spe_2025_DV_4_ex2_19": {
+    "title": "Probabilités — Gain égal au numéro de la zone",
+    "summary": "Espérance mathématique."
+  },
+  "2025_Annee_spe_2025_DV_4_ex3_19": {
+    "title": "Suites — Suite définie par ln(e^(x²) + 2)",
+    "summary": "Démonstration par récurrence, calcul de limites, fonction logarithme."
+  },
+  "2025_Annee_spe_2025_DV_4_ex4_19": {
+    "title": "Géométrie — Courbe Cg et point M d’abscisse x",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2025_Asie_spe_J1_05_09_2025_FK_ex1": {
+    "title": "Exponentielle — Équation différentielle y′ + 2y = e−2x, Asie",
+    "summary": "Convexité et point d’inflexion, dérivation et variations."
+  },
+  "2025_Asie_spe_J1_05_09_2025_FK_ex2": {
+    "title": "Géométrie — Droite d’Euler, sujet d’Asie",
+    "summary": "Représentation paramétrique de droite."
+  },
+  "2025_Asie_spe_J1_05_09_2025_FK_ex3": {
+    "title": "Probabilités — Note finale négative, sujet d’Asie",
+    "summary": "Espérance mathématique."
+  },
+  "2025_Asie_spe_J1_05_09_2025_FK_ex4": {
+    "title": "Suites — Évènements An et convergence, sujet d’Asie",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2025_Asie_spe_J1_11_06_2025_DV_ex1": {
+    "title": "Géométrie — Points A, B, C et paramètre α, sujet d’Asie",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite, projeté orthogonal."
+  },
+  "2025_Asie_spe_J1_11_06_2025_DV_ex2": {
+    "title": "Probabilités — Jouets fabriqués et contrôle qualité, Asie",
+    "summary": "Loi binomiale, loi des grands nombres / Tchebychev, espérance mathématique."
+  },
+  "2025_Asie_spe_J1_11_06_2025_DV_ex3": {
+    "title": "Suites — Dose de 2 ml toutes les heures, sujet d’Asie",
+    "summary": "Démonstration par récurrence, script Python."
+  },
+  "2025_Asie_spe_J1_11_06_2025_DV_ex4": {
+    "title": "Fonctions — Fonction définie sur ]0 ; +∞[, sujet d’Asie",
+    "summary": "Calcul de limites, dérivation et variations."
+  },
+  "2025_Asie_speJ2_12_06_2025_VTFK_ex1": {
+    "title": "Probabilités — Individu choisi au hasard dans la population",
+    "summary": "Loi binomiale."
+  },
+  "2025_Asie_speJ2_12_06_2025_VTFK_ex2": {
+    "title": "Suites — Expression de vn en fonction de n, Asie",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2025_Asie_speJ2_12_06_2025_VTFK_ex3": {
+    "title": "Géométrie — Points C, D, H, J et orthogonalité en Asie",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite, projeté orthogonal."
+  },
+  "2025_Asie_speJ2_12_06_2025_VTFK_ex4": {
+    "title": "Fonctions — Réaction chimique et dérivation en Asie",
+    "summary": "Dérivation et variations, orthogonalité et produit scalaire."
+  },
+  "2025_BAC_general_spe_J2_20-11-2026_Nouvelle-Caledonie_DV-2_ex1": {
+    "title": "Probabilités — Échantillon de 20 forages et loi binomiale",
+    "summary": "Loi binomiale, loi des grands nombres / Tchebychev, espérance mathématique."
+  },
+  "2025_BAC_general_spe_J2_20-11-2026_Nouvelle-Caledonie_DV-2_ex2": {
+    "title": "Géométrie — Droites (AB) et (DE) sécantes en Nouvelle-Calédonie",
+    "summary": "Représentation paramétrique de droite."
+  },
+  "2025_BAC_general_spe_J2_20-11-2026_Nouvelle-Caledonie_DV-2_ex3": {
+    "title": "Intégrales — Primitive et calcul intégral, Nouvelle-Calédonie",
+    "summary": "Primitives et calcul intégral."
+  },
+  "2025_BAC_general_spe_J2_20-11-2026_Nouvelle-Caledonie_DV-2_ex4": {
+    "title": "Fonctions — Fonction ln(1 + e^x) et variations",
+    "summary": "Calcul de limites, dérivation et variations, fonction logarithme."
+  },
+  "2025_Caledonie_J1_20_11_2025_DV_2_ex1": {
+    "title": "Probabilités — Billet de 10 euros, Nouvelle-Calédonie",
+    "summary": "Espérance mathématique."
+  },
+  "2025_Caledonie_J1_20_11_2025_DV_2_ex2": {
+    "title": "Géométrie — Repère orthonormé en Nouvelle-Calédonie",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite, projeté orthogonal."
+  },
+  "2025_Caledonie_J1_20_11_2025_DV_2_ex3": {
+    "title": "Suites — Suite associée à un entier, Nouvelle-Calédonie",
+    "summary": "Étude de convergence, calcul de limites, dérivation et variations."
+  },
+  "2025_Caledonie_J1_20_11_2025_DV_2_ex4": {
+    "title": "Suites — Logarithme et convexité, Nouvelle-Calédonie",
+    "summary": "Convexité et point d’inflexion, fonction logarithme."
+  },
+  "2025_Etranger_spe_J1_12_06_2025_DV_ex1": {
+    "title": "Probabilités — Caisse qui déclenche des demandes aléatoires",
+    "summary": "Probabilités conditionnelles, loi binomiale, loi des grands nombres / Tchebychev."
+  },
+  "2025_Etranger_spe_J1_12_06_2025_DV_ex2": {
+    "title": "Géométrie — Produit scalaire et droites, Centres étrangers",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite."
+  },
+  "2025_Etranger_spe_J1_12_06_2025_DV_ex3": {
+    "title": "Algorithmique — Aire du rectangle ONMP et fonction h",
+    "summary": "Démonstration par récurrence, calcul de limites, script Python."
+  },
+  "2025_Etranger_spe_J1_12_06_2025_DV_ex4": {
+    "title": "Intégrales — Interprétation d’une intégrale en contexte",
+    "summary": "Primitives et intégrales."
+  },
+  "2025_Etranger_spe_J2_13_06_2025_DV_ex1": {
+    "title": "Suites — Année de dépassement et inéquation",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2025_Etranger_spe_J2_13_06_2025_DV_ex2": {
+    "title": "Fonctions — Tangente et intégrale d’une fonction donnée",
+    "summary": "Équation de tangente, primitives et calcul intégral."
+  },
+  "2025_Etranger_spe_J2_13_06_2025_DV_ex3": {
+    "title": "Probabilités — Ordre des tirages dans une séquence",
+    "summary": "Loi binomiale, espérance mathématique."
+  },
+  "2025_Etranger_spe_J2_13_06_2025_DV_ex4": {
+    "title": "Géométrie — Points A, B, C des Centres étrangers",
+    "summary": "Géométrie dans l'espace."
+  },
+  "2025_Metro_J1_17_06_2025_DV_ex1": {
+    "title": "Probabilités — Groupe O de rhésus négatif, sujet de Métropole",
+    "summary": "Loi binomiale, loi des grands nombres / Tchebychev, espérance mathématique."
+  },
+  "2025_Metro_J1_17_06_2025_DV_ex2": {
+    "title": "Fonctions — Fonction sur ]0 ; +∞[, sujet de Métropole",
+    "summary": "Calcul de limites, équation de tangente, convexité et point d’inflexion."
+  },
+  "2025_Metro_J1_17_06_2025_DV_ex3": {
+    "title": "Géométrie — Paramétrage d’une droite, sujet de Métropole",
+    "summary": "Représentation paramétrique de droite."
+  },
+  "2025_Metro_J1_17_06_2025_DV_ex4": {
+    "title": "Algorithmique — Zone de 20 hectares, sujet de Métropole",
+    "summary": "Calcul de limites, dérivation et variations, script Python."
+  },
+  "2025_Metropole__spe_J2_18_06_2025_DV_2_ex1": {
+    "title": "Probabilités — Séjour dans un centre, sujet de Métropole",
+    "summary": "Loi binomiale, loi des grands nombres / Tchebychev, espérance mathématique."
+  },
+  "2025_Metropole__spe_J2_18_06_2025_DV_2_ex2": {
+    "title": "Géométrie — Points A, B, C et droite d, sujet de Métropole",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite, projeté orthogonal."
+  },
+  "2025_Metropole__spe_J2_18_06_2025_DV_2_ex3": {
+    "title": "Suites — Tangente et logarithme, sujet de Métropole",
+    "summary": "Équation de tangente, convexité et point d’inflexion, fonction logarithme."
+  },
+  "2025_Metropole__spe_J2_18_06_2025_DV_2_ex4": {
+    "title": "Fonctions — Fonction v sur [0 ; +∞[, sujet de Métropole",
+    "summary": "Calcul de limites, équation de tangente, dérivation et variations."
+  },
+  "2025_Metropole_J1_sept_2025_DV_2_ex1": {
+    "title": "Fonctions — Solutions dérivables, sujet de Métropole",
+    "summary": "Primitives et intégrales."
+  },
+  "2025_Metropole_J1_sept_2025_DV_2_ex2": {
+    "title": "Géométrie — Cube ABCDEFGH, sujet de Métropole",
+    "summary": "Représentation paramétrique de droite."
+  },
+  "2025_Metropole_J1_sept_2025_DV_2_ex3": {
+    "title": "Suites — Deux suites convergent vers la même limite",
+    "summary": "Démonstration par récurrence, calcul de limites, script Python."
+  },
+  "2025_Metropole_J1_sept_2025_DV_2_ex4": {
+    "title": "Probabilités — Probabilités conditionnelles, sujet de Métropole",
+    "summary": "Probabilités conditionnelles, espérance mathématique."
+  },
+  "2025_Metropole_J2_sept_2025_DV_ex1": {
+    "title": "Suites — Modélisation d’un phénomène, sujet de Métropole",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2025_Metropole_J2_sept_2025_DV_ex2": {
+    "title": "Fonctions — Tangente d’une fonction logarithmique, Métropole",
+    "summary": "Équation de tangente, dérivation et variations, fonction logarithme."
+  },
+  "2025_Metropole_J2_sept_2025_DV_ex3": {
+    "title": "Algorithmique — Aire du rectangle ONMP, sujet de Métropole",
+    "summary": "Fonction logarithme, script Python."
+  },
+  "2025_Metropole_J2_sept_2025_DV_ex4": {
+    "title": "Géométrie — Points A, B, C, D, sujet de Métropole",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite."
+  },
+  "2025_Polynesie_spe_J1_02_09_2025_FK_VT_DV_2_ex1": {
+    "title": "Probabilités — Réussite au permis, sujet de Polynésie",
+    "summary": "Loi binomiale, loi des grands nombres / Tchebychev."
+  },
+  "2025_Polynesie_spe_J1_02_09_2025_FK_VT_DV_2_ex2": {
+    "title": "Fonctions — Population animale en réserve, Polynésie",
+    "summary": "Calcul de limites, convexité et point d’inflexion, dérivation et variations."
+  },
+  "2025_Polynesie_spe_J1_02_09_2025_FK_VT_DV_2_ex3": {
+    "title": "Suites — Conjecture sur les variations, Polynésie",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2025_Polynesie_spe_J1_02_09_2025_FK_VT_DV_2_ex4": {
+    "title": "Géométrie — Logarithme et orthogonalité en Polynésie",
+    "summary": "Fonction logarithme, orthogonalité et produit scalaire, représentation paramétrique de droite."
+  },
+  "2025_Polynesie_spe_J1_17_06_2025_DV_2_ex1": {
+    "title": "Probabilités — Cartographie des allergies alimentaires",
+    "summary": "Loi binomiale, espérance mathématique."
+  },
+  "2025_Polynesie_spe_J1_17_06_2025_DV_2_ex2": {
+    "title": "Géométrie — Collision possible entre deux avions",
+    "summary": "Représentation paramétrique de droite."
+  },
+  "2025_Polynesie_spe_J1_17_06_2025_DV_2_ex3": {
+    "title": "Suites — Convergence de suite dans un repère orthonormé",
+    "summary": "Étude de convergence, calcul de limites, script Python."
+  },
+  "2025_Polynesie_spe_J1_17_06_2025_DV_2_ex4": {
+    "title": "Suites — Suite récurrente et fonction auxiliaire",
+    "summary": "Convexité et point d’inflexion, dérivation et variations."
+  },
+  "2025_Polynesie_spe_J2_18_06_2025_DV_ex1": {
+    "title": "Probabilités — Loi binomiale et probabilités conditionnelles — 2025 · Polynésie · ex. 1",
+    "summary": "Démonstration par récurrence, calcul de limites, probabilités conditionnelles."
+  },
+  "2025_Polynesie_spe_J2_18_06_2025_DV_ex2": {
+    "title": "Fonctions — Tangente, convexité et point d’inflexion de f",
+    "summary": "Équation de tangente, convexité et point d’inflexion, dérivation et variations."
+  },
+  "2025_Polynesie_spe_J2_18_06_2025_DV_ex3": {
+    "title": "Géométrie — Points de l’espace et droites paramétriques",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite, projeté orthogonal."
+  },
+  "2025_Polynesie_spe_J2_18_06_2025_DV_ex4": {
+    "title": "Intégrales — Primitives impliquant le logarithme népérien",
+    "summary": "Fonction logarithme, primitives et calcul intégral."
+  },
+  "2026_Amerique_du_Nord_21_05_2026_DV-2_ex1": {
+    "title": "Probabilités — Stock de tomates de deux fournisseurs",
+    "summary": "Loi binomiale, espérance mathématique."
+  },
+  "2026_Amerique_du_Nord_21_05_2026_DV-2_ex2": {
+    "title": "Suites — Convergence retrouvée par une autre méthode",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2026_Amerique_du_Nord_21_05_2026_DV-2_ex3": {
+    "title": "Géométrie — Droite passant par le point D de l’espace",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite, projeté orthogonal."
+  },
+  "2026_Amerique_du_Nord_21_05_2026_DV-2_ex4": {
+    "title": "Fonctions — Variations de f sur un intervalle ouvert",
+    "summary": "Calcul de limites, dérivation et variations."
+  },
+  "2026_Amerique_du_Nord_J1_spe_20_05_2026_FK_ex1": {
+    "title": "Probabilités — Abonnements d’une plateforme musicale",
+    "summary": "Loi binomiale, espérance mathématique."
+  },
+  "2026_Amerique_du_Nord_J1_spe_20_05_2026_FK_ex2": {
+    "title": "Suites — Propagation de la perche-soleil envahissante",
+    "summary": "Étude de convergence, calcul de limites, script Python."
+  },
+  "2026_Amerique_du_Nord_J1_spe_20_05_2026_FK_ex3": {
+    "title": "Géométrie — Configuration spatiale en centimètres",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite, projeté orthogonal."
+  },
+  "2026_Amerique_du_Nord_J1_spe_20_05_2026_FK_ex4": {
+    "title": "Logarithme — Convexité de f mêlant ln et terme linéaire",
+    "summary": "Calcul de limites, équation de tangente, convexité et point d’inflexion."
+  },
+  "2026_BAC_general_spe_J2_20-11-2026_Nouvelle-Caledonie_DV_ex1": {
+    "title": "Probabilités — Choix d’un étudiant dans un laboratoire",
+    "summary": "Loi binomiale, loi des grands nombres / Tchebychev, espérance mathématique."
+  },
+  "2026_BAC_general_spe_J2_20-11-2026_Nouvelle-Caledonie_DV_ex2": {
+    "title": "Géométrie — Sécation des droites (AB) et (DE)",
+    "summary": "Représentation paramétrique de droite."
+  },
+  "2026_BAC_general_spe_J2_20-11-2026_Nouvelle-Caledonie_DV_ex3": {
+    "title": "Intégrales — Calcul d’une primitive et d’une intégrale",
+    "summary": "Primitives et calcul intégral."
+  },
+  "2026_BAC_general_spe_J2_20-11-2026_Nouvelle-Caledonie_DV_ex4": {
+    "title": "Exponentielle — Étude de la fonction ln(1 + eˣ)",
+    "summary": "Calcul de limites, dérivation et variations, fonction logarithme."
+  },
+  "2026_BAC_general_specialite_J2_Sujet_17-06-2026_Polynesie_DV-v3_ex1": {
+    "title": "Probabilités — Échantillons de 15 000 lycéennes",
+    "summary": "Loi binomiale, espérance mathématique."
+  },
+  "2026_BAC_general_specialite_J2_Sujet_17-06-2026_Polynesie_DV-v3_ex2": {
+    "title": "Algorithmique — Script Python pour une suite récurrente",
+    "summary": "Démonstration par récurrence, dérivation et variations, fonction logarithme."
+  },
+  "2026_BAC_general_specialite_J2_Sujet_17-06-2026_Polynesie_DV-v3_ex3": {
+    "title": "Géométrie — Vecteurs et droites dans un repère orthonormal",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite, projeté orthogonal."
+  },
+  "2026_BAC_general_specialite_J2_Sujet_17-06-2026_Polynesie_DV-v3_ex4": {
+    "title": "Intégrales — Limites et intégrale d’une fonction",
+    "summary": "Calcul de limites."
+  },
+  "2026_BAC_General_Specialite_Sujet_J1_metropole_FK-v2_ex1": {
+    "title": "Probabilités — Navire entre deux ports méditerranéens",
+    "summary": "Loi des grands nombres / Tchebychev, espérance mathématique."
+  },
+  "2026_BAC_General_Specialite_Sujet_J1_metropole_FK-v2_ex2": {
+    "title": "Géométrie — Orthogonalité de deux vecteurs de l’espace",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite."
+  },
+  "2026_BAC_General_Specialite_Sujet_J1_metropole_FK-v2_ex3": {
+    "title": "Suites — Température d’une pièce chauffée",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2026_BAC_General_Specialite_Sujet_J1_metropole_FK-v2_ex4": {
+    "title": "Logarithme — Tangente à la courbe et valeur approchée",
+    "summary": "Équation de tangente, dérivation et variations, fonction logarithme."
+  },
+  "2026_BAC_generale_spe_J1_19-11-2026_Nouvelle-Caledonie_SD_ex1": {
+    "title": "Géométrie — Points A et B dans un repère orthonormal",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite, projeté orthogonal."
+  },
+  "2026_BAC_generale_spe_J1_19-11-2026_Nouvelle-Caledonie_SD_ex2": {
+    "title": "Probabilités — Tirage de trois personnes par les organisateurs",
+    "summary": "Probabilités conditionnelles, loi des grands nombres / Tchebychev, espérance mathématique."
+  },
+  "2026_BAC_generale_spe_J1_19-11-2026_Nouvelle-Caledonie_SD_ex3": {
+    "title": "Suites — Suite définie par récurrence et limites",
+    "summary": "Suites numériques et récurrence."
+  },
+  "2026_BAC_generale_spe_J1_19-11-2026_Nouvelle-Caledonie_SD_ex4": {
+    "title": "Intégrales — Intégrale de ln(x)/x de 1 à 2",
+    "summary": "Calcul de limites, équation de tangente, dérivation et variations."
+  },
+  "2026_Bac_generale_specialite_J1_Sujet_2026-06-16_Antilles-Guyane_DV-v2_ex1": {
+    "title": "Probabilités — Contrôles médicaux selon l’état du réacteur",
+    "summary": "Probabilités conditionnelles, espérance mathématique."
+  },
+  "2026_Bac_generale_specialite_J1_Sujet_2026-06-16_Antilles-Guyane_DV-v2_ex2": {
+    "title": "Suites — Concentration d’un médicament chez un patient",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2026_Bac_generale_specialite_J1_Sujet_2026-06-16_Antilles-Guyane_DV-v2_ex3": {
+    "title": "Géométrie — Vecteurs normaux et équation de droite",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite, projeté orthogonal."
+  },
+  "2026_Bac_generale_specialite_J1_Sujet_2026-06-16_Antilles-Guyane_DV-v2_ex4": {
+    "title": "Fonctions — Concavité de f sur [1/2 ; +∞[",
+    "summary": "Calcul de limites, équation de tangente, convexité et point d’inflexion."
+  },
+  "2026_BAC_generale_specialite_J1_Sujet_2026-11-12_Amerique-du-Sud_DV-v5_ex1": {
+    "title": "Probabilités — Risque d’infection selon le service hospitalier",
+    "summary": "Loi binomiale, loi des grands nombres / Tchebychev, espérance mathématique."
+  },
+  "2026_BAC_generale_specialite_J1_Sujet_2026-11-12_Amerique-du-Sud_DV-v5_ex2": {
+    "title": "Géométrie — Les points A, B et C de l’espace",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite."
+  },
+  "2026_BAC_generale_specialite_J1_Sujet_2026-11-12_Amerique-du-Sud_DV-v5_ex3": {
+    "title": "Algorithmique — Test de convexité sur [−2 ; −1]",
+    "summary": "Convexité et point d’inflexion, dérivation et variations, script Python."
+  },
+  "2026_BAC_generale_specialite_J1_Sujet_2026-11-12_Amerique-du-Sud_DV-v5_ex4": {
+    "title": "Suites — Suite récurrente et fonction x(2 − ln x)",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2026_BAC_generale_specialite_J2_2026-06-17_Metropole_FK-v4_ex1": {
+    "title": "Géométrie — Points A, B, C en coordonnées spatiales",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite, projeté orthogonal."
+  },
+  "2026_BAC_generale_specialite_J2_2026-06-17_Metropole_FK-v4_ex2": {
+    "title": "Suites — Renouvellement de l’eau d’un bassin à truites",
+    "summary": "Démonstration par récurrence, calcul de limites, dérivation et variations."
+  },
+  "2026_BAC_generale_specialite_J2_2026-06-17_Metropole_FK-v4_ex3": {
+    "title": "Probabilités — Loi des grands nombres et Tchebychev",
+    "summary": "Loi des grands nombres / Tchebychev."
+  },
+  "2026_BAC_generale_specialite_J2_2026-06-17_Metropole_FK-v4_ex4": {
+    "title": "Fonctions — Dimension de 0,3 cm imposée par le client",
+    "summary": "Calcul de limites, équation de tangente, dérivation et variations."
+  },
+  "2026_BAC_generale_specialite_J2_Sujet_2025-09-09_Metropole_DV-v2_ex1": {
+    "title": "Probabilités — Modélisation d’une succession d’essais",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2026_BAC_generale_specialite_J2_Sujet_2025-09-09_Metropole_DV-v2_ex2": {
+    "title": "Exponentielle — Fonction (3x − 1)eˣ et tangente",
+    "summary": "Calcul de limites, équation de tangente, dérivation et variations."
+  },
+  "2026_BAC_generale_specialite_J2_Sujet_2025-09-09_Metropole_DV-v2_ex3": {
+    "title": "Suites — Suite liée au logarithme népérien",
+    "summary": "Fonction logarithme."
+  },
+  "2026_BAC_generale_specialite_J2_Sujet_2025-09-09_Metropole_DV-v2_ex4": {
+    "title": "Géométrie — Repère orthonormal d’unité 1 cm",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite, projeté orthogonal."
+  },
+  "2026_BAC_generale_specialite_J2_Sujet_2026-06-11_Centres-etrangers_FK-v4_ex1": {
+    "title": "Géométrie — Points A, B, C et H dans l’espace",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite."
+  },
+  "2026_BAC_generale_specialite_J2_Sujet_2026-06-11_Centres-etrangers_FK-v4_ex2": {
+    "title": "Probabilités — Réseau social chez les 15 ans et plus",
+    "summary": "Loi binomiale, espérance mathématique."
+  },
+  "2026_BAC_generale_specialite_J2_Sujet_2026-06-11_Centres-etrangers_FK-v4_ex3": {
+    "title": "Suites — Suite récurrente a₀ = 2 définie par ln",
+    "summary": "Calcul de limites, dérivation et variations, fonction logarithme."
+  },
+  "2026_BAC_generale_specialite_J2_Sujet_2026-06-11_Centres-etrangers_FK-v4_ex4": {
+    "title": "Intégrales — Courbes de trois fonctions et calcul d’aire",
+    "summary": "Calcul de limites, équation de tangente, dérivation et variations."
+  },
+  "2026_BAC_generale_specialite_J2_Sujet_2026-06-17_Antilles-Guyane_FK-v1_ex1": {
+    "title": "Probabilités — Réseau de communication à relais en chaîne",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2026_BAC_generale_specialite_J2_Sujet_2026-06-17_Antilles-Guyane_FK-v1_ex2": {
+    "title": "Géométrie — Module tétraédrique dans une salle d’escalade",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite, projeté orthogonal."
+  },
+  "2026_BAC_generale_specialite_J2_Sujet_2026-06-17_Antilles-Guyane_FK-v1_ex3": {
+    "title": "Intégrales — Recherche de primitives sur un intervalle",
+    "summary": "Primitives et intégrales."
+  },
+  "2026_BAC_generale_specialite_J2_Sujet_2026-06-17_Antilles-Guyane_FK-v1_ex4": {
+    "title": "Fonctions — Courbe C₂, tangente et point d’inflexion",
+    "summary": "Calcul de limites, équation de tangente, convexité et point d’inflexion."
+  },
+  "2026_BAC_generale_specialite_J2_Sujet_2026-11-13_Amerique-du-Sud_DV-1_ex1": {
+    "title": "Probabilités — Sac de dix boules numérotées de 0 à 9",
+    "summary": "Loi binomiale, loi des grands nombres / Tchebychev, espérance mathématique."
+  },
+  "2026_BAC_generale_specialite_J2_Sujet_2026-11-13_Amerique-du-Sud_DV-1_ex2": {
+    "title": "Suites — Étude des cas a = 0 et a = 1",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2026_BAC_generale_specialite_J2_Sujet_2026-11-13_Amerique-du-Sud_DV-1_ex3": {
+    "title": "Logarithme — Stabilisation de la population d’une espèce",
+    "summary": "Convexité et point d’inflexion, dérivation et variations, fonction logarithme."
+  },
+  "2026_BAC_generale_specialite_J2_Sujet_2026-11-13_Amerique-du-Sud_DV-1_ex4": {
+    "title": "Géométrie — Points R, S et T dans l’espace",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite."
+  },
+  "2026_BAC_Spe_J2_Asie_juin_2026_FK_ex1": {
+    "title": "Suites — Modèle de croissance et interprétation d’une limite",
+    "summary": "Démonstration par récurrence, calcul de limites, dérivation et variations."
+  },
+  "2026_BAC_Spe_J2_Asie_juin_2026_FK_ex2": {
+    "title": "Probabilités — Lancers-francs d’un joueur de basket",
+    "summary": "Dérivation et variations, loi binomiale, espérance mathématique."
+  },
+  "2026_BAC_Spe_J2_Asie_juin_2026_FK_ex3": {
+    "title": "Géométrie — Projection orthogonale dans un repère",
+    "summary": "Orthogonalité et produit scalaire, projeté orthogonal."
+  },
+  "2026_BAC_Spe_J2_Asie_juin_2026_FK_ex4": {
+    "title": "Fonctions — Convexité et point d’inflexion d’une courbe — 2026 · Asie · ex. 4",
+    "summary": "Convexité et point d’inflexion."
+  },
+  "2026_Bac_spe_Polynesie_J1_16_06_2026_DV_ex1": {
+    "title": "Probabilités — Planches en mousse d’une école de surf",
+    "summary": "Loi binomiale et loi des grands nombres."
+  },
+  "2026_Bac_spe_Polynesie_J1_16_06_2026_DV_ex2": {
+    "title": "Algorithmique — Script Python et point d’inflexion",
+    "summary": "Calcul de limites, convexité et point d’inflexion, script Python."
+  },
+  "2026_Bac_spe_Polynesie_J1_16_06_2026_DV_ex3": {
+    "title": "Suites — Lecture graphique d’une suite (uₙ)",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2026_Bac_spe_Polynesie_J1_16_06_2026_DV_ex4": {
+    "title": "Géométrie — Quatre points A, B, C et D de l’espace",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite, projeté orthogonal."
+  },
+  "2026_BAC_Specialite_Sujet_2026_J1_Asie_FK_ex1": {
+    "title": "Suites — Tireur à l’arc visant le centre d’une cible",
+    "summary": "Calcul de limites, script Python."
+  },
+  "2026_BAC_Specialite_Sujet_2026_J1_Asie_FK_ex2": {
+    "title": "Probabilités — Loi binomiale de paramètres 3 et p",
+    "summary": "Calcul de limites, loi binomiale."
+  },
+  "2026_BAC_Specialite_Sujet_2026_J1_Asie_FK_ex3": {
+    "title": "Géométrie — Repère orthonormal et droite de l’espace",
+    "summary": "Représentation paramétrique de droite."
+  },
+  "2026_BAC_Specialite_Sujet_2026_J1_Asie_FK_ex4": {
+    "title": "Fonctions — Nombres r et s avec 0 < r < s < π",
+    "summary": "Calcul de limites, dérivation et variations."
+  },
+  "2026_BAC_Specialite_Sujet_2026_J1_Centres_Etrangers_FK-v3-2_ex1": {
+    "title": "Probabilités — Normes de fabrication des lames d’escrime",
+    "summary": "Probabilités conditionnelles, loi binomiale, espérance mathématique."
+  },
+  "2026_BAC_Specialite_Sujet_2026_J1_Centres_Etrangers_FK-v3-2_ex2": {
+    "title": "Suites — Convergence d’une suite récurrente",
+    "summary": "Suites numériques et récurrence."
+  },
+  "2026_BAC_Specialite_Sujet_2026_J1_Centres_Etrangers_FK-v3-2_ex3": {
+    "title": "Géométrie — Droites et plans dans le cube ABCDEFGH — 2026 · Centres étrangers · ex. 3",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite, projeté orthogonal."
+  },
+  "2026_BAC_Specialite_Sujet_2026_J1_Centres_Etrangers_FK-v3-2_ex4": {
+    "title": "Logarithme — Tangente à la courbe de ln(x)/x²",
+    "summary": "Calcul de limites, équation de tangente, dérivation et variations."
+  },
+  "2026_cor_bac2026_AN_Pitoun_j1_ex1": {
+    "title": "Probabilités — Partition de Ω en événements E, C et F",
+    "summary": "Fonction logarithme, loi binomiale, loi des grands nombres / Tchebychev."
+  },
+  "2026_cor_bac2026_AN_Pitoun_j1_ex2": {
+    "title": "Algorithmique — Modèle continu et stabilisation à 2 000",
+    "summary": "Démonstration par récurrence, calcul de limites, script Python."
+  },
+  "2026_cor_bac2026_AN_Pitoun_j1_ex3": {
+    "title": "Géométrie — Hauteur issue de S et milieu J de [BC]",
+    "summary": "Orthogonalité et produit scalaire, projeté orthogonal."
+  },
+  "2026_cor_bac2026_AN_Pitoun_j1_ex4": {
+    "title": "Logarithme — Comparaison de f avec 2x − 5 + 5ln(2)",
+    "summary": "Calcul de limites, équation de tangente, convexité et point d’inflexion."
+  },
+  "2026_Metropole_J_spe_8osep_2026_ex1": {
+    "title": "Probabilités — Loi binomiale et résultats au dixième",
+    "summary": "Probabilités conditionnelles, loi binomiale, loi des grands nombres / Tchebychev."
+  },
+  "2026_Metropole_J_spe_8osep_2026_ex2": {
+    "title": "Algorithmique — Fonction seuil() d’un script Python",
+    "summary": "Démonstration par récurrence, étude de convergence, calcul de limites."
+  },
+  "2026_Metropole_J_spe_8osep_2026_ex3": {
+    "title": "Géométrie — Distance entre points et droites de l’espace",
+    "summary": "Orthogonalité et produit scalaire, représentation paramétrique de droite."
+  },
+  "2026_Metropole_J_spe_8osep_2026_ex4": {
+    "title": "Fonctions — Variations de g sur [0 ; +∞[",
+    "summary": "Dérivation et variations."
+  }
+}

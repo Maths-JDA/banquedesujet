@@ -72,7 +72,7 @@ def main():
             try:
                 doc = fitz.open(path)
                 headers = detect_headers(doc)
-                bounds = segment_bounds(headers, doc.page_count, doc[0].rect.height)
+                bounds = segment_bounds(headers, doc.page_count, doc[0].rect.height, doc)
             except Exception as exc:
                 failed += 1
                 print(f"Lecture impossible {corr_rel} : {exc}")
